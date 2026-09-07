@@ -45,7 +45,7 @@ Prices and quantities will be updated as the physical build progresses.
 
 The editable CAD and exported design files are available in the [CAD folder](./CAD).
 
-The complete Onshape document can be viewed here: [Open the editable CAD](PASTE_YOUR_ONSHAPE_LINK_HERE).
+The complete Onshape document can be viewed here: [Open the editable CAD](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255).
 
 ## Project Journal
 
