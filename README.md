@@ -22,6 +22,31 @@ The main gearbox system, rotating base, first link, second link, third link, ind
 
 The project is still in progress. My next steps are finishing the remaining motor mounts and fasteners, preparing the parts for manufacturing, assembling the physical arm, adding the electronics, and writing the control software.
 
+## Bill of Materials
+
+Prices and quantities will be updated as the physical build progresses.
+
+| Part | Quantity | Estimated Unit Price | Estimated Total | Link |
+|---|---:|---:|---:|---|
+| NEMA 23 stepper motor | TBD | $TBD | $TBD | Add purchase link |
+| NEMA 17 stepper motor | TBD | $TBD | $TBD | Add purchase link |
+| N20 geared motor | TBD | $TBD | $TBD | Add purchase link |
+| REV MaxSpline shaft | TBD | $TBD | $TBD | Add purchase link |
+| Hex shaft | TBD | $TBD | $TBD | Add purchase link |
+| Bearings | TBD | $TBD | $TBD | Add purchase link |
+| Timing belts and pulleys | TBD | $TBD | $TBD | Add purchase link |
+| Compliant rollers | TBD | $TBD | $TBD | Add purchase link |
+| Springs | TBD | $TBD | $TBD | Add purchase link |
+| Heat-set inserts and fasteners | TBD | $TBD | $TBD | Add purchase link |
+| 3D-printing filament | TBD | $TBD | $TBD | Add purchase link |
+| **Total** |  |  | **$TBD** |  |
+
+## CAD Files
+
+The editable CAD and exported design files are available in the [CAD folder](./CAD).
+
+The complete Onshape document can be viewed here: [Open the editable CAD](PASTE_YOUR_ONSHAPE_LINK_HERE).
+
 ## Project Journal
 
 My complete build journal, progress pictures, design changes, and recorded hours are available on my [Hack Club Forge project](https://forge.hackclub.com/projects/1393).
