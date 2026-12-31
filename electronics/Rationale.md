@@ -46,3 +46,7 @@ Separate shielded command pairs from motor, PWM and brake wiring. Terminate shie
 
 BOM links identify manufacturer candidates. Stock, compatibility and final ordering suffixes remain unverified. TBD rows are design dependencies.
 
+
+## Cost-down architecture update
+
+The prior integrated-drive wiring and passive patch PCB are a preserved historical scope, not a wiring instruction for the new provisional open-loop DM320T/DM556T architecture. See the updated [candidate BOM](BOM_candidates.csv) and [cost-down matrix](BOM_Budget_Candidates.csv) for device references, planning quantities and explicit hold gates. Independent position feedback and power-off gravity retention require engineering; no purchasing or energizing before verification.

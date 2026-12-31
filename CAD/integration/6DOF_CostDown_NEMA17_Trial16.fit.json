@@ -1,0 +1,681 @@
+{
+  "source": "Robotic_ARM_B1_Original_Visible.step",
+  "candidate": "17HE15-1504S",
+  "bodyLengthMm": 38,
+  "bodyMaxWidthMm": 42.3,
+  "pilotDiaMm": 22,
+  "pilotHeightMm": 2,
+  "shaftDiaMm": 5,
+  "projectionMm": 23.5,
+  "connectorSideAndRearBandMm": [
+    16,
+    6.5,
+    10
+  ],
+  "reports": [
+    {
+      "axisCandidate": 1,
+      "originalLeaf": 13,
+      "baseline": {
+        "tested": 3,
+        "hits": [],
+        "valid": true
+      },
+      "partChecks": {
+        "body": {
+          "tested": 1,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 1,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 3,
+          "hits": [],
+          "valid": true
+        }
+      },
+      "connectorOptions": [
+        {
+          "angle": 0,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 90,
+          "port": {
+            "tested": 1,
+            "hits": [
+              {
+                "leaf": 393,
+                "solid": 35,
+                "path": [
+                  "Robotic ARM",
+                  "=>[0:1:1:94]"
+                ],
+                "mm3": 71.67211363330442
+              }
+            ],
+            "valid": true
+          },
+          "service": {
+            "tested": 3,
+            "hits": [
+              {
+                "leaf": 393,
+                "solid": 6,
+                "path": [
+                  "Robotic ARM",
+                  "=>[0:1:1:94]"
+                ],
+                "mm3": 308.8185313857334
+              },
+              {
+                "leaf": 393,
+                "solid": 35,
+                "path": [
+                  "Robotic ARM",
+                  "=>[0:1:1:94]"
+                ],
+                "mm3": 1346.3220008572353
+              },
+              {
+                "leaf": 393,
+                "solid": 62,
+                "path": [
+                  "Robotic ARM",
+                  "=>[0:1:1:94]"
+                ],
+                "mm3": 88.4915968814233
+              }
+            ],
+            "valid": true
+          }
+        },
+        {
+          "angle": 180,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 270,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        }
+      ],
+      "bestClockDeg": 0
+    },
+    {
+      "axisCandidate": 2,
+      "originalLeaf": 14,
+      "baseline": {
+        "tested": 7,
+        "hits": [
+          {
+            "leaf": 59,
+            "solid": 1,
+            "path": [
+              "Robotic ARM",
+              "Part 3"
+            ],
+            "mm3": 22.490761047596955
+          },
+          {
+            "leaf": 76,
+            "solid": 1,
+            "path": [
+              "Robotic ARM",
+              "Part 24"
+            ],
+            "mm3": 164.44424068166882
+          }
+        ],
+        "valid": true
+      },
+      "partChecks": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [
+            {
+              "leaf": 76,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 24"
+              ],
+              "mm3": 198.17925210351638,
+              "baselineOverlapMm3": 164.44424068166882
+            }
+          ],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 7,
+          "hits": [
+            {
+              "leaf": 59,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 3"
+              ],
+              "mm3": 30.69672214693791,
+              "baselineOverlapMm3": 22.490761047596955
+            },
+            {
+              "leaf": 76,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 24"
+              ],
+              "mm3": 55.60824794819677,
+              "baselineOverlapMm3": 164.44424068166882
+            }
+          ],
+          "valid": true
+        }
+      },
+      "connectorOptions": [
+        {
+          "angle": 0,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 90,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 180,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 270,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        }
+      ],
+      "bestClockDeg": 0
+    },
+    {
+      "axisCandidate": 3,
+      "originalLeaf": 103,
+      "baseline": {
+        "tested": 12,
+        "hits": [
+          {
+            "leaf": 393,
+            "solid": 24,
+            "path": [
+              "Robotic ARM",
+              "=>[0:1:1:94]"
+            ],
+            "mm3": 105.02458790380841
+          },
+          {
+            "leaf": 393,
+            "solid": 85,
+            "path": [
+              "Robotic ARM",
+              "=>[0:1:1:94]"
+            ],
+            "mm3": 13.960685387901732
+          }
+        ],
+        "valid": true
+      },
+      "partChecks": {
+        "body": {
+          "tested": 5,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 105.0334727235473,
+              "baselineOverlapMm3": 105.02458790380841
+            }
+          ],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 3,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 85,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 14.392905228067002,
+              "baselineOverlapMm3": 13.960685387901732
+            }
+          ],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 5,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 85,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 14.002637956453583,
+              "baselineOverlapMm3": 13.960685387901732
+            }
+          ],
+          "valid": true
+        }
+      },
+      "connectorOptions": [
+        {
+          "angle": 0,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 90,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 180,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 270,
+          "port": {
+            "tested": 1,
+            "hits": [
+              {
+                "leaf": 288,
+                "solid": 1,
+                "path": [
+                  "Robotic ARM",
+                  "Nema 17 (37)"
+                ],
+                "mm3": 127.91359262943729
+              }
+            ],
+            "valid": true
+          },
+          "service": {
+            "tested": 1,
+            "hits": [
+              {
+                "leaf": 288,
+                "solid": 1,
+                "path": [
+                  "Robotic ARM",
+                  "Nema 17 (37)"
+                ],
+                "mm3": 2255.000000000001
+              }
+            ],
+            "valid": true
+          }
+        }
+      ],
+      "bestClockDeg": 0
+    },
+    {
+      "axisCandidate": 4,
+      "originalLeaf": 288,
+      "baseline": {
+        "tested": 12,
+        "hits": [
+          {
+            "leaf": 393,
+            "solid": 50,
+            "path": [
+              "Robotic ARM",
+              "=>[0:1:1:94]"
+            ],
+            "mm3": 13.07130766981774
+          }
+        ],
+        "valid": true
+      },
+      "partChecks": {
+        "body": {
+          "tested": 6,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 4,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 50,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 13.742013567019063,
+              "baselineOverlapMm3": 13.07130766981774
+            }
+          ],
+          "valid": true
+        }
+      },
+      "connectorOptions": [
+        {
+          "angle": 0,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 90,
+          "port": {
+            "tested": 1,
+            "hits": [
+              {
+                "leaf": 103,
+                "solid": 1,
+                "path": [
+                  "Robotic ARM",
+                  "Nema 17 (37)"
+                ],
+                "mm3": 120.60959263087105
+              }
+            ],
+            "valid": true
+          },
+          "service": {
+            "tested": 1,
+            "hits": [
+              {
+                "leaf": 103,
+                "solid": 1,
+                "path": [
+                  "Robotic ARM",
+                  "Nema 17 (37)"
+                ],
+                "mm3": 2144.9999999999986
+              }
+            ],
+            "valid": true
+          }
+        },
+        {
+          "angle": 180,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 270,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        }
+      ],
+      "bestClockDeg": 0
+    },
+    {
+      "axisCandidate": 5,
+      "originalLeaf": 304,
+      "baseline": {
+        "tested": 34,
+        "hits": [
+          {
+            "leaf": 342,
+            "solid": 1,
+            "path": [
+              "Robotic ARM",
+              "NEMA 17 100:1 <1>",
+              "Part 3"
+            ],
+            "mm3": 20.950181284490984
+          },
+          {
+            "leaf": 355,
+            "solid": 1,
+            "path": [
+              "Robotic ARM",
+              "NEMA 17 100:1 <1>",
+              "Part 24"
+            ],
+            "mm3": 162.33692282239724
+          }
+        ],
+        "valid": true
+      },
+      "partChecks": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [
+            {
+              "leaf": 355,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 24"
+              ],
+              "mm3": 198.1792521031418,
+              "baselineOverlapMm3": 162.33692282239724
+            }
+          ],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 14,
+          "hits": [
+            {
+              "leaf": 342,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 3"
+              ],
+              "mm3": 28.903337341116,
+              "baselineOverlapMm3": 20.950181284490984
+            },
+            {
+              "leaf": 355,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 24"
+              ],
+              "mm3": 53.9002624187571,
+              "baselineOverlapMm3": 162.33692282239724
+            }
+          ],
+          "valid": true
+        }
+      },
+      "connectorOptions": [
+        {
+          "angle": 0,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 90,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 180,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        },
+        {
+          "angle": 270,
+          "port": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          },
+          "service": {
+            "tested": 0,
+            "hits": [],
+            "valid": true
+          }
+        }
+      ],
+      "bestClockDeg": 0
+    }
+  ],
+  "note": "Conservative rectangular body and connector reserves from supplier drawing A0491, original motor mounting plane preserved. Shaft tolerances/loads and pin mapping remain gates. Position feedback and full dynamic joint checks are not included. Candidate motor only, no purchase or build approval."
+}

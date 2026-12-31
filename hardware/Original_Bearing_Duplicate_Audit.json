@@ -1,0 +1,80 @@
+{
+  "source": "Robotic_ARM_B1_Original_Visible.step",
+  "namedBearingCount": 61,
+  "broadCandidates": 13,
+  "positiveOverlaps": [
+    {
+      "leaves": [
+        5,
+        79
+      ],
+      "names": [
+        "35mm ID Bearing (47mm OD, 7mm WD, Shielded, Flanged)",
+        "35mm ID Bearing (47mm OD, 7mm WD, Shielded, Flanged)"
+      ],
+      "commonMm3": 1351.1714485413981,
+      "fractionSmaller": 0.24042268231511676
+    },
+    {
+      "leaves": [
+        6,
+        112
+      ],
+      "names": [
+        "35mm ID Bearing (47mm OD, 7mm WD, Shielded, Flanged)",
+        "35mm ID Bearing (47mm OD, 7mm WD, Shielded, Flanged)"
+      ],
+      "commonMm3": 1351.1714485413995,
+      "fractionSmaller": 0.24042268231511688
+    },
+    {
+      "leaves": [
+        265,
+        272
+      ],
+      "names": [
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)",
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)"
+      ],
+      "commonMm3": 3.796592362048452,
+      "fractionSmaller": 0.0016765766248005617
+    },
+    {
+      "leaves": [
+        267,
+        272
+      ],
+      "names": [
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)",
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)"
+      ],
+      "commonMm3": 4.698084129934344,
+      "fractionSmaller": 0.002074675730882134
+    },
+    {
+      "leaves": [
+        281,
+        282
+      ],
+      "names": [
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)",
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)"
+      ],
+      "commonMm3": 3.7965923502561405,
+      "fractionSmaller": 0.001676576619593072
+    },
+    {
+      "leaves": [
+        281,
+        283
+      ],
+      "names": [
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)",
+        "3/8\" Hex Bore Bearing (0.875\" OD, 0.281\" WD, Sealed, Flanged)"
+      ],
+      "commonMm3": 4.698084114275985,
+      "fractionSmaller": 0.002074675723967398
+    }
+  ],
+  "note": "Exact volume intersection; overlap is an inconsistency to investigate rather than proof that a purchasable item can be removed."
+}

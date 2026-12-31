@@ -1,0 +1,236 @@
+{
+  "vendorDrawing": "23HS32-4004S A1214",
+  "motorBodyNominalMm": 82,
+  "offsetMm": 3.2,
+  "shaftInsertionRangeMm": [
+    16.8,
+    18.8
+  ],
+  "existingBoreDepthMm": 19.4,
+  "minimumNominalEndClearanceMm": 0.6,
+  "femalePilotDiameterMm": 38.2,
+  "malePilotDiameterMm": 38.0,
+  "couplerRoundEntryDepthMm": 4.3,
+  "couplerDFlatMm": 3.65,
+  "candidateReports": [
+    {
+      "name": "23HS32-4004S 82mm body max envelope",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "38.1mm motor pilot",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "nominal 8mm motor D shaft",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "rear side lead reserve",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "lead service reserve",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "3.2 mm registered spacer",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "revised input coupler round lead and D relief",
+      "hits": [],
+      "valid": true
+    }
+  ],
+  "candidatePairIntersections": [
+    {
+      "a": "23HS32-4004S 82mm body max envelope",
+      "b": "rear side lead reserve",
+      "mm3": 0.0
+    },
+    {
+      "a": "23HS32-4004S 82mm body max envelope",
+      "b": "lead service reserve",
+      "mm3": 0.0
+    },
+    {
+      "a": "38.1mm motor pilot",
+      "b": "3.2 mm registered spacer",
+      "mm3": 0.0
+    },
+    {
+      "a": "nominal 8mm motor D shaft",
+      "b": "3.2 mm registered spacer",
+      "mm3": 0.0
+    },
+    {
+      "a": "nominal 8mm motor D shaft",
+      "b": "revised input coupler round lead and D relief",
+      "mm3": 0.0
+    },
+    {
+      "a": "rear side lead reserve",
+      "b": "lead service reserve",
+      "mm3": 0.0
+    },
+    {
+      "a": "3.2 mm registered spacer",
+      "b": "revised input coupler round lead and D relief",
+      "mm3": 0.0
+    }
+  ],
+  "toleranceCorners": [
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.4,
+      "projection": 20,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.4,
+      "projection": 20,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.4,
+      "projection": 22,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.4,
+      "projection": 22,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.6,
+      "projection": 20,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.6,
+      "projection": 20,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.6,
+      "projection": 22,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 7.988,
+      "acrossD": 7.6,
+      "projection": 22,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.4,
+      "projection": 20,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.4,
+      "projection": 20,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.4,
+      "projection": 22,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.4,
+      "projection": 22,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.6,
+      "projection": 20,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.6,
+      "projection": 20,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.6,
+      "projection": 22,
+      "Dlength": 14.7,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    },
+    {
+      "shaftDia": 8.0,
+      "acrossD": 7.6,
+      "projection": 22,
+      "Dlength": 15.3,
+      "valid": true,
+      "hubOverlapMm3": 0.0,
+      "spacerOverlapMm3": 0.0
+    }
+  ],
+  "note": "Candidate packaging geometry at static neutral; actual shaft load, machining tolerance, clamp retention and torque capacity remain unqualified. No purchase."
+}
