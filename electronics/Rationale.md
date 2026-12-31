@@ -50,3 +50,5 @@ BOM links identify manufacturer candidates. Stock, compatibility and final order
 ## Cost-down architecture update
 
 The prior integrated-drive wiring and passive patch PCB are a preserved historical scope, not a wiring instruction for the new provisional open-loop DM320T/DM556T architecture. See the updated [candidate BOM](BOM_candidates.csv) and [cost-down matrix](BOM_Budget_Candidates.csv) for device references, planning quantities and explicit hold gates. Independent position feedback and power-off gravity retention require engineering; no purchasing or energizing before verification.
+
+Open-loop budget driver note: DM320T manual lists a 7.5 µs minimum pulse, unlike original provisional 4 µs integrated-drive target. Rebuild timing and I/O gate design against delivered DM320T and DM556T specifications; no generic old-wiring reuse or physical operation. Source: https://files.omc-stepperonline.com/DM320T_1.pdf.

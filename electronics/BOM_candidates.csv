@@ -21,7 +21,7 @@
 "WD","1","TI TPS3431","external watchdog; verify reset timing","https://www.ti.com/product/TPS3431"
 "GATE","5 ICs planning","TI SN74LVC08A quadruple 2-input AND gates (20 available channels, 18 reserved)","Functional command permit only; validate truth table, reset, polarity and hardware gate response. Independent stop circuit separate.","https://www.ti.com/product/SN74LVC08A"
 "HG","1","TI DRV8876","conditional on motor and thermal checks","https://www.ti.com/lit/ds/symlink/drv8876.pdf"
-"MG","1 provisional gripper motor","Pololu #2367 100:1 MP 6V micro metal gearmotor, 10x12 mm gearbox and 3 mm D-shaft","220 rpm no-load, 0.67 A stall; check current-limited operating point, clamp force, pulley adapter and actual count. Not rated at stall.","https://www.pololu.com/product/2367"
+"MG","1 provisional gripper motor","DFRobot DFR1278 6V N20 150:1, PH2.0-2P","Budget candidate $3.40; 133 rpm no-load, listed 1.0 kg-cm stall torque (not continuous), published stall current absent; verify grip load, jam current and physical fit; Pololu 2367 documented fallback.","https://www.dfrobot.com/product-3176.html"
 "SW","18","Omron D2HW family","NC logic only; verify lever travel and minimum load","https://omronfs.omron.com/en_US/ecb/products/pdf/en-d2hw.pdf"
 "XS","6","Phoenix Contact 1839694","8-way signal plug; verify keying and mating drawing","https://www.phoenixcontact.com/en-us/products/pcb-plug-mc-15-8-st-381-bk-1839694"
 "HS","6","Phoenix Contact 1803332","8-way header candidate; verify orientation","https://www.phoenixcontact.com/en-us/products/pcb-header-mc-15-8-g-381-1803332"

@@ -26,7 +26,7 @@ The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys a
 |---|---|
 | Original mechanical baseline | [CAD source index](CAD/README.md), [downloadable B1 STEP archive](CAD/baseline/Robotic_ARM_B1_Original_Visible.step.zip) |
 | Latest mechanical integration | [full pre-budget Trial15 neutral assembly (STEP ZIP)](CAD/integration/Robotic_ARM_B1_Integrated_Prototype_Trial15.step.zip), [CAD integration reports](CAD/integration/) |
-| Hardware procurement | [Baseline mechanical BOM](hardware/BOM_original_inventory.csv), [fastener audit](hardware/FASTENER_AUDIT.md) |
+| Hardware procurement | [Baseline mechanical BOM](hardware/BOM_original_inventory.csv), [procurement quantities and cut list](hardware/BOM_Procurement_Candidates.csv), [fastener audit](hardware/FASTENER_AUDIT.md) |
 | Electrical design | [Candidate electronics BOM](electronics/BOM_candidates.csv), [cost-down BOM screen](electronics/BUDGET_COST_DOWN.md), [165-connection wiring schedule](electronics/Wiring_schedule.csv), [engineering rationale](electronics/Rationale.md) |
 | Editable PCB | [Arm IO Patch Rev A KiCad project](electronics/pcb/Arm_IO_Patch_RevA/) — 84 independent signal/field nets, 24 polarized connectors |
 | Firmware | [ESP32-S3 mock-only firmware and tests](firmware/arm-s3/) |
