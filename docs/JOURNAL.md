@@ -1,5 +1,11 @@
 # Engineering journal
 
+## Time accounting
+
+- **2026-09-07 — original development record:** 2 hours (project-owner retrospective estimate requested on 31 December 2026; not a contemporaneous time record).
+- **2026-12-31 — B1 inspection and AI-assisted integration:** not counted as Lucas's personal hours. This entry documents actual engineering activity; personal session duration was not independently recorded.
+- **Retrospective personal subtotal in this GitHub journal:** 2 hours. This does not replace or total the separate existing Forge journal.
+
 ## 2026-09-07 · Public design record
 
 The [commit trail](CREDITS.md) records the README and CAD links. Lucas described a stackable cycloidal stage, independent wrist transmissions and a spring-loaded roller gripper. See the [owner’s journal](https://forge.hackclub.com/projects/1393) for the original narrative. These dates describe repository activity, not fabrication dates.
