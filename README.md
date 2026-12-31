@@ -6,9 +6,9 @@ A modular six-degree-of-freedom robotic arm designed by [Lucas Do](https://githu
 
 [Native Onshape CAD](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255) | [Original project journal](https://forge.hackclub.com/projects/1393) | [Engineering log](docs/ENGINEERING_LOG.md)
 
-![Original B1 centroid/geometry inspection diagram](docs/b1.svg)
+![Actual integrated Robotic ARM prototype CAD rendering with translucent stationary electronics enclosure](docs/images/Integrated_Trial08_cover.png)
 
-*Illustrative diagram derived from original CAD inspection; not a photograph or physical build.*
+*Actual Trial08 CAD render, not a physical build. The translucent enclosure is a visualization of the stationary electronics packaging; cable routing and full motion validation remain in development.*
 
 ## Mechanical architecture
 
