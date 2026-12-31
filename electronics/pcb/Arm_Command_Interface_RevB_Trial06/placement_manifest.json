@@ -1,0 +1,1991 @@
+{
+  "outlineMm": [
+    128,
+    72
+  ],
+  "parts": [
+    {
+      "ref": "J101",
+      "val": "AXIS 1 MCU IN 3V3",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J1_STEP_CMD",
+        "GND",
+        "J1_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        12,
+        8
+      ],
+      "sch": [
+        49.53,
+        39.37
+      ],
+      "ori": 0,
+      "uuid": "67b8a69d-9853-49f0-986e-5dc361385cc2",
+      "axis": 1
+    },
+    {
+      "ref": "J201",
+      "val": "AXIS 1 DRIVER 5V",
+      "sym": "JST_XH_3",
+      "nets": [
+        "5V_OPTO",
+        "J1_PUL_SINK",
+        "J1_DIR_SINK"
+      ],
+      "at": [
+        31,
+        8
+      ],
+      "sch": [
+        214.63,
+        39.37
+      ],
+      "ori": 0,
+      "uuid": "b87bca15-77e5-429c-9ccc-0345da8bc862",
+      "axis": 1
+    },
+    {
+      "ref": "U1",
+      "val": "SN74LVC2G08DCT",
+      "sym": "SN74LVC2G08DCT",
+      "nets": [
+        "J1_STEP_CMD",
+        "PERMIT_QUAL_3V3",
+        "J1_DIR_GATED",
+        "GND",
+        "J1_DIR_CMD",
+        "PERMIT_QUAL_3V3",
+        "J1_STEP_GATED",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        20,
+        19
+      ],
+      "sch": [
+        119.38,
+        83.82000000000001
+      ],
+      "ori": 0,
+      "uuid": "3f989a02-fe8e-423c-8b72-4f698c954282",
+      "axis": 1
+    },
+    {
+      "ref": "C1",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        20,
+        23
+      ],
+      "sch": [
+        121.92,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "9d7a67b3-d470-47f5-b8a2-301fd4ac4c9c",
+      "axis": 1
+    },
+    {
+      "ref": "Q1",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J1_STEP_GATE",
+        "GND",
+        "J1_PUL_SINK"
+      ],
+      "at": [
+        31,
+        19
+      ],
+      "sch": [
+        191.77,
+        82.55
+      ],
+      "ori": 0,
+      "uuid": "96a97bf2-e4fc-40a0-b548-356b1f153c28",
+      "axis": 1
+    },
+    {
+      "ref": "R101",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J1_STEP_CMD",
+        "GND"
+      ],
+      "at": [
+        9,
+        15
+      ],
+      "sch": [
+        49.53,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "96b7a47e-1d02-4bea-a5fc-5d1718c92fc2",
+      "axis": 1
+    },
+    {
+      "ref": "R201",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J1_STEP_GATED",
+        "J1_STEP_GATE"
+      ],
+      "at": [
+        26,
+        18
+      ],
+      "sch": [
+        191.77,
+        116.84
+      ],
+      "ori": 0,
+      "uuid": "dbbec216-68c3-4a2b-9bba-088acddf155e",
+      "axis": 1
+    },
+    {
+      "ref": "R301",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J1_STEP_GATE",
+        "GND"
+      ],
+      "at": [
+        26,
+        23
+      ],
+      "sch": [
+        191.77,
+        146.05
+      ],
+      "ori": 0,
+      "uuid": "2b046d24-ec53-4fca-9be8-9c6c3da2104a",
+      "axis": 1
+    },
+    {
+      "ref": "R401",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J1_PUL_SINK"
+      ],
+      "at": [
+        31,
+        14
+      ],
+      "sch": [
+        191.77,
+        175.26
+      ],
+      "ori": 0,
+      "uuid": "d889eedc-bff4-4385-ae6a-f2aeaa90f7e9",
+      "axis": 1
+    },
+    {
+      "ref": "Q2",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J1_DIR_GATE",
+        "GND",
+        "J1_DIR_SINK"
+      ],
+      "at": [
+        40,
+        19
+      ],
+      "sch": [
+        223.52,
+        82.55
+      ],
+      "ori": 0,
+      "uuid": "7abb167e-2fe4-498c-bcda-07a25cd74177",
+      "axis": 1
+    },
+    {
+      "ref": "R102",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J1_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        15,
+        15
+      ],
+      "sch": [
+        82.55,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "e6b7871f-a6d3-4d73-906b-e34fb8176e60",
+      "axis": 1
+    },
+    {
+      "ref": "R202",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J1_DIR_GATED",
+        "J1_DIR_GATE"
+      ],
+      "at": [
+        35,
+        18
+      ],
+      "sch": [
+        223.52,
+        116.84
+      ],
+      "ori": 0,
+      "uuid": "3b5910c1-d98c-4581-94ee-b1ad72ab4196",
+      "axis": 1
+    },
+    {
+      "ref": "R302",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J1_DIR_GATE",
+        "GND"
+      ],
+      "at": [
+        35,
+        23
+      ],
+      "sch": [
+        223.52,
+        146.05
+      ],
+      "ori": 0,
+      "uuid": "217337ff-5cb1-46d7-a114-bd5ec21a04f0",
+      "axis": 1
+    },
+    {
+      "ref": "R402",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J1_DIR_SINK"
+      ],
+      "at": [
+        40,
+        14
+      ],
+      "sch": [
+        223.52,
+        175.26
+      ],
+      "ori": 0,
+      "uuid": "f06a6333-ad23-4f2e-9e81-a04cd8913fff",
+      "axis": 1
+    },
+    {
+      "ref": "J102",
+      "val": "AXIS 2 MCU IN 3V3",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J2_STEP_CMD",
+        "GND",
+        "J2_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        52,
+        8
+      ],
+      "sch": [
+        309.88,
+        39.37
+      ],
+      "ori": 0,
+      "uuid": "6367f9a3-b2e4-4ea9-8edc-8227b539ea37",
+      "axis": 2
+    },
+    {
+      "ref": "J202",
+      "val": "AXIS 2 DRIVER 5V",
+      "sym": "JST_XH_3",
+      "nets": [
+        "5V_OPTO",
+        "J2_PUL_SINK",
+        "J2_DIR_SINK"
+      ],
+      "at": [
+        71,
+        8
+      ],
+      "sch": [
+        473.71,
+        39.37
+      ],
+      "ori": 0,
+      "uuid": "8bbbcef9-3e37-4187-8b84-c4b5715cc613",
+      "axis": 2
+    },
+    {
+      "ref": "U2",
+      "val": "SN74LVC2G08DCT",
+      "sym": "SN74LVC2G08DCT",
+      "nets": [
+        "J2_STEP_CMD",
+        "PERMIT_QUAL_3V3",
+        "J2_DIR_GATED",
+        "GND",
+        "J2_DIR_CMD",
+        "PERMIT_QUAL_3V3",
+        "J2_STEP_GATED",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        60,
+        19
+      ],
+      "sch": [
+        379.73,
+        83.82000000000001
+      ],
+      "ori": 0,
+      "uuid": "318059d1-c9eb-4240-97d6-840b334c1460",
+      "axis": 2
+    },
+    {
+      "ref": "C2",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        60,
+        23
+      ],
+      "sch": [
+        382.27,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "923db4fd-c4dd-438e-b92c-b913fa1098e5",
+      "axis": 2
+    },
+    {
+      "ref": "Q3",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J2_STEP_GATE",
+        "GND",
+        "J2_PUL_SINK"
+      ],
+      "at": [
+        71,
+        19
+      ],
+      "sch": [
+        452.12,
+        82.55
+      ],
+      "ori": 0,
+      "uuid": "f5b5b32e-3c51-43b8-afa1-df70f7dcd9d9",
+      "axis": 2
+    },
+    {
+      "ref": "R103",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J2_STEP_CMD",
+        "GND"
+      ],
+      "at": [
+        49,
+        15
+      ],
+      "sch": [
+        309.88,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "591e0dc6-2640-4fcc-a168-770ec8f8d4ea",
+      "axis": 2
+    },
+    {
+      "ref": "R203",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J2_STEP_GATED",
+        "J2_STEP_GATE"
+      ],
+      "at": [
+        66,
+        18
+      ],
+      "sch": [
+        452.12,
+        116.84
+      ],
+      "ori": 0,
+      "uuid": "c7539db6-c2ac-4d33-88d3-10498317a26f",
+      "axis": 2
+    },
+    {
+      "ref": "R303",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J2_STEP_GATE",
+        "GND"
+      ],
+      "at": [
+        66,
+        23
+      ],
+      "sch": [
+        452.12,
+        146.05
+      ],
+      "ori": 0,
+      "uuid": "9726eb49-700e-4e0b-88d6-904933408402",
+      "axis": 2
+    },
+    {
+      "ref": "R403",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J2_PUL_SINK"
+      ],
+      "at": [
+        71,
+        14
+      ],
+      "sch": [
+        452.12,
+        175.26
+      ],
+      "ori": 0,
+      "uuid": "9a1f52e2-61ad-4fbc-84e5-138adf62de1f",
+      "axis": 2
+    },
+    {
+      "ref": "Q4",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J2_DIR_GATE",
+        "GND",
+        "J2_DIR_SINK"
+      ],
+      "at": [
+        80,
+        19
+      ],
+      "sch": [
+        483.87,
+        82.55
+      ],
+      "ori": 0,
+      "uuid": "0785f23b-bcfa-48bb-a158-e814aa4c9ce9",
+      "axis": 2
+    },
+    {
+      "ref": "R104",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J2_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        55,
+        15
+      ],
+      "sch": [
+        341.63,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "d4f8a5f4-8aac-4697-9bff-cb4cc52d588b",
+      "axis": 2
+    },
+    {
+      "ref": "R204",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J2_DIR_GATED",
+        "J2_DIR_GATE"
+      ],
+      "at": [
+        75,
+        18
+      ],
+      "sch": [
+        483.87,
+        116.84
+      ],
+      "ori": 0,
+      "uuid": "5967e01e-4bba-4449-9b46-649007b881bf",
+      "axis": 2
+    },
+    {
+      "ref": "R304",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J2_DIR_GATE",
+        "GND"
+      ],
+      "at": [
+        75,
+        23
+      ],
+      "sch": [
+        483.87,
+        146.05
+      ],
+      "ori": 0,
+      "uuid": "e71dc21f-4a31-4494-ae99-feda40fd43e9",
+      "axis": 2
+    },
+    {
+      "ref": "R404",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J2_DIR_SINK"
+      ],
+      "at": [
+        80,
+        14
+      ],
+      "sch": [
+        483.87,
+        175.26
+      ],
+      "ori": 0,
+      "uuid": "b501bdd9-c988-4ae7-8e70-94fd2b15c34f",
+      "axis": 2
+    },
+    {
+      "ref": "J103",
+      "val": "AXIS 3 MCU IN 3V3",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J3_STEP_CMD",
+        "GND",
+        "J3_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        92,
+        8
+      ],
+      "sch": [
+        570.23,
+        39.37
+      ],
+      "ori": 0,
+      "uuid": "471fffb5-e246-41a9-93b8-31f5b598294c",
+      "axis": 3
+    },
+    {
+      "ref": "J203",
+      "val": "AXIS 3 DRIVER 5V",
+      "sym": "JST_XH_3",
+      "nets": [
+        "5V_OPTO",
+        "J3_PUL_SINK",
+        "J3_DIR_SINK"
+      ],
+      "at": [
+        111,
+        8
+      ],
+      "sch": [
+        734.0600000000001,
+        39.37
+      ],
+      "ori": 0,
+      "uuid": "d96c7080-ffaa-4ba2-b87e-d5ee0da773b3",
+      "axis": 3
+    },
+    {
+      "ref": "U3",
+      "val": "SN74LVC2G08DCT",
+      "sym": "SN74LVC2G08DCT",
+      "nets": [
+        "J3_STEP_CMD",
+        "PERMIT_QUAL_3V3",
+        "J3_DIR_GATED",
+        "GND",
+        "J3_DIR_CMD",
+        "PERMIT_QUAL_3V3",
+        "J3_STEP_GATED",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        100,
+        19
+      ],
+      "sch": [
+        640.08,
+        83.82000000000001
+      ],
+      "ori": 0,
+      "uuid": "ee245450-2d02-4e0d-bf79-4f765bd48bde",
+      "axis": 3
+    },
+    {
+      "ref": "C3",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        100,
+        23
+      ],
+      "sch": [
+        642.62,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "51a55ccd-783c-42ef-9556-80fa444657ea",
+      "axis": 3
+    },
+    {
+      "ref": "Q5",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J3_STEP_GATE",
+        "GND",
+        "J3_PUL_SINK"
+      ],
+      "at": [
+        111,
+        19
+      ],
+      "sch": [
+        712.47,
+        82.55
+      ],
+      "ori": 0,
+      "uuid": "d8ae6975-ce53-4ad4-a861-5f344b4aa767",
+      "axis": 3
+    },
+    {
+      "ref": "R105",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J3_STEP_CMD",
+        "GND"
+      ],
+      "at": [
+        89,
+        15
+      ],
+      "sch": [
+        570.23,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "5a5fca89-6c56-4db8-9908-7bdbae03025e",
+      "axis": 3
+    },
+    {
+      "ref": "R205",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J3_STEP_GATED",
+        "J3_STEP_GATE"
+      ],
+      "at": [
+        106,
+        18
+      ],
+      "sch": [
+        712.47,
+        116.84
+      ],
+      "ori": 0,
+      "uuid": "749f28f0-c9f7-4ad7-aeae-8df0a534e247",
+      "axis": 3
+    },
+    {
+      "ref": "R305",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J3_STEP_GATE",
+        "GND"
+      ],
+      "at": [
+        106,
+        23
+      ],
+      "sch": [
+        712.47,
+        146.05
+      ],
+      "ori": 0,
+      "uuid": "79cef22e-595e-499a-ae46-6e543333b8a0",
+      "axis": 3
+    },
+    {
+      "ref": "R405",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J3_PUL_SINK"
+      ],
+      "at": [
+        111,
+        14
+      ],
+      "sch": [
+        712.47,
+        175.26
+      ],
+      "ori": 0,
+      "uuid": "e07182e0-4b14-45cf-b798-c7933831a294",
+      "axis": 3
+    },
+    {
+      "ref": "Q6",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J3_DIR_GATE",
+        "GND",
+        "J3_DIR_SINK"
+      ],
+      "at": [
+        120,
+        19
+      ],
+      "sch": [
+        744.22,
+        82.55
+      ],
+      "ori": 0,
+      "uuid": "22956dc3-7fa0-4bdc-8674-f8e217e921b2",
+      "axis": 3
+    },
+    {
+      "ref": "R106",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J3_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        95,
+        15
+      ],
+      "sch": [
+        601.98,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "58378a6e-294d-4872-80f9-02c54c07318c",
+      "axis": 3
+    },
+    {
+      "ref": "R206",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J3_DIR_GATED",
+        "J3_DIR_GATE"
+      ],
+      "at": [
+        115,
+        18
+      ],
+      "sch": [
+        744.22,
+        116.84
+      ],
+      "ori": 0,
+      "uuid": "487bef7e-914c-47d4-b6b7-a502e9a6190d",
+      "axis": 3
+    },
+    {
+      "ref": "R306",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J3_DIR_GATE",
+        "GND"
+      ],
+      "at": [
+        115,
+        23
+      ],
+      "sch": [
+        744.22,
+        146.05
+      ],
+      "ori": 0,
+      "uuid": "ec348c79-c05d-4f2c-9771-3e80ebe6c6b2",
+      "axis": 3
+    },
+    {
+      "ref": "R406",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J3_DIR_SINK"
+      ],
+      "at": [
+        120,
+        14
+      ],
+      "sch": [
+        744.22,
+        175.26
+      ],
+      "ori": 0,
+      "uuid": "c89cb04d-9f82-4ace-b2f3-f62982dd3da2",
+      "axis": 3
+    },
+    {
+      "ref": "J104",
+      "val": "AXIS 4 MCU IN 3V3",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J4_STEP_CMD",
+        "GND",
+        "J4_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        12,
+        38
+      ],
+      "sch": [
+        49.53,
+        275.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "cae29ea8-61fa-4862-b326-7f19f1aed1a7",
+      "axis": 4
+    },
+    {
+      "ref": "J204",
+      "val": "AXIS 4 DRIVER 5V",
+      "sym": "JST_XH_3",
+      "nets": [
+        "5V_OPTO",
+        "J4_PUL_SINK",
+        "J4_DIR_SINK"
+      ],
+      "at": [
+        31,
+        38
+      ],
+      "sch": [
+        214.63,
+        275.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "e5b85abb-309b-40e7-92ed-fcb2b5143e4b",
+      "axis": 4
+    },
+    {
+      "ref": "U4",
+      "val": "SN74LVC2G08DCT",
+      "sym": "SN74LVC2G08DCT",
+      "nets": [
+        "J4_STEP_CMD",
+        "PERMIT_QUAL_3V3",
+        "J4_DIR_GATED",
+        "GND",
+        "J4_DIR_CMD",
+        "PERMIT_QUAL_3V3",
+        "J4_STEP_GATED",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        20,
+        49
+      ],
+      "sch": [
+        119.38,
+        318.77
+      ],
+      "ori": 0,
+      "uuid": "f64988ab-01c1-4f47-a366-3e24bc144471",
+      "axis": 4
+    },
+    {
+      "ref": "C4",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        20,
+        53
+      ],
+      "sch": [
+        121.92,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "8460ca77-d014-4084-8c7c-217d3f4f67eb",
+      "axis": 4
+    },
+    {
+      "ref": "Q7",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J4_STEP_GATE",
+        "GND",
+        "J4_PUL_SINK"
+      ],
+      "at": [
+        31,
+        49
+      ],
+      "sch": [
+        191.77,
+        317.5
+      ],
+      "ori": 0,
+      "uuid": "cd73f708-f17c-49ec-90cb-d82c5984b59f",
+      "axis": 4
+    },
+    {
+      "ref": "R107",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J4_STEP_CMD",
+        "GND"
+      ],
+      "at": [
+        9,
+        45
+      ],
+      "sch": [
+        49.53,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "468d34d1-f2b4-434a-8b42-c58b94bb62f0",
+      "axis": 4
+    },
+    {
+      "ref": "R207",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J4_STEP_GATED",
+        "J4_STEP_GATE"
+      ],
+      "at": [
+        26,
+        48
+      ],
+      "sch": [
+        191.77,
+        351.79
+      ],
+      "ori": 0,
+      "uuid": "cf8ea5b2-2cec-45ca-aadb-7549fd55a7c4",
+      "axis": 4
+    },
+    {
+      "ref": "R307",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J4_STEP_GATE",
+        "GND"
+      ],
+      "at": [
+        26,
+        53
+      ],
+      "sch": [
+        191.77,
+        381.0
+      ],
+      "ori": 0,
+      "uuid": "a775ec9c-b436-46b9-905a-5f82f8a9c99f",
+      "axis": 4
+    },
+    {
+      "ref": "R407",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J4_PUL_SINK"
+      ],
+      "at": [
+        31,
+        44
+      ],
+      "sch": [
+        191.77,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "d92768c9-9248-49ef-bb6d-5fed3f1ca2bb",
+      "axis": 4
+    },
+    {
+      "ref": "Q8",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J4_DIR_GATE",
+        "GND",
+        "J4_DIR_SINK"
+      ],
+      "at": [
+        40,
+        49
+      ],
+      "sch": [
+        223.52,
+        317.5
+      ],
+      "ori": 0,
+      "uuid": "370b5c55-cd74-42f9-9f76-8ecbb49752d7",
+      "axis": 4
+    },
+    {
+      "ref": "R108",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J4_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        15,
+        45
+      ],
+      "sch": [
+        82.55,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "d2a82a26-f3d3-4521-af6d-6c5974994f28",
+      "axis": 4
+    },
+    {
+      "ref": "R208",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J4_DIR_GATED",
+        "J4_DIR_GATE"
+      ],
+      "at": [
+        35,
+        48
+      ],
+      "sch": [
+        223.52,
+        351.79
+      ],
+      "ori": 0,
+      "uuid": "dfc6b188-f2f9-4305-9bda-ef3abb9bf951",
+      "axis": 4
+    },
+    {
+      "ref": "R308",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J4_DIR_GATE",
+        "GND"
+      ],
+      "at": [
+        35,
+        53
+      ],
+      "sch": [
+        223.52,
+        381.0
+      ],
+      "ori": 0,
+      "uuid": "50430892-cd8e-445a-9a4e-750a3b86fd8f",
+      "axis": 4
+    },
+    {
+      "ref": "R408",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J4_DIR_SINK"
+      ],
+      "at": [
+        40,
+        44
+      ],
+      "sch": [
+        223.52,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "0667e238-c250-4fda-abc6-e889f9196dbf",
+      "axis": 4
+    },
+    {
+      "ref": "J105",
+      "val": "AXIS 5 MCU IN 3V3",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J5_STEP_CMD",
+        "GND",
+        "J5_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        52,
+        38
+      ],
+      "sch": [
+        309.88,
+        275.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "fff5a34b-e8db-495d-96bc-af33aa8d370f",
+      "axis": 5
+    },
+    {
+      "ref": "J205",
+      "val": "AXIS 5 DRIVER 5V",
+      "sym": "JST_XH_3",
+      "nets": [
+        "5V_OPTO",
+        "J5_PUL_SINK",
+        "J5_DIR_SINK"
+      ],
+      "at": [
+        71,
+        38
+      ],
+      "sch": [
+        473.71,
+        275.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "4bc68b4b-9873-4239-a91c-e0336c112cea",
+      "axis": 5
+    },
+    {
+      "ref": "U5",
+      "val": "SN74LVC2G08DCT",
+      "sym": "SN74LVC2G08DCT",
+      "nets": [
+        "J5_STEP_CMD",
+        "PERMIT_QUAL_3V3",
+        "J5_DIR_GATED",
+        "GND",
+        "J5_DIR_CMD",
+        "PERMIT_QUAL_3V3",
+        "J5_STEP_GATED",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        60,
+        49
+      ],
+      "sch": [
+        379.73,
+        318.77
+      ],
+      "ori": 0,
+      "uuid": "038d934e-08b7-4248-908d-ac0560636bda",
+      "axis": 5
+    },
+    {
+      "ref": "C5",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        60,
+        53
+      ],
+      "sch": [
+        382.27,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "5b0539e4-dcbe-4c9a-8fd6-e825cf210354",
+      "axis": 5
+    },
+    {
+      "ref": "Q9",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J5_STEP_GATE",
+        "GND",
+        "J5_PUL_SINK"
+      ],
+      "at": [
+        71,
+        49
+      ],
+      "sch": [
+        452.12,
+        317.5
+      ],
+      "ori": 0,
+      "uuid": "74b6c8a1-dd1a-40df-a0f6-8400a3c04648",
+      "axis": 5
+    },
+    {
+      "ref": "R109",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J5_STEP_CMD",
+        "GND"
+      ],
+      "at": [
+        49,
+        45
+      ],
+      "sch": [
+        309.88,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "e059a14d-b251-4025-b1d4-06ee20e75070",
+      "axis": 5
+    },
+    {
+      "ref": "R209",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J5_STEP_GATED",
+        "J5_STEP_GATE"
+      ],
+      "at": [
+        66,
+        48
+      ],
+      "sch": [
+        452.12,
+        351.79
+      ],
+      "ori": 0,
+      "uuid": "4cd55465-6215-43c4-94c9-7e410ab5dfeb",
+      "axis": 5
+    },
+    {
+      "ref": "R309",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J5_STEP_GATE",
+        "GND"
+      ],
+      "at": [
+        66,
+        53
+      ],
+      "sch": [
+        452.12,
+        381.0
+      ],
+      "ori": 0,
+      "uuid": "5873a5a6-4cda-4b9a-8006-8ec7e5e4fef6",
+      "axis": 5
+    },
+    {
+      "ref": "R409",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J5_PUL_SINK"
+      ],
+      "at": [
+        71,
+        44
+      ],
+      "sch": [
+        452.12,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "0d5d9a85-f559-4df0-85fb-64fd8860d3fd",
+      "axis": 5
+    },
+    {
+      "ref": "Q10",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J5_DIR_GATE",
+        "GND",
+        "J5_DIR_SINK"
+      ],
+      "at": [
+        80,
+        49
+      ],
+      "sch": [
+        483.87,
+        317.5
+      ],
+      "ori": 0,
+      "uuid": "a5bda949-4442-4141-81b7-6df88fcea5d4",
+      "axis": 5
+    },
+    {
+      "ref": "R110",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J5_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        55,
+        45
+      ],
+      "sch": [
+        341.63,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "900fd030-87b6-428f-9574-bd7f823d749a",
+      "axis": 5
+    },
+    {
+      "ref": "R210",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J5_DIR_GATED",
+        "J5_DIR_GATE"
+      ],
+      "at": [
+        75,
+        48
+      ],
+      "sch": [
+        483.87,
+        351.79
+      ],
+      "ori": 0,
+      "uuid": "0d1b8c04-60ab-4cfb-b256-1506fda79781",
+      "axis": 5
+    },
+    {
+      "ref": "R310",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J5_DIR_GATE",
+        "GND"
+      ],
+      "at": [
+        75,
+        53
+      ],
+      "sch": [
+        483.87,
+        381.0
+      ],
+      "ori": 0,
+      "uuid": "5018f521-1a08-48d2-ad4d-233ca0d1588e",
+      "axis": 5
+    },
+    {
+      "ref": "R410",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J5_DIR_SINK"
+      ],
+      "at": [
+        80,
+        44
+      ],
+      "sch": [
+        483.87,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "ad511b44-b899-4ac9-b4b9-f198e2683d4d",
+      "axis": 5
+    },
+    {
+      "ref": "J106",
+      "val": "AXIS 6 MCU IN 3V3",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J6_STEP_CMD",
+        "GND",
+        "J6_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        92,
+        38
+      ],
+      "sch": [
+        570.23,
+        275.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "d08fac7c-c336-469b-bb6e-d45fcb5d33e6",
+      "axis": 6
+    },
+    {
+      "ref": "J206",
+      "val": "AXIS 6 DRIVER 5V",
+      "sym": "JST_XH_3",
+      "nets": [
+        "5V_OPTO",
+        "J6_PUL_SINK",
+        "J6_DIR_SINK"
+      ],
+      "at": [
+        111,
+        38
+      ],
+      "sch": [
+        734.0600000000001,
+        275.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "d0cd4b88-abdd-4a5b-9df5-57e02885c284",
+      "axis": 6
+    },
+    {
+      "ref": "U6",
+      "val": "SN74LVC2G08DCT",
+      "sym": "SN74LVC2G08DCT",
+      "nets": [
+        "J6_STEP_CMD",
+        "PERMIT_QUAL_3V3",
+        "J6_DIR_GATED",
+        "GND",
+        "J6_DIR_CMD",
+        "PERMIT_QUAL_3V3",
+        "J6_STEP_GATED",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        100,
+        49
+      ],
+      "sch": [
+        640.08,
+        318.77
+      ],
+      "ori": 0,
+      "uuid": "95c663de-eefc-4989-9417-d86637b742c6",
+      "axis": 6
+    },
+    {
+      "ref": "C6",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        100,
+        53
+      ],
+      "sch": [
+        642.62,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "cc932a73-eab4-4a11-bb91-2e693f614d0e",
+      "axis": 6
+    },
+    {
+      "ref": "Q11",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J6_STEP_GATE",
+        "GND",
+        "J6_PUL_SINK"
+      ],
+      "at": [
+        111,
+        49
+      ],
+      "sch": [
+        712.47,
+        317.5
+      ],
+      "ori": 0,
+      "uuid": "19cd2362-7d86-4145-ac8e-fa1b079a0157",
+      "axis": 6
+    },
+    {
+      "ref": "R111",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J6_STEP_CMD",
+        "GND"
+      ],
+      "at": [
+        89,
+        45
+      ],
+      "sch": [
+        570.23,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "94a776bc-ab7e-48bb-af50-908d5770b066",
+      "axis": 6
+    },
+    {
+      "ref": "R211",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J6_STEP_GATED",
+        "J6_STEP_GATE"
+      ],
+      "at": [
+        106,
+        48
+      ],
+      "sch": [
+        712.47,
+        351.79
+      ],
+      "ori": 0,
+      "uuid": "99e1df41-12bc-4bc2-88af-f03dc7c0704c",
+      "axis": 6
+    },
+    {
+      "ref": "R311",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J6_STEP_GATE",
+        "GND"
+      ],
+      "at": [
+        106,
+        53
+      ],
+      "sch": [
+        712.47,
+        381.0
+      ],
+      "ori": 0,
+      "uuid": "b564bd13-9394-4989-a3b4-fa47a3c0cfdb",
+      "axis": 6
+    },
+    {
+      "ref": "R411",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J6_PUL_SINK"
+      ],
+      "at": [
+        111,
+        44
+      ],
+      "sch": [
+        712.47,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "6b41b166-3613-44b7-8a9d-b2e21125b38d",
+      "axis": 6
+    },
+    {
+      "ref": "Q12",
+      "val": "AO3400A",
+      "sym": "AO3400A",
+      "nets": [
+        "J6_DIR_GATE",
+        "GND",
+        "J6_DIR_SINK"
+      ],
+      "at": [
+        120,
+        49
+      ],
+      "sch": [
+        744.22,
+        317.5
+      ],
+      "ori": 0,
+      "uuid": "64381343-f43a-4f4b-9835-76d8446a3252",
+      "axis": 6
+    },
+    {
+      "ref": "R112",
+      "val": "47k input pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J6_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        95,
+        45
+      ],
+      "sch": [
+        601.98,
+        355.6
+      ],
+      "ori": 0,
+      "uuid": "108ff592-0d32-40a8-9fc9-0fc860e0d7e5",
+      "axis": 6
+    },
+    {
+      "ref": "R212",
+      "val": "220R gate series",
+      "sym": "R_0603",
+      "nets": [
+        "J6_DIR_GATED",
+        "J6_DIR_GATE"
+      ],
+      "at": [
+        115,
+        48
+      ],
+      "sch": [
+        744.22,
+        351.79
+      ],
+      "ori": 0,
+      "uuid": "0f4f00bf-3b3d-4ff3-b0ed-a02c563fba29",
+      "axis": 6
+    },
+    {
+      "ref": "R312",
+      "val": "10k gate pull down",
+      "sym": "R_0603",
+      "nets": [
+        "J6_DIR_GATE",
+        "GND"
+      ],
+      "at": [
+        115,
+        53
+      ],
+      "sch": [
+        744.22,
+        381.0
+      ],
+      "ori": 0,
+      "uuid": "3a9bfbd9-793a-4970-8d78-66915c82d757",
+      "axis": 6
+    },
+    {
+      "ref": "R412",
+      "val": "2.2k 5V drain pull up",
+      "sym": "R_0603",
+      "nets": [
+        "5V_OPTO",
+        "J6_DIR_SINK"
+      ],
+      "at": [
+        120,
+        44
+      ],
+      "sch": [
+        744.22,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "1bba5715-fdac-4efd-acd0-c2034a6b9ff4",
+      "axis": 6
+    },
+    {
+      "ref": "J301",
+      "val": "REGULATED 3V3 / 5V ONLY",
+      "sym": "JST_XH_5",
+      "nets": [
+        "3V3_LOGIC",
+        "GND",
+        "GND",
+        "5V_OPTO",
+        "GND"
+      ],
+      "at": [
+        12,
+        65
+      ],
+      "sch": [
+        52.07,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "b255e7fe-a373-45a8-9b4c-80ccb4800a4b",
+      "axis": null
+    },
+    {
+      "ref": "J302",
+      "val": "EXTERNAL 3V3 PERMIT DRY CONTACT",
+      "sym": "JST_XH_2",
+      "nets": [
+        "3V3_LOGIC",
+        "PERMIT_RAW_CONTACT"
+      ],
+      "at": [
+        30,
+        65
+      ],
+      "sch": [
+        124.46000000000001,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "a280e1c2-67c9-4054-8a3a-63f2c9dcb087",
+      "axis": null
+    },
+    {
+      "ref": "R501",
+      "val": "330R permit input series",
+      "sym": "R_0603",
+      "nets": [
+        "PERMIT_RAW_CONTACT",
+        "PERMIT_RAW_FILT"
+      ],
+      "at": [
+        41,
+        63
+      ],
+      "sch": [
+        204.47,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "c448ebd5-2d57-4816-8d77-9281cb1b81ef",
+      "axis": null
+    },
+    {
+      "ref": "R502",
+      "val": "2.2k permit default low",
+      "sym": "R_0603",
+      "nets": [
+        "PERMIT_RAW_FILT",
+        "GND"
+      ],
+      "at": [
+        46,
+        63
+      ],
+      "sch": [
+        267.97,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "094fc0f1-bafb-4317-babf-13a1be7ceedf",
+      "axis": null
+    },
+    {
+      "ref": "U7",
+      "val": "SN74LVC1G17DBV",
+      "sym": "SN74LVC1G17DBV",
+      "nets": [
+        null,
+        "PERMIT_RAW_FILT",
+        "GND",
+        "PERMIT_QUAL_3V3",
+        "3V3_LOGIC"
+      ],
+      "at": [
+        53,
+        64
+      ],
+      "sch": [
+        340.36,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "25a81bb4-99bb-4273-8ae9-006b2ec2e3e3",
+      "axis": null
+    },
+    {
+      "ref": "C7",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        58,
+        64
+      ],
+      "sch": [
+        410.21,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "74fe56b1-44b8-486f-8148-15ec0cc14e0c",
+      "axis": null
+    },
+    {
+      "ref": "R503",
+      "val": "10k conditioned permit pull down",
+      "sym": "R_0603",
+      "nets": [
+        "PERMIT_QUAL_3V3",
+        "GND"
+      ],
+      "at": [
+        64,
+        62
+      ],
+      "sch": [
+        480.06,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "3ef6b3d1-5291-440d-95ff-97985d8938ed",
+      "axis": null
+    },
+    {
+      "ref": "C8",
+      "val": "4.7uF 16V X7R",
+      "sym": "C_0805",
+      "nets": [
+        "3V3_LOGIC",
+        "GND"
+      ],
+      "at": [
+        72,
+        63
+      ],
+      "sch": [
+        553.72,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "fd01d068-bb04-4306-b93f-1d654671a67f",
+      "axis": null
+    },
+    {
+      "ref": "C9",
+      "val": "10uF 16V X7R",
+      "sym": "C_0805",
+      "nets": [
+        "5V_OPTO",
+        "GND"
+      ],
+      "at": [
+        82,
+        63
+      ],
+      "sch": [
+        624.84,
+        485.14
+      ],
+      "ori": 0,
+      "uuid": "775389cf-8c17-4ce3-8ae0-649d90804f76",
+      "axis": null
+    },
+    {
+      "ref": "#FLG01",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "3V3_LOGIC"
+      ],
+      "at": null,
+      "sch": [
+        730.25,
+        482.6
+      ],
+      "ori": 0,
+      "uuid": "8fdc05ae-db57-4895-af3e-ad9c5060f75c",
+      "axis": null
+    },
+    {
+      "ref": "#FLG02",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "GND"
+      ],
+      "at": null,
+      "sch": [
+        764.54,
+        482.6
+      ],
+      "ori": 0,
+      "uuid": "00c0d410-19da-4eaf-a809-f1d47865ed5e",
+      "axis": null
+    },
+    {
+      "ref": "#FLG03",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "5V_OPTO"
+      ],
+      "at": null,
+      "sch": [
+        800.1,
+        482.6
+      ],
+      "ori": 0,
+      "uuid": "38480a96-ceb1-496a-9302-c4e786bdfb9b",
+      "axis": null
+    }
+  ],
+  "netCount": 54,
+  "nativeFootprints": 97,
+  "status": "PLACEMENT ONLY, UNROUTED, NO PHYSICAL RELEASE"
+}

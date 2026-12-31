@@ -1,0 +1,2669 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Arm_Command_Interface_RevB.kicad_sch</source>
+    <date>2026-12-31T17:09:00</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Robotic ARM - 6-axis low-voltage command interface</title>
+        <company/>
+        <rev>B trial 01</rev>
+        <date/>
+        <source>Arm_Command_Interface_RevB.kicad_sch</source>
+        <comment number="1" value="Command inhibit only; external independent stop, retention and enable required"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9d7a67b3-d470-47f5-b8a2-301fd4ac4c9c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>923db4fd-c4dd-438e-b92c-b913fa1098e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51a55ccd-783c-42ef-9556-80fa444657ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8460ca77-d014-4084-8c7c-217d3f4f67eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b0539e4-dcbe-4c9a-8fd6-e825cf210354</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc932a73-eab4-4a11-bb91-2e693f614d0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74fe56b1-44b8-486f-8148-15ec0cc14e0c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>4.7uF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0805" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd01d068-bb04-4306-b93f-1d654671a67f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>10uF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="C_0805" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>775389cf-8c17-4ce3-8ae0-649d90804f76</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>AXIS 1 MCU IN 3V3</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>67b8a69d-9853-49f0-986e-5dc361385cc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>AXIS 2 MCU IN 3V3</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6367f9a3-b2e4-4ea9-8edc-8227b539ea37</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J103">
+      <value>AXIS 3 MCU IN 3V3</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>471fffb5-e246-41a9-93b8-31f5b598294c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J104">
+      <value>AXIS 4 MCU IN 3V3</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cae29ea8-61fa-4862-b326-7f19f1aed1a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J105">
+      <value>AXIS 5 MCU IN 3V3</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fff5a34b-e8db-495d-96bc-af33aa8d370f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J106">
+      <value>AXIS 6 MCU IN 3V3</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d08fac7c-c336-469b-bb6e-d45fcb5d33e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J201">
+      <value>AXIS 1 DRIVER 5V</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b87bca15-77e5-429c-9ccc-0345da8bc862</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J202">
+      <value>AXIS 2 DRIVER 5V</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bbbcef9-3e37-4187-8b84-c4b5715cc613</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J203">
+      <value>AXIS 3 DRIVER 5V</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d96c7080-ffaa-4ba2-b87e-d5ee0da773b3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J204">
+      <value>AXIS 4 DRIVER 5V</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e5b85abb-309b-40e7-92ed-fcb2b5143e4b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J205">
+      <value>AXIS 5 DRIVER 5V</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bc68b4b-9873-4239-a91c-e0336c112cea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J206">
+      <value>AXIS 6 DRIVER 5V</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d0cd4b88-abdd-4a5b-9df5-57e02885c284</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J301">
+      <value>REGULATED 3V3 / 5V ONLY</value>
+      <footprint>Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_5" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b255e7fe-a373-45a8-9b4c-80ccb4800a4b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J302">
+      <value>EXTERNAL 3V3 PERMIT DRY CONTACT</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="JST_XH_2" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a280e1c2-67c9-4054-8a3a-63f2c9dcb087</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96a97bf2-e4fc-40a0-b548-356b1f153c28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7abb167e-2fe4-498c-bcda-07a25cd74177</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f5b5b32e-3c51-43b8-afa1-df70f7dcd9d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0785f23b-bcfa-48bb-a158-e814aa4c9ce9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8ae6975-ce53-4ad4-a861-5f344b4aa767</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q6">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22956dc3-7fa0-4bdc-8674-f8e217e921b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q7">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd73f708-f17c-49ec-90cb-d82c5984b59f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q8">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>370b5c55-cd74-42f9-9f76-8ecbb49752d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q9">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74b6c8a1-dd1a-40df-a0f6-8400a3c04648</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q10">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5bda949-4442-4141-81b7-6df88fcea5d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q11">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>19cd2362-7d86-4145-ac8e-fa1b079a0157</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q12">
+      <value>AO3400A</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="AO3400A" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>64381343-f43a-4f4b-9835-76d8446a3252</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96b7a47e-1d02-4bea-a5fc-5d1718c92fc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6b7871f-a6d3-4d73-906b-e34fb8176e60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>591e0dc6-2640-4fcc-a168-770ec8f8d4ea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4f8a5f4-8aac-4697-9bff-cb4cc52d588b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a5fca89-6c56-4db8-9908-7bdbae03025e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58378a6e-294d-4872-80f9-02c54c07318c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R107">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>468d34d1-f2b4-434a-8b42-c58b94bb62f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R108">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2a82a26-f3d3-4521-af6d-6c5974994f28</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R109">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e059a14d-b251-4025-b1d4-06ee20e75070</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R110">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>900fd030-87b6-428f-9574-bd7f823d749a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R111">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94a776bc-ab7e-48bb-af50-908d5770b066</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R112">
+      <value>47k input pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>108ff592-0d32-40a8-9fc9-0fc860e0d7e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbbec216-68c3-4a2b-9bba-088acddf155e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R202">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b5910c1-d98c-4581-94ee-b1ad72ab4196</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c7539db6-c2ac-4d33-88d3-10498317a26f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R204">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5967e01e-4bba-4449-9b46-649007b881bf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R205">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>749f28f0-c9f7-4ad7-aeae-8df0a534e247</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R206">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>487bef7e-914c-47d4-b6b7-a502e9a6190d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R207">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cf8ea5b2-2cec-45ca-aadb-7549fd55a7c4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R208">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfc6b188-f2f9-4305-9bda-ef3abb9bf951</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R209">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4cd55465-6215-43c4-94c9-7e410ab5dfeb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R210">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d1b8c04-60ab-4cfb-b256-1506fda79781</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R211">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>99e1df41-12bc-4bc2-88af-f03dc7c0704c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R212">
+      <value>220R gate series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f4f00bf-3b3d-4ff3-b0ed-a02c563fba29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b046d24-ec53-4fca-9be8-9c6c3da2104a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>217337ff-5cb1-46d7-a114-bd5ec21a04f0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9726eb49-700e-4e0b-88d6-904933408402</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e71dc21f-4a31-4494-ae99-feda40fd43e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R305">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79cef22e-595e-499a-ae46-6e543333b8a0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R306">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ec348c79-c05d-4f2c-9771-3e80ebe6c6b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R307">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a775ec9c-b436-46b9-905a-5f82f8a9c99f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R308">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>50430892-cd8e-445a-9a4e-750a3b86fd8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R309">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5873a5a6-4cda-4b9a-8006-8ec7e5e4fef6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R310">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5018f521-1a08-48d2-ad4d-233ca0d1588e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R311">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b564bd13-9394-4989-a3b4-fa47a3c0cfdb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R312">
+      <value>10k gate pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3a9bfbd9-793a-4970-8d78-66915c82d757</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R401">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d889eedc-bff4-4385-ae6a-f2aeaa90f7e9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R402">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f06a6333-ad23-4f2e-9e81-a04cd8913fff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R403">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a1f52e2-61ad-4fbc-84e5-138adf62de1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R404">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b501bdd9-c988-4ae7-8e70-94fd2b15c34f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R405">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e07182e0-4b14-45cf-b798-c7933831a294</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R406">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c89cb04d-9f82-4ace-b2f3-f62982dd3da2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R407">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d92768c9-9248-49ef-bb6d-5fed3f1ca2bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R408">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0667e238-c250-4fda-abc6-e889f9196dbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R409">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0d5d9a85-f559-4df0-85fb-64fd8860d3fd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R410">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad511b44-b899-4ac9-b4b9-f198e2683d4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R411">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6b41b166-3613-44b7-8a9d-b2e21125b38d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R412">
+      <value>2.2k 5V drain pull up</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1bba5715-fdac-4efd-acd0-c2034a6b9ff4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R501">
+      <value>330R permit input series</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c448ebd5-2d57-4816-8d77-9281cb1b81ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R502">
+      <value>2.2k permit default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>094fc0f1-bafb-4317-babf-13a1be7ceedf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R503">
+      <value>10k conditioned permit pull down</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3ef6b3d1-5291-440d-95ff-97985d8938ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>SN74LVC2G08DCT</value>
+      <footprint>ArmCmdFootprints:DCT0008A_TI</footprint>
+      <fields>
+        <field name="Footprint">ArmCmdFootprints:DCT0008A_TI</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC2G08DCT" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3f989a02-fe8e-423c-8b72-4f698c954282</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>SN74LVC2G08DCT</value>
+      <footprint>ArmCmdFootprints:DCT0008A_TI</footprint>
+      <fields>
+        <field name="Footprint">ArmCmdFootprints:DCT0008A_TI</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC2G08DCT" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>318059d1-c9eb-4240-97d6-840b334c1460</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>SN74LVC2G08DCT</value>
+      <footprint>ArmCmdFootprints:DCT0008A_TI</footprint>
+      <fields>
+        <field name="Footprint">ArmCmdFootprints:DCT0008A_TI</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC2G08DCT" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee245450-2d02-4e0d-bf79-4f765bd48bde</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>SN74LVC2G08DCT</value>
+      <footprint>ArmCmdFootprints:DCT0008A_TI</footprint>
+      <fields>
+        <field name="Footprint">ArmCmdFootprints:DCT0008A_TI</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC2G08DCT" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f64988ab-01c1-4f47-a366-3e24bc144471</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>SN74LVC2G08DCT</value>
+      <footprint>ArmCmdFootprints:DCT0008A_TI</footprint>
+      <fields>
+        <field name="Footprint">ArmCmdFootprints:DCT0008A_TI</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC2G08DCT" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>038d934e-08b7-4248-908d-ac0560636bda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>SN74LVC2G08DCT</value>
+      <footprint>ArmCmdFootprints:DCT0008A_TI</footprint>
+      <fields>
+        <field name="Footprint">ArmCmdFootprints:DCT0008A_TI</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC2G08DCT" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95c663de-eefc-4989-9417-d86637b742c6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>SN74LVC1G17DBV</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCmd" part="SN74LVC1G17DBV" description=""/>
+      <property name="Sheetname" value="Arm_Command_Interface_RevB"/>
+      <property name="Sheetfile" value="Arm_Command_Interface_RevB.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25a81bb4-99bb-4273-8ae9-006b2ec2e3e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ArmCmd" part="AO3400A">
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">AO3400A</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="C_0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="C_0805">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_0805</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="JST_XH_2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="JST_XH_3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="JST_XH_4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="JST_XH_5">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_5</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+        <pin num="5" name="PIN5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="R_0603">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="SN74LVC1G17DBV">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G17DBV</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCmd" part="SN74LVC2G08DCT">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC2G08DCT</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1A" type="input"/>
+        <pin num="2" name="1B" type="input"/>
+        <pin num="3" name="2Y" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="2A" type="input"/>
+        <pin num="6" name="2B" type="input"/>
+        <pin num="7" name="1Y" type="output"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ArmCmd">
+      <uri>${KIPRJMOD}/ArmCmd.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3_LOGIC" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J301" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J302" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U3" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U4" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U5" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U6" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="2" name="/5V_OPTO" class="Default">
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J201" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J202" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J203" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J204" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J205" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J206" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J301" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R401" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R402" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R403" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R404" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R405" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R406" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R407" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R408" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R409" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R410" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R411" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R412" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J101" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J102" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J103" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J103" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J104" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J104" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J105" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J105" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J106" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J106" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J301" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J301" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="J301" pin="5" pinfunction="PIN5_5" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q10" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q11" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q12" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q7" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q8" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q9" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R104" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R105" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R106" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R107" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R108" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R109" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R110" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R111" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R112" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R303" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R304" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R305" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R306" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R307" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R308" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R309" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R310" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R311" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R312" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R502" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R503" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U4" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U5" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U6" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U7" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="4" name="/J1_DIR_CMD" class="Default">
+      <node ref="J101" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="5" name="/J1_DIR_GATE" class="Default">
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R302" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/J1_DIR_GATED" class="Default">
+      <node ref="R202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="7" name="/J1_DIR_SINK" class="Default">
+      <node ref="J201" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R402" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="8" name="/J1_PUL_SINK" class="Default">
+      <node ref="J201" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R401" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="9" name="/J1_STEP_CMD" class="Default">
+      <node ref="J101" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="10" name="/J1_STEP_GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R301" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/J1_STEP_GATED" class="Default">
+      <node ref="R201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="12" name="/J2_DIR_CMD" class="Default">
+      <node ref="J102" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R104" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="13" name="/J2_DIR_GATE" class="Default">
+      <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R204" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R304" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/J2_DIR_GATED" class="Default">
+      <node ref="R204" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="15" name="/J2_DIR_SINK" class="Default">
+      <node ref="J202" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R404" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="16" name="/J2_PUL_SINK" class="Default">
+      <node ref="J202" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R403" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="17" name="/J2_STEP_CMD" class="Default">
+      <node ref="J102" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="18" name="/J2_STEP_GATE" class="Default">
+      <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R203" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R303" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="/J2_STEP_GATED" class="Default">
+      <node ref="R203" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="20" name="/J3_DIR_CMD" class="Default">
+      <node ref="J103" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R106" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="21" name="/J3_DIR_GATE" class="Default">
+      <node ref="Q6" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R206" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R306" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="22" name="/J3_DIR_GATED" class="Default">
+      <node ref="R206" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="23" name="/J3_DIR_SINK" class="Default">
+      <node ref="J203" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R406" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="24" name="/J3_PUL_SINK" class="Default">
+      <node ref="J203" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R405" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="25" name="/J3_STEP_CMD" class="Default">
+      <node ref="J103" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R105" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="26" name="/J3_STEP_GATE" class="Default">
+      <node ref="Q5" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R205" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R305" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="27" name="/J3_STEP_GATED" class="Default">
+      <node ref="R205" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="28" name="/J4_DIR_CMD" class="Default">
+      <node ref="J104" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R108" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="29" name="/J4_DIR_GATE" class="Default">
+      <node ref="Q8" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R208" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R308" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="30" name="/J4_DIR_GATED" class="Default">
+      <node ref="R208" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="31" name="/J4_DIR_SINK" class="Default">
+      <node ref="J204" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="Q8" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R408" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="32" name="/J4_PUL_SINK" class="Default">
+      <node ref="J204" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="Q7" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R407" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="33" name="/J4_STEP_CMD" class="Default">
+      <node ref="J104" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R107" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="34" name="/J4_STEP_GATE" class="Default">
+      <node ref="Q7" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R207" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R307" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="35" name="/J4_STEP_GATED" class="Default">
+      <node ref="R207" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="36" name="/J5_DIR_CMD" class="Default">
+      <node ref="J105" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R110" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="37" name="/J5_DIR_GATE" class="Default">
+      <node ref="Q10" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R210" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R310" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="38" name="/J5_DIR_GATED" class="Default">
+      <node ref="R210" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="39" name="/J5_DIR_SINK" class="Default">
+      <node ref="J205" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="Q10" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R410" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="40" name="/J5_PUL_SINK" class="Default">
+      <node ref="J205" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="Q9" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R409" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="41" name="/J5_STEP_CMD" class="Default">
+      <node ref="J105" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R109" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="42" name="/J5_STEP_GATE" class="Default">
+      <node ref="Q9" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R209" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R309" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="43" name="/J5_STEP_GATED" class="Default">
+      <node ref="R209" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="44" name="/J6_DIR_CMD" class="Default">
+      <node ref="J106" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R112" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="2A_5" pintype="input"/>
+    </net>
+    <net code="45" name="/J6_DIR_GATE" class="Default">
+      <node ref="Q12" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R212" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R312" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="46" name="/J6_DIR_GATED" class="Default">
+      <node ref="R212" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="2Y_3" pintype="output"/>
+    </net>
+    <net code="47" name="/J6_DIR_SINK" class="Default">
+      <node ref="J206" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="Q12" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R412" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="48" name="/J6_PUL_SINK" class="Default">
+      <node ref="J206" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="Q11" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="R411" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="49" name="/J6_STEP_CMD" class="Default">
+      <node ref="J106" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R111" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="1A_1" pintype="input"/>
+    </net>
+    <net code="50" name="/J6_STEP_GATE" class="Default">
+      <node ref="Q11" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R211" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R311" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="51" name="/J6_STEP_GATED" class="Default">
+      <node ref="R211" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="7" pinfunction="1Y_7" pintype="output"/>
+    </net>
+    <net code="52" name="/PERMIT_QUAL_3V3" class="Default">
+      <node ref="R503" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U1" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U2" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U2" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U3" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U3" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U4" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U4" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U5" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U5" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U6" pin="2" pinfunction="1B_2" pintype="input"/>
+      <node ref="U6" pin="6" pinfunction="2B_6" pintype="input"/>
+      <node ref="U7" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="53" name="/PERMIT_RAW_CONTACT" class="Default">
+      <node ref="J302" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R501" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="54" name="/PERMIT_RAW_FILT" class="Default">
+      <node ref="R501" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R502" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="55" name="unconnected-(U7-NC-Pad1)" class="Default">
+      <node ref="U7" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

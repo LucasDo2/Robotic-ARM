@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "ArmCmd") (type "KiCad") (uri "${KIPRJMOD}/ArmCmd.kicad_sym") (options "") (descr "Arm command interface symbols")))

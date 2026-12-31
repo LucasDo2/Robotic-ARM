@@ -1,0 +1,32 @@
+{
+  "expectedPinCount": 258,
+  "xmlPinCount": 258,
+  "boardPinCount": 258,
+  "xmlMismatch": [],
+  "pcbMismatch": [],
+  "extraXmlPins": [],
+  "extraBoardPins": [],
+  "tracks": 646,
+  "vias": 58,
+  "layerCount": 2,
+  "zoneFill": [
+    {
+      "name": "Front GND return",
+      "layer": "F.Cu",
+      "net": "/GND",
+      "filled": true
+    },
+    {
+      "name": "Rear GND return",
+      "layer": "B.Cu",
+      "net": "/GND",
+      "filled": true
+    }
+  ],
+  "totalTraceLengthMm": 2097.100051551096,
+  "powerNetTraceLengthMm": {
+    "/GND": 515.2529771342491,
+    "/5V_OPTO": 323.19917927807734,
+    "/3V3_LOGIC": 291.02123535031706
+  }
+}

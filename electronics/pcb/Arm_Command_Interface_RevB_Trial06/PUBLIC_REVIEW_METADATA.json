@@ -1,0 +1,29 @@
+{
+  "purpose": "Public-review metadata only; no geometry or net changes. Native reports refer to original local validated files.",
+  "files": [
+    {
+      "path": "Arm_Command_Interface_RevB.kicad_pcb",
+      "size": 952477,
+      "sha": "ccbe789e860af80959ef436dffabdb7b00e63bb7",
+      "originalSha256": "2eaaff4165c760389fac36bb83f1f50b53922e2fe9cf106db9798117e2c9ba31",
+      "sha256": "54b68f29317a033c643fea1ad4454aeeeeabae04db18d14d01afce36647f085e",
+      "metadataEdits": 2
+    },
+    {
+      "path": "pinned_footprints/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+      "size": 2040,
+      "sha": "f83415439e3792498dad585c5308f7501d3c65d3",
+      "originalSha256": "e890bdf55fa18fc6df6878eb1b5251a991e1b93985509175eb269d3d002880b4",
+      "sha256": "19a5686553b180ac6776689a2576d40037bb5b1fa09f787fc1eaefbe11045430",
+      "metadataEdits": 1
+    },
+    {
+      "path": "Native_Trial02.xml",
+      "size": 102054,
+      "sha": "4af88f5e014caa5e9f61a6a6911ed66da9970da0",
+      "originalSha256": "9ca4b8b2e3f6f6b46b123b2456bb9fec1187c6a3939dde874544a2a20f3db4ee",
+      "sha256": "50dd74a56f21e52b7f77e14ae14c6c3ef0289e839194baa165ea33ade5592cc5",
+      "metadataEdits": 1
+    }
+  ]
+}
