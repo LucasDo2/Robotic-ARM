@@ -9,3 +9,12 @@ These neutral STEP/B-rep prototypes preserve the original visible B1 assembly an
 Refer to the paired fit JSON and engineering log. No fabrication approval or load rating.
 
 All STEP trial solids are in [6DOF_Integration_Trial_Models.step.zip](6DOF_Integration_Trial_Models.step.zip). Extract to a CAD workspace. Editable generator scripts are in [source/](source/); they expect the project directory and baseline archive extracted to baseline/ and OpenCascade Python 8, using the original local shape data. Design source remains separate from the original native Onshape workspace.
+
+## Full integrated pre-budget prototype — Trial15 (31 December 2026)
+
+- [Download editable full assembly STEP Archive](Robotic_ARM_B1_Integrated_Prototype_Trial15.step.zip) (10,725,866 bytes; LZMA ZIP, test extraction CRC passes; use 7-Zip or Python 3 zipfile if the OS archive utility does not support LZMA). SHA-256: `7d66e67dba7899713611d5af77aaa22f5f23ba7ff5984836164dea25d138ced3`.
+- [Updated modular STEP trials 07, 09, 10, 14 with paired fit reports](6DOF_Refined_PreBudget_Trials_07_09_10_14.step.zip).
+- [Assembly manifest](Robotic_ARM_B1_Integrated_Prototype_Trial15.manifest.json), [native reimport and static harness summary](Trial15_validation_summary.json), [exact static harness intersection report](Trial15_harness_exact_neutral_audit.json), [actual render](../../docs/images/Integrated_Trial15_cover.png).
+- 625 leaves, 661 solids, 11 named component groups plus root. Nine reimport validity flags, including eight inherited from original translation and one replacement base enclosure. All 25 swept cable-envelope solids are valid individually, but 121 positive-volume intersections remain (115 wire/wire pairs including common junctions; six terminal-rail intersections). Exhaustive dynamic validation and actual component qualification remain open.
+
+**Historical candidate, not approved for build.** This integrated drive choice is now disqualified on budget: the six new motors alone list at $403.53 before shipping/tax against a revised $315 project cap. Re-select actuators/driver architecture and regenerate the enclosure/loom. Preserve the original Onshape native CAD. The source scripts reproduce the parts in sequence using extracted baseline and trial STEP files, route JSON, and the native PCB substrate STEP; Trial15 assembly is directly editable imported B-rep geometry, not a reconstructed Onshape feature tree. Do not use the model for purchasing or fabrication until both cost and engineering release gates pass.

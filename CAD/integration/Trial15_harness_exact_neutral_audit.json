@@ -1,0 +1,784 @@
+{
+  "results": [
+    {
+      "name": "J1 base signal/power sleeve",
+      "valid": true,
+      "candidates": 116,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J1 internal signal branch",
+          "volumeMm3": 7.920894149692693,
+          "otherIsCable": true
+        },
+        {
+          "other": "J1 internal field branch",
+          "volumeMm3": 31.813418399813685,
+          "otherIsCable": true
+        },
+        {
+          "other": "J2 internal signal branch",
+          "volumeMm3": 30.84941962019399,
+          "otherIsCable": true
+        },
+        {
+          "other": "J2 internal field branch",
+          "volumeMm3": 26.418699260483617,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 4.948497848721366,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 3.141428345708691,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 15.677481501642655,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 13.735297476670251,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 2.614690722649633,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 1.9563146912420089,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J2 shoulder sleeve",
+      "valid": true,
+      "candidates": 23,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J2 internal signal branch",
+          "volumeMm3": 7.8797890060073295,
+          "otherIsCable": true
+        },
+        {
+          "other": "J2 internal field branch",
+          "volumeMm3": 31.572461972706364,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 26.680363880981822,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 21.29945505906859,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 26.552271722012627,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 24.001030031822552,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 11.460037560100844,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 9.654922199253937,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 0.12064853111328339,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 0.03033488288704443,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J3 upper reducer sleeve",
+      "valid": true,
+      "candidates": 17,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 7.820256955129324,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 31.17820605152604,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 36.319832220624185,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 33.880312531318914,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 23.607600567367005,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 20.830273374646953,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 6.514564116368997,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 5.091449678894822,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J4 upper-drive sleeve",
+      "valid": true,
+      "candidates": 115,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J5 wrist-A sleeve",
+          "volumeMm3": 445.3272266167561,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 wrist-B sleeve",
+          "volumeMm3": 575.1940525403887,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 7.9784271789201915,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 32.11698228178912,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 35.294163583365226,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 32.40839831479467,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 19.62638448537965,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 16.69332653407474,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J5 wrist-A sleeve",
+      "valid": true,
+      "candidates": 438,
+      "positiveVolumeIntersections": [
+        {
+          "other": "G1 gripper sleeve - provisional terminal",
+          "volumeMm3": 228.86953447132953,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 7.957077640648756,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 32.00855843822402,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 33.82196836954381,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 30.35799628166508,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J6 wrist-B sleeve",
+      "valid": true,
+      "candidates": 521,
+      "positiveVolumeIntersections": [
+        {
+          "other": "G1 gripper sleeve - provisional terminal",
+          "volumeMm3": 567.0574589578879,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 7.929240804354957,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 31.860343960958797,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "G1 gripper sleeve - provisional terminal",
+      "valid": true,
+      "candidates": 494,
+      "positiveVolumeIntersections": []
+    },
+    {
+      "name": "J1 internal signal branch",
+      "valid": true,
+      "candidates": 12,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J2 internal signal branch",
+          "volumeMm3": 544.5006325343643,
+          "otherIsCable": true
+        },
+        {
+          "other": "J2 internal field branch",
+          "volumeMm3": 551.6992113749776,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 15.437746677017323,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 11.024322458427319,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 1058.6935857275146,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 1040.8351867884965,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 231.3269535467333,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 306.7942205426534,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 28.767375781110793,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J1 internal field branch",
+      "valid": true,
+      "candidates": 11,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J1 internal motor power offboard terminal branch",
+          "volumeMm3": 1.4607739084177054,
+          "otherIsCable": true
+        },
+        {
+          "other": "J2 internal signal branch",
+          "volumeMm3": 680.0642873321251,
+          "otherIsCable": true
+        },
+        {
+          "other": "J2 internal field branch",
+          "volumeMm3": 678.3866893834096,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 51.95409986308572,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 43.6795274222505,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 1421.3814345384571,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 1226.0080605001149,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 292.8563062065871,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 366.3331440312482,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 0.16946357554410896,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 31.69478476398934,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J1 internal motor power offboard terminal branch",
+      "valid": true,
+      "candidates": 12,
+      "positiveVolumeIntersections": [
+        {
+          "other": "Protected DC distribution terminal rail reserve",
+          "volumeMm3": 13.164432857670771,
+          "otherIsCable": false
+        }
+      ]
+    },
+    {
+      "name": "J2 internal signal branch",
+      "valid": true,
+      "candidates": 10,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J2 internal field branch",
+          "volumeMm3": 1520.8406237957408,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 288.9563204459103,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 286.16514707716755,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 1127.295480075195,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 1103.0693311766752,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 724.6898906698801,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 711.9405263003581,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 69.09278609352204,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 132.29072991825862,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J2 internal field branch",
+      "valid": true,
+      "candidates": 9,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J2 internal motor power offboard terminal branch",
+          "volumeMm3": 1.3169078452180771,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal signal branch",
+          "volumeMm3": 407.8213271188347,
+          "otherIsCable": true
+        },
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 395.18985914863134,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 1318.5973332392161,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 1292.6915645876975,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 1078.120773350117,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 887.1667955272964,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 106.07825011132317,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 169.1383421265615,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J2 internal motor power offboard terminal branch",
+      "valid": true,
+      "candidates": 10,
+      "positiveVolumeIntersections": [
+        {
+          "other": "Protected DC distribution terminal rail reserve",
+          "volumeMm3": 13.153743188803242,
+          "otherIsCable": false
+        }
+      ]
+    },
+    {
+      "name": "J3 internal signal branch",
+      "valid": true,
+      "candidates": 8,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J3 internal field branch",
+          "volumeMm3": 1210.8073074532192,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 728.7944826209828,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 742.6508723646682,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 810.4217856655873,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 789.8393984768695,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 438.8699866596844,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 430.9310965510166,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J3 internal field branch",
+      "valid": true,
+      "candidates": 7,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J3 internal motor power offboard terminal branch",
+          "volumeMm3": 1.125847065144549,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 820.6899336252034,
+          "otherIsCable": true
+        },
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 844.2150659068049,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 979.0591245748043,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 956.9507887337652,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 753.4869937832907,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 566.8136023953891,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J3 internal motor power offboard terminal branch",
+      "valid": true,
+      "candidates": 7,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J4 internal signal branch",
+          "volumeMm3": 0.03842240983434864,
+          "otherIsCable": true
+        },
+        {
+          "other": "Protected DC distribution terminal rail reserve",
+          "volumeMm3": 13.144171524976635,
+          "otherIsCable": false
+        }
+      ]
+    },
+    {
+      "name": "J4 internal signal branch",
+      "valid": true,
+      "candidates": 6,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J4 internal field branch",
+          "volumeMm3": 2772.607995183216,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 1360.9991288315593,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 1417.9013038316473,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 365.8093394412621,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 398.5917171541224,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J4 internal field branch",
+      "valid": true,
+      "candidates": 5,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J4 internal motor power offboard terminal branch",
+          "volumeMm3": 1.641089305675572,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal signal branch",
+          "volumeMm3": 1513.6294391984952,
+          "otherIsCable": true
+        },
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 1562.1803995469747,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 468.4578848543943,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 496.1141481247415,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J4 internal motor power offboard terminal branch",
+      "valid": true,
+      "candidates": 5,
+      "positiveVolumeIntersections": [
+        {
+          "other": "Protected DC distribution terminal rail reserve",
+          "volumeMm3": 13.135720261195312,
+          "otherIsCable": false
+        }
+      ]
+    },
+    {
+      "name": "J5 internal signal branch",
+      "valid": true,
+      "candidates": 4,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J5 internal field branch",
+          "volumeMm3": 2382.304620801484,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 1021.7139315516799,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 1074.6856072386015,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J5 internal field branch",
+      "valid": true,
+      "candidates": 3,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J5 internal motor power offboard terminal branch",
+          "volumeMm3": 1.5550433376650348,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal signal branch",
+          "volumeMm3": 1169.7893317541482,
+          "otherIsCable": true
+        },
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 1213.8167923933652,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J5 internal motor power offboard terminal branch",
+      "valid": true,
+      "candidates": 3,
+      "positiveVolumeIntersections": [
+        {
+          "other": "Protected DC distribution terminal rail reserve",
+          "volumeMm3": 13.12839151746764,
+          "otherIsCable": false
+        }
+      ]
+    },
+    {
+      "name": "J6 internal signal branch",
+      "valid": true,
+      "candidates": 2,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J6 internal field branch",
+          "volumeMm3": 1992.6147683001475,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J6 internal field branch",
+      "valid": true,
+      "candidates": 1,
+      "positiveVolumeIntersections": [
+        {
+          "other": "J6 internal motor power offboard terminal branch",
+          "volumeMm3": 1.448123606981407,
+          "otherIsCable": true
+        }
+      ]
+    },
+    {
+      "name": "J6 internal motor power offboard terminal branch",
+      "valid": true,
+      "candidates": 1,
+      "positiveVolumeIntersections": [
+        {
+          "other": "Protected DC distribution terminal rail reserve",
+          "volumeMm3": 13.122187137653317,
+          "otherIsCable": false
+        }
+      ]
+    }
+  ],
+  "note": "Exact BREP common on broadphase candidates, junctions not automatically waived. Static neutral only; functional terminal interfaces and dynamic motion review pending."
+}

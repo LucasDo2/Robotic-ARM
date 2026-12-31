@@ -1,0 +1,1046 @@
+{
+  "source": "Robotic_ARM_B1_Integrated_Prototype_Trial08.step",
+  "externalObstacleAABBs": 576,
+  "cabinetGlandSlotProposalMm": {
+    "x": [
+      15,
+      125
+    ],
+    "z": [
+      -55,
+      -25
+    ]
+  },
+  "routes": [
+    {
+      "name": "J1 base signal/power sleeve",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          132.98,
+          0.0,
+          92.21
+        ],
+        [
+          130.0,
+          0.0,
+          90.0
+        ],
+        [
+          110.0,
+          -60.0,
+          50.0
+        ],
+        [
+          50.0,
+          -130.0,
+          0.0
+        ],
+        [
+          20.0,
+          -140.0,
+          -40.0
+        ],
+        [
+          25.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 239.79944640352048,
+      "minGeometricFilletRadiusMm": 1.1753784091169424,
+      "conservativeAabbHits": [],
+      "startShiftMm": 3.71005390796413,
+      "endShiftMm": 5.385164807134504,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "J2 shoulder sleeve",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          48.0,
+          -218.0,
+          100.0
+        ],
+        [
+          50.0,
+          -220.0,
+          100.0
+        ],
+        [
+          40.0,
+          -140.0,
+          -40.0
+        ],
+        [
+          40.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 166.3833713387813,
+      "minGeometricFilletRadiusMm": 0.839274290633536,
+      "conservativeAabbHits": [],
+      "startShiftMm": 2.8284271247461903,
+      "endShiftMm": 2.0,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "J3 upper reducer sleeve",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          49.0,
+          -136.0,
+          394.0
+        ],
+        [
+          70.0,
+          -140.0,
+          390.0
+        ],
+        [
+          60.0,
+          -140.0,
+          -40.0
+        ],
+        [
+          55.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 457.2499913301974,
+      "minGeometricFilletRadiusMm": 2.4762126046387807,
+      "conservativeAabbHits": [
+        {
+          "segment": 0,
+          "part": "Axis candidate 2: Integrated motor rear envelope"
+        }
+      ],
+      "startShiftMm": 21.748563170931547,
+      "endShiftMm": 5.385164807134504,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "J4 upper-drive sleeve",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          126.0,
+          247.0,
+          277.0
+        ],
+        [
+          140.0,
+          250.0,
+          280.0
+        ],
+        [
+          160.0,
+          -40.0,
+          50.0
+        ],
+        [
+          120.0,
+          -130.0,
+          10.0
+        ],
+        [
+          80.0,
+          -140.0,
+          -40.0
+        ],
+        [
+          70.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 566.6107028339513,
+      "minGeometricFilletRadiusMm": 5.1752629497657665,
+      "conservativeAabbHits": [
+        {
+          "segment": 0,
+          "part": "Axis candidate 5: Integrated motor rear envelope"
+        }
+      ],
+      "startShiftMm": 14.628738838327793,
+      "endShiftMm": 10.198039027185569,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "J5 wrist-A sleeve",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          -42.0,
+          156.0,
+          363.0
+        ],
+        [
+          -20.0,
+          160.0,
+          360.0
+        ],
+        [
+          140.0,
+          120.0,
+          50.0
+        ],
+        [
+          130.0,
+          -70.0,
+          20.0
+        ],
+        [
+          100.0,
+          -150.0,
+          0.0
+        ],
+        [
+          100.0,
+          -140.0,
+          -40.0
+        ],
+        [
+          85.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 710.4290745900472,
+      "minGeometricFilletRadiusMm": 7.031631117191319,
+      "conservativeAabbHits": [
+        {
+          "segment": 0,
+          "part": "Axis candidate 3: Integrated motor rear envelope"
+        }
+      ],
+      "startShiftMm": 22.561028345356956,
+      "endShiftMm": 15.132745950421556,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "J6 wrist-B sleeve",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          -124.0,
+          156.0,
+          450.0
+        ],
+        [
+          -120.0,
+          160.0,
+          470.0
+        ],
+        [
+          -120.0,
+          180.0,
+          460.0
+        ],
+        [
+          50.0,
+          190.0,
+          240.0
+        ],
+        [
+          160.0,
+          110.0,
+          190.0
+        ],
+        [
+          150.0,
+          -130.0,
+          -10.0
+        ],
+        [
+          100.0,
+          -140.0,
+          -60.0
+        ],
+        [
+          100.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 870.351639482016,
+      "minGeometricFilletRadiusMm": 3.720312120082277,
+      "conservativeAabbHits": [
+        {
+          "segment": 0,
+          "part": "Axis candidate 4: Integrated motor rear envelope"
+        }
+      ],
+      "startShiftMm": 20.784609690826528,
+      "endShiftMm": 20.09975124224178,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "G1 gripper sleeve - provisional terminal",
+      "diameterMm": 8,
+      "waypointsMm": [
+        [
+          -430.0,
+          129.0,
+          390.0
+        ],
+        [
+          -430.0,
+          130.0,
+          390.0
+        ],
+        [
+          160.0,
+          140.0,
+          110.0
+        ],
+        [
+          140.0,
+          -150.0,
+          -20.0
+        ],
+        [
+          120.0,
+          -150.0,
+          -40.0
+        ],
+        [
+          115.0,
+          -138.0,
+          -40.0
+        ]
+      ],
+      "polylineLengthMm": 1013.8641695215922,
+      "minGeometricFilletRadiusMm": 0.45694328773126863,
+      "conservativeAabbHits": [],
+      "startShiftMm": 1.0,
+      "endShiftMm": 13.0,
+      "terminalStatus": "candidate port reserve; not vendor connector precision"
+    },
+    {
+      "name": "J1 internal signal branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          25,
+          -138,
+          -40
+        ],
+        [
+          25,
+          -109,
+          -40
+        ],
+        [
+          25,
+          -104,
+          -28
+        ],
+        [
+          -87.25,
+          -104,
+          -28
+        ],
+        [
+          -87.25,
+          -18,
+          -48
+        ],
+        [
+          -87.25,
+          -18,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 262.5449602185765,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J1 internal field branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          25,
+          -138,
+          -40
+        ],
+        [
+          25,
+          -109,
+          -40
+        ],
+        [
+          25,
+          -104,
+          -28
+        ],
+        [
+          -89.75,
+          -104,
+          -28
+        ],
+        [
+          -89.75,
+          -41,
+          -48
+        ],
+        [
+          -89.75,
+          -41,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 242.84841147864296,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J1 internal motor power offboard terminal branch",
+      "diameterMm": 7,
+      "waypointsMm": [
+        [
+          25,
+          -138,
+          -40
+        ],
+        [
+          25,
+          -109,
+          -40
+        ],
+        [
+          25,
+          -104,
+          -28
+        ],
+        [
+          35,
+          -104,
+          -28
+        ],
+        [
+          35,
+          12,
+          -48
+        ],
+        [
+          35,
+          12,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 189.7115117564973,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J2 internal signal branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          40,
+          -138,
+          -40
+        ],
+        [
+          40,
+          -109,
+          -40
+        ],
+        [
+          40,
+          -104,
+          -28
+        ],
+        [
+          -52.25,
+          -104,
+          -28
+        ],
+        [
+          -52.25,
+          -18,
+          -48
+        ],
+        [
+          -52.25,
+          -18,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 242.54496021857648,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J2 internal field branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          40,
+          -138,
+          -40
+        ],
+        [
+          40,
+          -109,
+          -40
+        ],
+        [
+          40,
+          -104,
+          -28
+        ],
+        [
+          -54.75,
+          -104,
+          -28
+        ],
+        [
+          -54.75,
+          -41,
+          -48
+        ],
+        [
+          -54.75,
+          -41,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 222.84841147864296,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J2 internal motor power offboard terminal branch",
+      "diameterMm": 7,
+      "waypointsMm": [
+        [
+          40,
+          -138,
+          -40
+        ],
+        [
+          40,
+          -109,
+          -40
+        ],
+        [
+          40,
+          -104,
+          -28
+        ],
+        [
+          49,
+          -104,
+          -28
+        ],
+        [
+          49,
+          12,
+          -48
+        ],
+        [
+          49,
+          12,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 188.7115117564973,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J3 internal signal branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          55,
+          -138,
+          -40
+        ],
+        [
+          55,
+          -109,
+          -40
+        ],
+        [
+          55,
+          -104,
+          -28
+        ],
+        [
+          -17.25,
+          -104,
+          -28
+        ],
+        [
+          -17.25,
+          -18,
+          -48
+        ],
+        [
+          -17.25,
+          -18,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 222.54496021857648,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J3 internal field branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          55,
+          -138,
+          -40
+        ],
+        [
+          55,
+          -109,
+          -40
+        ],
+        [
+          55,
+          -104,
+          -28
+        ],
+        [
+          -19.75,
+          -104,
+          -28
+        ],
+        [
+          -19.75,
+          -41,
+          -48
+        ],
+        [
+          -19.75,
+          -41,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 202.84841147864296,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J3 internal motor power offboard terminal branch",
+      "diameterMm": 7,
+      "waypointsMm": [
+        [
+          55,
+          -138,
+          -40
+        ],
+        [
+          55,
+          -109,
+          -40
+        ],
+        [
+          55,
+          -104,
+          -28
+        ],
+        [
+          63,
+          -104,
+          -28
+        ],
+        [
+          63,
+          12,
+          -48
+        ],
+        [
+          63,
+          12,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 187.7115117564973,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J4 internal signal branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          70,
+          -138,
+          -40
+        ],
+        [
+          70,
+          -109,
+          -40
+        ],
+        [
+          70,
+          -104,
+          -28
+        ],
+        [
+          -87.25,
+          -104,
+          -28
+        ],
+        [
+          -87.25,
+          -66,
+          -48
+        ],
+        [
+          -87.25,
+          -66,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 262.19182110716775,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J4 internal field branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          70,
+          -138,
+          -40
+        ],
+        [
+          70,
+          -109,
+          -40
+        ],
+        [
+          70,
+          -104,
+          -28
+        ],
+        [
+          -89.75,
+          -104,
+          -28
+        ],
+        [
+          -89.75,
+          -89,
+          -48
+        ],
+        [
+          -89.75,
+          -89,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 246.75,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J4 internal motor power offboard terminal branch",
+      "diameterMm": 7,
+      "waypointsMm": [
+        [
+          70,
+          -138,
+          -40
+        ],
+        [
+          70,
+          -109,
+          -40
+        ],
+        [
+          70,
+          -104,
+          -28
+        ],
+        [
+          77,
+          -104,
+          -28
+        ],
+        [
+          77,
+          12,
+          -48
+        ],
+        [
+          77,
+          12,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 186.7115117564973,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J5 internal signal branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          85,
+          -138,
+          -40
+        ],
+        [
+          85,
+          -109,
+          -40
+        ],
+        [
+          85,
+          -104,
+          -28
+        ],
+        [
+          -52.25,
+          -104,
+          -28
+        ],
+        [
+          -52.25,
+          -66,
+          -48
+        ],
+        [
+          -52.25,
+          -66,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 242.19182110716778,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J5 internal field branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          85,
+          -138,
+          -40
+        ],
+        [
+          85,
+          -109,
+          -40
+        ],
+        [
+          85,
+          -104,
+          -28
+        ],
+        [
+          -54.75,
+          -104,
+          -28
+        ],
+        [
+          -54.75,
+          -89,
+          -48
+        ],
+        [
+          -54.75,
+          -89,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 226.75,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J5 internal motor power offboard terminal branch",
+      "diameterMm": 7,
+      "waypointsMm": [
+        [
+          85,
+          -138,
+          -40
+        ],
+        [
+          85,
+          -109,
+          -40
+        ],
+        [
+          85,
+          -104,
+          -28
+        ],
+        [
+          91,
+          -104,
+          -28
+        ],
+        [
+          91,
+          12,
+          -48
+        ],
+        [
+          91,
+          12,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 185.7115117564973,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J6 internal signal branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          100,
+          -138,
+          -40
+        ],
+        [
+          100,
+          -109,
+          -40
+        ],
+        [
+          100,
+          -104,
+          -28
+        ],
+        [
+          -17.25,
+          -104,
+          -28
+        ],
+        [
+          -17.25,
+          -66,
+          -48
+        ],
+        [
+          -17.25,
+          -66,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 222.19182110716778,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J6 internal field branch",
+      "diameterMm": 5,
+      "waypointsMm": [
+        [
+          100,
+          -138,
+          -40
+        ],
+        [
+          100,
+          -109,
+          -40
+        ],
+        [
+          100,
+          -104,
+          -28
+        ],
+        [
+          -19.75,
+          -104,
+          -28
+        ],
+        [
+          -19.75,
+          -89,
+          -48
+        ],
+        [
+          -19.75,
+          -89,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 206.75,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    },
+    {
+      "name": "J6 internal motor power offboard terminal branch",
+      "diameterMm": 7,
+      "waypointsMm": [
+        [
+          100,
+          -138,
+          -40
+        ],
+        [
+          100,
+          -109,
+          -40
+        ],
+        [
+          100,
+          -104,
+          -28
+        ],
+        [
+          105,
+          -104,
+          -28
+        ],
+        [
+          105,
+          12,
+          -48
+        ],
+        [
+          105,
+          12,
+          -68
+        ]
+      ],
+      "polylineLengthMm": 184.7115117564973,
+      "minGeometricFilletRadiusMm": null,
+      "conservativeAabbHits": [],
+      "terminalStatus": "internal cabinet route reserve, actual active-board and connector termination mapping pending"
+    }
+  ],
+  "note": "External routes screened only against inflated neutral leaf AABB; individual conductor schedule exists separately. Internal routes are packaging candidates, no full motion/cable-life qualification. Check service loop, bend radius, attachment, actual connector orientation and gravity-safe movement."
+}

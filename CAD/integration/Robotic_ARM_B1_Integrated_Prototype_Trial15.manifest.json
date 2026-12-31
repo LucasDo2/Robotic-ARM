@@ -1,0 +1,57 @@
+{
+  "source": "Robotic_ARM_B1_Original_Visible.step",
+  "selectedTrials": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    10,
+    14
+  ],
+  "originalSourceLeafCount": 394,
+  "groupCounts": {
+    "Original mechanical - Root body": 199,
+    "Original mechanical - NEMA 24 V2 10:1 Assembly <1>": 169,
+    "Original mechanical - Assembly 1 <1>": 25,
+    "Original mechanical - NEMA 17 100:1 <1>": 103,
+    "Base relocation and retention": 15,
+    "Shoulder motor and registered adapter": 5,
+    "Revised wrist motor mount and six accepted fasteners": 13,
+    "Reinforced upper and 100 to 1 motor seats": 18,
+    "Candidate routed harness and gland service panel": 34,
+    "Integrated smaller-axis motor envelopes": 4,
+    "Stationary electronics pedestal - packaging candidate": 40
+  },
+  "healing": [
+    {
+      "part": "Part 5 [16]",
+      "acceptedHealing": false,
+      "boundsDeltaMm": 0.0,
+      "volumeDeltaMm3": 0.0,
+      "originalValid": false
+    },
+    {
+      "part": "Part 5 [207]",
+      "acceptedHealing": false,
+      "boundsDeltaMm": 0.0,
+      "volumeDeltaMm3": 0.0,
+      "originalValid": false
+    },
+    {
+      "part": "Part 5 [372]",
+      "acceptedHealing": false,
+      "boundsDeltaMm": 0.0,
+      "volumeDeltaMm3": 0.0,
+      "originalValid": false
+    },
+    {
+      "part": "Part 5 [380]",
+      "acceptedHealing": false,
+      "boundsDeltaMm": 0.0,
+      "volumeDeltaMm3": 0.0,
+      "originalValid": false
+    }
+  ],
+  "notes": "Original baseline never modified, explicit replacement components only. Stationary pedestal and electronics envelopes are packaging candidates; wire geometry valid individually; port and neutral sleeve layout candidate, bend radius and inter-harness motion clearance, independent stop and load rating require qualification."
+}

@@ -25,7 +25,7 @@ The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys a
 | Area | Files |
 |---|---|
 | Original mechanical baseline | [CAD source index](CAD/README.md), [downloadable B1 STEP archive](CAD/baseline/Robotic_ARM_B1_Original_Visible.step.zip) |
-| Latest mechanical integration | [CAD integration models and reports](CAD/integration/) |
+| Latest mechanical integration | [full pre-budget Trial15 neutral assembly (STEP ZIP)](CAD/integration/Robotic_ARM_B1_Integrated_Prototype_Trial15.step.zip), [CAD integration reports](CAD/integration/) |
 | Hardware procurement | [Baseline mechanical BOM](hardware/BOM_original_inventory.csv), [fastener audit](hardware/FASTENER_AUDIT.md) |
 | Electrical design | [Candidate electronics BOM](electronics/BOM_candidates.csv), [165-connection wiring schedule](electronics/Wiring_schedule.csv), [engineering rationale](electronics/Rationale.md) |
 | Editable PCB | [Arm IO Patch Rev A KiCad project](electronics/pcb/Arm_IO_Patch_RevA/) — 84 independent signal/field nets, 24 polarized connectors |
@@ -39,6 +39,6 @@ The native PCB's KiCad checks: zero ERC findings, zero board DRC findings, zero 
 
 Original visible assembly: 91 STEP product records, 394 assembly usage relationships, and 541 solids in the independent import. Seven imported leaf occurrences were flagged; translator findings require investigation.
 
-New CAD component and clearance trials are documented with source, measured geometric decisions, and fit JSON; full assembled joint travel and physical testing remain pending. The base mount, 300mm belt envelope, shaft adapter, and revised shoulder spacer are neutral-fit candidates, not released load-rated parts.
+The complete Trial15 neutral assembly and source are downloadable above. Native reimport: 625 leaves / 661 solids, nine validity flags; 25 individually valid cable envelopes, with 121 static volume overlaps requiring interpretation or redesign. Full assembled joint travel and physical testing remain pending. This snapshot uses integrated closed-loop motor candidates that exceed the revised cost cap; a lower-cost architecture is required. The base mount, 300mm belt envelope, shaft adapter, and revised shoulder spacer are neutral-fit candidates, not released load-rated parts.
 
 Lucas created the original mechanical concept and CAD; subsequent completion and review were AI-assisted. No fabricated build hours or physical results are inferred from the digital design.

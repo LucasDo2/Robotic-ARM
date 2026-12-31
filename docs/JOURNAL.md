@@ -61,3 +61,9 @@ Five occurrences named Nema 17 (37) have a local Y span of 60 mm. An integrated 
 - **Method** — identify digital analysis or physical test, setup, acceptance threshold and assumptions.
 - **Observation** — measured value with units, uncertainty, evidence link and pass, fail or unresolved outcome.
 - **Decision** — alternatives considered, remaining risk, next owner and retest date. Record only actual time spent.
+
+## 31 December 2026 — AI-assisted integrated assembly review
+
+![Trial15 actual digital assembly, tentative wiring and translucent pedestal](images/Integrated_Trial15_cover.png)
+
+Created a full neutral arm assembly and candidate routed harness, tested geometry reimport and exact static cable intersections, and recorded why the existing integrated-drive design must change under the new project budget. See [engineering log section 8](ENGINEERING_LOG.md#8-complete-neutral-assembly-cable-checks-and-revised-cost-gate-ai-assisted-31-december-2026) and the native verification data. Trial15 is a historical pre-budget prototype, not completed physical hardware. Owner time: not added (AI-assisted entry).

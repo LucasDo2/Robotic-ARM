@@ -1,0 +1,28 @@
+{
+  "source": "Robotic_ARM_B1_Integrated_Prototype_Trial15.step",
+  "rootCount": 1,
+  "assemblyOccurrenceCount": 12,
+  "leafOccurrenceCount": 625,
+  "solidCount": 661,
+  "invalidLeafOccurrences": 9,
+  "invalidLeaves": [
+    "Original Part 5 [16]",
+    "Original root body 35",
+    "Original root body 80",
+    "Original Part 5 [207]",
+    "Original NEMA 24 V2 body 20",
+    "Original gripper compound [287]",
+    "Original Part 5 [372]",
+    "Original Part 5 [380]",
+    "Replacement base enclosure, offset 300 mm belt"
+  ],
+  "harness": {
+    "validSolidRoutes": 25,
+    "screenedCandidatePairs": 1840,
+    "positiveVolumeIntersections": 121,
+    "cableCable": 115,
+    "terminalRailReserve": 6,
+    "minimumFilletRadiusMm": 3.47229131207679
+  },
+  "status": "NOT accepted for manufacture, motion, physical operation, or buying. Pre-budget design snapshot."
+}
