@@ -1,0 +1,7 @@
+# Six-axis pulse timing simulation verification
+
+31 December 2026: standalone C++17 model and deterministic tests compiled and executed on the development PC with Zig's C++ compiler using `-std=c++17 -Wall -Wextra -Werror -pedantic`. Exit code 0, stdout: `Six-axis planner tests passed`. Zig's runtime library emitted its own DLL-attribute warnings during compilation; source compilation and tests succeeded. No GPIO, ESP target build, firmware flashing, real-time output or physical actuation was performed.
+
+The planner uses conservative logical timing only: 10 microseconds high, low, direction setup and hold, 20 microseconds minimum same-direction period (50 kHz maximum), 30 microseconds reversal spacing, 250 ms zero-command arming guard. It rejects invalid, overspeed and regressed-clock commands atomically, latches stop/hold/rail/permit failures, and clears pending events. The six logical axes are not six actual ESP32-S3 RMT transmitter channels. The real command board, sensor feedback, independent stop and gravity retention remain separate integration gates. Do not connect this simulator to powered actuators.
+
+AI-assisted implementation, independent host verification. This is not a claim of owner hours or physical test.

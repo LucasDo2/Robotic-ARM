@@ -29,7 +29,7 @@ The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys a
 | Hardware procurement | [Baseline mechanical BOM](hardware/BOM_original_inventory.csv), [procurement quantities and cut list](hardware/BOM_Procurement_Candidates.csv), [fastener audit](hardware/FASTENER_AUDIT.md) |
 | Electrical design | [Candidate electronics BOM](electronics/BOM_candidates.csv), [cost-down BOM screen](electronics/BUDGET_COST_DOWN.md), [165-connection wiring schedule](electronics/Wiring_schedule.csv), [engineering rationale](electronics/Rationale.md) |
 | Editable PCB | [Active six-axis command interface Rev B Trial06](electronics/pcb/Arm_Command_Interface_RevB_Trial06/) — routed, native checks passed; [historical passive patch Rev A](electronics/pcb/Arm_IO_Patch_RevA/) |
-| Firmware | [ESP32-S3 mock-only firmware and tests](firmware/arm-s3/) |
+| Firmware | [ESP32-S3 mock-only firmware and tests](firmware/arm-s3/) and [six-axis host timing planner](firmware/six-axis-host/) — deterministic simulated pulse tests passed; no actuator output |
 | Journal | [Original journal](https://forge.hackclub.com/projects/1393), [engineering integration log](docs/ENGINEERING_LOG.md), [baseline inspection](docs/JOURNAL.md) |
 | Attribution | [Credits and status](docs/CREDITS.md) |
 
