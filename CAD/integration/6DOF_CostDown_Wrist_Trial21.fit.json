@@ -1,0 +1,71 @@
+{
+  "reports": [
+    {
+      "name": "Wrist 103 body",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 103 pilot",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 103 shaft",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 103 stepped registered spacer (3 actual seat planes)",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 103 rounded clocked shaft coupling",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 body",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 pilot",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 shaft",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 registered spacer",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 rounded clocked shaft coupling",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 103 existing spacer 73 re-clock -24.0250deg",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 existing spacer 9 re-clock -14.0309deg",
+      "valid": true,
+      "retainedHits": []
+    },
+    {
+      "name": "Wrist 288 existing spacer 63 re-clock -14.0309deg",
+      "valid": true,
+      "retainedHits": []
+    }
+  ],
+  "pairHits": [],
+  "note": "Static exact digital verification only. Three originally round exterior spacers rotated without material removal. Wrist-A stepped nominal pad plane 36.725mm; fourth unsupported screw seat requires independent load/retention engineering. Machining, real dynamic travel and electrical safety not qualified."
+}

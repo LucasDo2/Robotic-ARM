@@ -23,3 +23,11 @@ All STEP trial solids are in [6DOF_Integration_Trial_Models.step.zip](6DOF_Integ
 - [Trial16 NEMA17 envelopes](6DOF_CostDown_NEMA17_Trial16.step) and [exact fit reports](6DOF_CostDown_NEMA17_Trial16.fit.json). Original base motor center retained, inherited coupling overlaps remain on four other motors.
 - [Trial17 NEMA23 shoulder registered adapter](6DOF_CostDown_Shoulder_Trial17.step) and [16-tolerance-corner audit](6DOF_CostDown_Shoulder_Trial17.fit.json). Zero native static overlaps at selected mating geometry; physical strength/torque/fit remain unqualified.
 - [Updated cost-down BOM](../../electronics/BOM_Budget_Candidates.csv). No finalized under-cap full arm order list.
+
+## Cost-down inherited coupling corrections: Trials 19–21
+
+- [Editable native STEP ZIP + paired fit reports](6DOF_CostDown_Couplings_Trials19_20_21.zip), 290,137 bytes; archive CRC check passed.
+- [Native verification summary](Trial21_native_verification_summary.json). Trial19 reimport: 20/20 valid solids; two non-wrist upper motor interfaces have zero retained and candidate overlaps, and all sixteen shaft tolerance corners per axis clear. Trial21 reimport: 13/13 valid wrist solids; zero exact retained-source and candidate-pair interferences at neutral after fitting the original hex spacer clocks and actual mounting-seat planes.
+- [Trial21 full fit report](6DOF_CostDown_Wrist_Trial21.fit.json), [shaft contact investigation](Trial20_wrist_collision_localization.json), [source generators](source/).
+
+This is a selected modular CAD trial, not a full-arm combined motion pass and not a fabrication or safety release. The fourth wrist mounting seat remains unsupported and requires a mechanically qualified retention solution; original source assembly invalid geometry and bearing interference require review. Original native Onshape remains preserved.

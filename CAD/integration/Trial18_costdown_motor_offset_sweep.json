@@ -1,0 +1,713 @@
+{
+  "reports": [
+    {
+      "motorLeaf": 14,
+      "offsetMm": 2.4,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 3,
+          "hits": [
+            {
+              "leaf": 76,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 24"
+              ],
+              "mm3": 51.223001926941606
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 14,
+      "offsetMm": 3.2,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 3,
+          "hits": [
+            {
+              "leaf": 76,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 24"
+              ],
+              "mm3": 39.529012537638465
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 14,
+      "offsetMm": 4.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 3,
+          "hits": [
+            {
+              "leaf": 76,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 24"
+              ],
+              "mm3": 27.83502314833532
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 14,
+      "offsetMm": 5.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 3,
+          "hits": [
+            {
+              "leaf": 76,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "Part 24"
+              ],
+              "mm3": 24.790878006309065
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 103,
+      "offsetMm": 2.4,
+      "shapeAudit": {
+        "body": {
+          "tested": 5,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 5,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 85,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 11.728097780785994
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 103,
+      "offsetMm": 3.2,
+      "shapeAudit": {
+        "body": {
+          "tested": 5,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 5,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 85,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 10.969917722230146
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 103,
+      "offsetMm": 4.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 5,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 5,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 85,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 10.211737663674274
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 103,
+      "offsetMm": 5.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 5,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 5,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 85,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 9.264012590479446
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 288,
+      "offsetMm": 2.4,
+      "shapeAudit": {
+        "body": {
+          "tested": 6,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 4,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 50,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 11.467473390409008
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 288,
+      "offsetMm": 3.2,
+      "shapeAudit": {
+        "body": {
+          "tested": 6,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 4,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 50,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 10.709293331539007
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 288,
+      "offsetMm": 4.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 6,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 4,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 50,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 9.951113272668978
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 288,
+      "offsetMm": 5.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 6,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 2,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 4,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 50,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ],
+              "mm3": 9.003388199081456
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 304,
+      "offsetMm": 2.4,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 9,
+          "hits": [
+            {
+              "leaf": 355,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 24"
+              ],
+              "mm3": 49.77121422714558
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 304,
+      "offsetMm": 3.2,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 9,
+          "hits": [
+            {
+              "leaf": 355,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 24"
+              ],
+              "mm3": 38.76041904957822
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 304,
+      "offsetMm": 4.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 7,
+          "hits": [
+            {
+              "leaf": 355,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 24"
+              ],
+              "mm3": 27.749623872010453
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    },
+    {
+      "motorLeaf": 304,
+      "offsetMm": 5.0,
+      "shapeAudit": {
+        "body": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "pilot": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "shaft": {
+          "tested": 7,
+          "hits": [
+            {
+              "leaf": 355,
+              "solid": 1,
+              "path": [
+                "Robotic ARM",
+                "NEMA 17 100:1 <1>",
+                "Part 24"
+              ],
+              "mm3": 24.790878006302137
+            }
+          ],
+          "valid": true
+        }
+      },
+      "bestPort": {
+        "clock": 0,
+        "port": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        },
+        "service": {
+          "tested": 0,
+          "hits": [],
+          "valid": true
+        }
+      }
+    }
+  ],
+  "note": "Exact static sweep only. No new spacer installed; confirm axial spline engagement, registration, shaft radial load, stronger mounting, and physical tests."
+}

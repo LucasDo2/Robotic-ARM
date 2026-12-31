@@ -1,0 +1,610 @@
+{
+  "reports": [
+    {
+      "motorLeaf": 103,
+      "gearLeaf": 19,
+      "gearClockDeg": -24.024964878979493,
+      "actualGearApothemMm": 6.3754,
+      "shaftAfMm": 12.6,
+      "shaftCornerDiaMm": 13.7,
+      "cornerTestMaxMm3": 0.0,
+      "couplerOriginalVolumeMm3": 4302.6311932243025,
+      "couplerFinalVolumeMm3": 4156.271247283527,
+      "removalPercent": 3.4016381922591883,
+      "DshaftClock": 270,
+      "checks": {
+        "body": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "pilot": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "shaft": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "registered spacer": {
+          "valid": true,
+          "retainedHits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 31.542196365509565,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        "rounded clocked shaft coupling": {
+          "valid": true,
+          "retainedHits": [
+            {
+              "leaf": 393,
+              "solid": 73,
+              "mm3": 7.493271166882964,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        }
+      },
+      "pairHits": [],
+      "spacerBest": {
+        "rad": 13.0,
+        "spokeW": 4.0,
+        "sites": [
+          [
+            -15.5,
+            -15.5
+          ],
+          [
+            -15.5,
+            15.5
+          ],
+          [
+            15.5,
+            -15.5
+          ],
+          [
+            15.5,
+            15.5
+          ]
+        ],
+        "valid": true,
+        "hits": [
+          {
+            "leaf": 393,
+            "solid": 24,
+            "mm3": 31.542196365509565,
+            "path": [
+              "Robotic ARM",
+              "=>[0:1:1:94]"
+            ]
+          }
+        ]
+      },
+      "spacerOptions": [
+        {
+          "rad": 13.0,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 31.542196365509565,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 13.0,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 31.542196365509565,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 13.0,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 33.12263282978978,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 13.0,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 33.12263282978978,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 31.54219636551012,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 31.54219636551012,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 33.122632829789396,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 33.122632829789396,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "motorLeaf": 288,
+      "gearLeaf": 84,
+      "gearClockDeg": -14.030889505286167,
+      "actualGearApothemMm": 6.375399999999999,
+      "shaftAfMm": 12.6,
+      "shaftCornerDiaMm": 13.7,
+      "cornerTestMaxMm3": 0.0,
+      "couplerOriginalVolumeMm3": 6238.385411609102,
+      "couplerFinalVolumeMm3": 6033.220083068693,
+      "removalPercent": 3.288756865816817,
+      "DshaftClock": 90,
+      "checks": {
+        "body": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "pilot": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "shaft": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "registered spacer": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "rounded clocked shaft coupling": {
+          "valid": true,
+          "retainedHits": [
+            {
+              "leaf": 393,
+              "solid": 9,
+              "mm3": 4.566927642537466,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            },
+            {
+              "leaf": 393,
+              "solid": 63,
+              "mm3": 4.566927642537484,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        }
+      },
+      "pairHits": [],
+      "spacerBest": {
+        "rad": 13.0,
+        "spokeW": 4.0,
+        "sites": [
+          [
+            -15.5,
+            -15.5
+          ],
+          [
+            -15.5,
+            15.5
+          ],
+          [
+            15.5,
+            -15.5
+          ],
+          [
+            15.5,
+            15.5
+          ]
+        ],
+        "valid": true,
+        "hits": []
+      },
+      "spacerOptions": [
+        {
+          "rad": 13.0,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 13.0,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 13.0,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 13.0,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 4.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              -15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        },
+        {
+          "rad": 14.5,
+          "spokeW": 6.0,
+          "sites": [
+            [
+              -15.5,
+              -15.5
+            ],
+            [
+              -15.5,
+              15.5
+            ],
+            [
+              15.5,
+              15.5
+            ]
+          ],
+          "valid": true,
+          "hits": []
+        }
+      ]
+    }
+  ],
+  "note": "Static exact geometric candidate, clocked original shaft and 13.70mm round corners with 12.60mm AF. Axial endplay, retention, support, fatigue, backlash and dynamic motion not qualified; a 3-site spacer is not a qualified mounting design."
+}

@@ -67,3 +67,7 @@ Five occurrences named Nema 17 (37) have a local Y span of 60 mm. An integrated 
 ![Trial15 actual digital assembly, tentative wiring and translucent pedestal](images/Integrated_Trial15_cover.png)
 
 Created a full neutral arm assembly and candidate routed harness, tested geometry reimport and exact static cable intersections, and recorded why the existing integrated-drive design must change under the new project budget. See [engineering log section 8](ENGINEERING_LOG.md#8-complete-neutral-assembly-cable-checks-and-revised-cost-gate-ai-assisted-31-december-2026) and the native verification data. Trial15 is a historical pre-budget prototype, not completed physical hardware. Owner time: not added (AI-assisted entry).
+
+## 31 December 2026 — AI-assisted coupling fit improvement
+
+Redesigned the low-cost motor placement spacers and mating D-shaft/rounded-hex coupling interfaces while preserving the original arm and re-clocking three existing spacer parts. The final wrist candidate reimported 13/13 valid solids and had zero exact static retained-source and candidate overlaps. [Editable evidence and method](../CAD/integration/6DOF_CostDown_Couplings_Trials19_20_21.zip). This is not full-motion or physical testing. Owner time: not added (AI-assisted).

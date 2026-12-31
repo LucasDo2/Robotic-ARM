@@ -1,0 +1,821 @@
+{
+  "source": "Robotic_ARM_B1_Original_Visible.step",
+  "offsetMm": 3.2,
+  "reports": [
+    {
+      "motorLeaf": 14,
+      "couplingLeafSolid": [
+        76,
+        1
+      ],
+      "offsetMm": 3.2,
+      "clock": 90,
+      "couplingOriginalVolumeMm3": 2194.7125946983806,
+      "couplingMaterialRemovalMm3": 41.71899165078412,
+      "removedPercent": 1.9008863279666721,
+      "corners": [
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        }
+      ],
+      "shapeChecks": {
+        "body": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "pilot": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "shaft": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "registered spacer": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "modified coupling": {
+          "valid": true,
+          "retainedHits": []
+        }
+      },
+      "candidatePairHits": [],
+      "clockOptions": [
+        {
+          "clock": 0,
+          "maxHit": 0.0,
+          "removedMm3": 55.06064816442631
+        },
+        {
+          "clock": 90,
+          "maxHit": 0.0,
+          "removedMm3": 41.71899165078412
+        },
+        {
+          "clock": 180,
+          "maxHit": 0.0,
+          "removedMm3": 55.06064816442631
+        },
+        {
+          "clock": 270,
+          "maxHit": 0.0,
+          "removedMm3": 53.97818163786724
+        }
+      ]
+    },
+    {
+      "motorLeaf": 103,
+      "couplingLeafSolid": [
+        393,
+        85
+      ],
+      "offsetMm": 3.2,
+      "clock": 270,
+      "couplingOriginalVolumeMm3": 4302.6311932243025,
+      "couplingMaterialRemovalMm3": 4.603854421495271,
+      "removedPercent": 0.10700090746205086,
+      "corners": [
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        }
+      ],
+      "shapeChecks": {
+        "body": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "pilot": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "shaft": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "registered spacer": {
+          "valid": true,
+          "retainedHits": [
+            {
+              "leaf": 393,
+              "solid": 24,
+              "mm3": 103.37471180250344,
+              "path": [
+                "Robotic ARM",
+                "=>[0:1:1:94]"
+              ]
+            }
+          ]
+        },
+        "modified coupling": {
+          "valid": true,
+          "retainedHits": [
+            {
+              "leaf": 3,
+              "solid": 1,
+              "mm3": 18.004916860300252,
+              "path": [
+                "Robotic ARM",
+                "1/2\" Rounded Hex (13.75mm) ID Bearing (1.125\" OD, 0.313\" WD, Shielded, Flanged)"
+              ]
+            },
+            {
+              "leaf": 19,
+              "solid": 1,
+              "mm3": 113.74476932057019,
+              "path": [
+                "Robotic ARM",
+                "18t Aluminum Spur Gear (20 DP, 1/2\" Hex Bore)"
+              ]
+            },
+            {
+              "leaf": 21,
+              "solid": 1,
+              "mm3": 18.004916860300384,
+              "path": [
+                "Robotic ARM",
+                "1/2\" Rounded Hex (13.75mm) ID Bearing (1.125\" OD, 0.313\" WD, Shielded, Flanged)"
+              ]
+            }
+          ]
+        }
+      },
+      "candidatePairHits": [],
+      "clockOptions": [
+        {
+          "clock": 0,
+          "maxHit": 0.0,
+          "removedMm3": 14.595094262487692
+        },
+        {
+          "clock": 90,
+          "maxHit": 0.0,
+          "removedMm3": 14.595094263414467
+        },
+        {
+          "clock": 180,
+          "maxHit": 0.0,
+          "removedMm3": 14.595094266399428
+        },
+        {
+          "clock": 270,
+          "maxHit": 0.0,
+          "removedMm3": 4.603854421495271
+        }
+      ]
+    },
+    {
+      "motorLeaf": 288,
+      "couplingLeafSolid": [
+        393,
+        50
+      ],
+      "offsetMm": 3.2,
+      "clock": 90,
+      "couplingOriginalVolumeMm3": 6238.385411609102,
+      "couplingMaterialRemovalMm3": 4.5002912801192,
+      "removedPercent": 0.0721387183251702,
+      "corners": [
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        }
+      ],
+      "shapeChecks": {
+        "body": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "pilot": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "shaft": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "registered spacer": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "modified coupling": {
+          "valid": true,
+          "retainedHits": [
+            {
+              "leaf": 73,
+              "solid": 1,
+              "mm3": 18.004916842548713,
+              "path": [
+                "Robotic ARM",
+                "1/2\" Rounded Hex (13.75mm) ID Bearing (1.125\" OD, 0.313\" WD, Shielded, Flanged)"
+              ]
+            },
+            {
+              "leaf": 84,
+              "solid": 1,
+              "mm3": 83.86365175568775,
+              "path": [
+                "Robotic ARM",
+                "18t Aluminum Spur Gear (20 DP, 1/2\" Hex Bore)"
+              ]
+            },
+            {
+              "leaf": 287,
+              "solid": 1,
+              "mm3": 18.004916842548617,
+              "path": [
+                "Robotic ARM",
+                "1/2\" Rounded Hex (13.75mm) ID Bearing (1.125\" OD, 0.313\" WD, Shielded, Flanged)"
+              ]
+            }
+          ]
+        }
+      },
+      "candidatePairHits": [],
+      "clockOptions": [
+        {
+          "clock": 0,
+          "maxHit": 0.0,
+          "removedMm3": 14.266779289415354
+        },
+        {
+          "clock": 90,
+          "maxHit": 0.0,
+          "removedMm3": 4.5002912801192
+        },
+        {
+          "clock": 180,
+          "maxHit": 0.0,
+          "removedMm3": 14.266779289841907
+        },
+        {
+          "clock": 270,
+          "maxHit": 0.0,
+          "removedMm3": 14.266779300134658
+        }
+      ]
+    },
+    {
+      "motorLeaf": 304,
+      "couplingLeafSolid": [
+        355,
+        1
+      ],
+      "offsetMm": 3.2,
+      "clock": 180,
+      "couplingOriginalVolumeMm3": 2194.712594698381,
+      "couplingMaterialRemovalMm3": 41.718991650783664,
+      "removedPercent": 1.900886327966651,
+      "corners": [
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 4.988,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.4,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 23.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 19.8,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        },
+        {
+          "dia": 5.0,
+          "across": 4.6,
+          "projection": 24.0,
+          "Dlength": 20.2,
+          "hubMm3": 0.0,
+          "spacerMm3": 0.0
+        }
+      ],
+      "shapeChecks": {
+        "body": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "pilot": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "shaft": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "registered spacer": {
+          "valid": true,
+          "retainedHits": []
+        },
+        "modified coupling": {
+          "valid": true,
+          "retainedHits": []
+        }
+      },
+      "candidatePairHits": [],
+      "clockOptions": [
+        {
+          "clock": 0,
+          "maxHit": 0.0,
+          "removedMm3": 53.97818163786678
+        },
+        {
+          "clock": 90,
+          "maxHit": 0.0,
+          "removedMm3": 55.06064816442586
+        },
+        {
+          "clock": 180,
+          "maxHit": 0.0,
+          "removedMm3": 41.718991650783664
+        },
+        {
+          "clock": 270,
+          "maxHit": 0.0,
+          "removedMm3": 55.06064816442631
+        }
+      ]
+    }
+  ],
+  "note": "Static BREP test; inspect spacer and hub collisions; do not waive any positive volume. Original holes, shaft torsional capacity, bolt bearing and physical fit/strength still require checked engineering."
+}

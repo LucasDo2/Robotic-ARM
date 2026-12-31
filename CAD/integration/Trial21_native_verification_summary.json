@@ -1,0 +1,30 @@
+{
+  "trial19": {
+    "leafOccurrences": 20,
+    "solidCount": 20,
+    "invalidLeafOccurrences": 0,
+    "fullyClearedUpperMotorCouplings": [
+      14,
+      304
+    ],
+    "shaftToleranceCornersPerAxis": 16,
+    "cornerOverlaps": 0,
+    "other": "Historical wrist spacer and coupling/gear/bearing contacts investigated in Trials20–21"
+  },
+  "trial21": {
+    "leafOccurrences": 13,
+    "solidCount": 13,
+    "invalidLeafOccurrences": 0,
+    "nativeRetainedGeometryIntersections": 0,
+    "nativeCandidatePairIntersections": 0,
+    "spacerClockDegrees": [
+      -24.0249649,
+      -14.0308895,
+      -14.0308895
+    ],
+    "outerShaftAcrossFlatsMm": 12.6,
+    "cornerDiameterMm": 13.7,
+    "steppedMotorMountPlaneMm": 36.725
+  },
+  "status": "Native STEP roundtrip and neutral BREP checks of changed components only. Whole assembled motion, original baseline flags, motor mount retention, running torque and physical qualification remain unverified."
+}
