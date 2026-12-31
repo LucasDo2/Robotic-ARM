@@ -1,0 +1,64 @@
+{
+  "offsetMm": 3.2,
+  "shaftInsertionMm": 17.8,
+  "existingBoreDepthMm": 19.4,
+  "nominalEndClearanceMm": 1.5999999999999979,
+  "femalePilotDiameterMm": 38.2,
+  "malePilotDiameterMm": 38.1,
+  "couplerReliefFlatMm": 3.6,
+  "candidateReports": [
+    {
+      "name": "iCL57-23 shoulder integrated body envelope",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "38.1 mm rear pilot proxy",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "8 mm D-shaft projection clocked to input flat",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "Shoulder connector and unplug reserve",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "NEMA23 registered 3.2mm shoulder spacer",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "Revised shoulder input coupler clearance Trial05",
+      "hits": [],
+      "valid": true
+    }
+  ],
+  "candidatePairIntersections": [
+    {
+      "a": "38.1 mm rear pilot proxy",
+      "b": "NEMA23 registered 3.2mm shoulder spacer",
+      "mm3": 0.0
+    },
+    {
+      "a": "8 mm D-shaft projection clocked to input flat",
+      "b": "NEMA23 registered 3.2mm shoulder spacer",
+      "mm3": 0.0
+    },
+    {
+      "a": "8 mm D-shaft projection clocked to input flat",
+      "b": "Revised shoulder input coupler clearance Trial05",
+      "mm3": 0.0
+    },
+    {
+      "a": "NEMA23 registered 3.2mm shoulder spacer",
+      "b": "Revised shoulder input coupler clearance Trial05",
+      "mm3": 0.0
+    }
+  ],
+  "note": "Corrects inherited original motor/coupler overlap, no physical strength tolerance or load rating. Actual vendor pilot and shaft dimensions/bolt route need qualification."
+}

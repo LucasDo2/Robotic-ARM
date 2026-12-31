@@ -1,0 +1,4 @@
+(version 1)
+(rule "Connector signals" (constraint clearance (min 0.25mm)))
+(rule "Track minimum" (constraint track_width (min 0.25mm)))
+(rule "Copper edge" (constraint edge_clearance (min 0.5mm)))

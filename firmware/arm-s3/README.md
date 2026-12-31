@@ -1,0 +1,6 @@
+# ESP32-S3 mock firmware
+This is an editable source prototype, not verified physical-drive firmware. No hardware GPIO assignments or actual motor/brake enable are provided. The firmware treats a default configuration as invalid and the embedded entry point uses mock I/O. Keep physical outputs inhibited until all integration gates are closed.
+
+Build target with PlatformIO: `pio run` in this directory (ESP32-S3 DevKit profile). No flashing was performed. Host mock test: compile main/controller.cpp and tests/test.cpp as C++17, with include path main; run only the resulting host test binary. Independently verified host result: PASS, six groups, 529 checks. The controller source also compiled successfully to an ESP32-S3 Xtensa object with the official cross-compiler (15,160 bytes). Full PlatformIO build failed with its subprocess CreateProcess error; no full target binary is claimed. Do not treat a source file or a host pass as tested real hardware.
+
+Before implementing the actual HAL, resolve measured reductions and wrist coupling, output home and limits, driver polarity/faults, hardwired stop and brake retention and independent commissioning. This controller cannot itself replace safety-rated external protection.

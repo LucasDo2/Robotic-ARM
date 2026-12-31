@@ -1,0 +1,32 @@
+Group,Export label or family,Local envelope XYZ mm,Visible leaves,Solids,Robotic ARM,NEMA 24 V2 10:1 Assembly <1>,Assembly 1 <1>,NEMA 17 100:1 <1>,Invalid leaves,Leaf IDs
+Bearing,"0.375"" ID Bearing (0.875"" OD, 0.281"" WD, Sealed, Flanged)",24.765 24.765 7.144,10,10,2,4,0,4,0,64 89 138 201 213 255 308 313 336 379
+Bearing,"1/2"" Rounded Hex (13.75mm) ID Bearing (1"" OD, 0.313"" WD, Shielded, Flanged)",27.94 27.94 7.144,9,9,2,4,0,3,0,29 40 131 193 227 259 292 334 381
+Bearing,"1/2"" Rounded Hex (13.75mm) ID Bearing (1.125"" OD, 0.313"" WD, Shielded, Flanged)",31.12 31.12 7.938,13,13,13,0,0,0,0,4 21 22 35 50 58 62 65 74 90 100 103 288
+Bearing,"3/8"" Hex Bore Bearing (0.875"" OD, 0.281"" WD, Sealed, Flanged)",24.765 24.765 7.144,18,18,0,0,18,0,0,263 266 267 268 271 272 273 274 275 276 277 279 281 282 283 284 285 286
+Bearing,"35mm ID Bearing (47mm OD, 7mm WD, Shielded, Flanged)",50 50 7,11,11,11,0,0,0,0,2 6 7 37 43 52 56 67 80 105 113
+"Bevel, zero solids",Bevel 1.2699999999999998M 92T 45deg,118.644 12.017 118.644,2,0,2,0,0,0,0,69 91
+Compound,XDE [0:1:1:87],121.422 180.245 81.5,1,25,0,1,0,0,1,261
+Compound,XDE [0:1:1:92],179.69 76.2 123.239,1,39,0,0,1,0,1,287
+Compound,XDE [0:1:1:94],390.054 170.93 488.627,1,88,1,0,0,0,1,394
+Gear,"18t Aluminum Spur Gear (20 DP, 1/2"" Hex Bore)",25.168 12.649 25.4,2,2,2,0,0,0,0,20 85
+Gear,Spur gear (56 teeth),12.23 73.593 73.593,2,2,2,0,0,0,0,61 262
+Motor,Nema 17 (37),42.2 60 47.4,5,5,4,0,0,1,0,14 15 104 289 305
+Part,Part family,varies,92,92,23,23,0,46,4,1 8 11 16 28 31 34 44 45 47 49 60 70 75 77 78 83 84 92 97 107 112 114 119 142 158 159 160 169 174 184 190 192 194 197 199 204 207 211 225 230 236 237 238 256 260 296 298 299 300 301 303 309 314 316 317 318 319 320 321 322 325 329 333 335 337 341 342 343 346 347 351 352 356 360 362 364 367 369 371 372 373 374 377 378 380 382 384 387 390 392 393
+Pattern,Pattern family,varies,152,152,38,76,0,38,0,3 5 9 10 13 18 19 23 25 32 33 36 38 39 42 46 48 51 53 59 66 68 71 73 81 82 87 93 94 96 98 99 101 106 108 109 110 111 115 116 120 121 122 123 124 125 126 130 133 134 136 139 140 141 143 144 146 147 149 150 151 153 154 155 157 161 162 163 164 168 171 173 176 177 178 179 180 182 183 187 188 189 191 196 200 203 205 206 208 209 212 214 216 217 218 220 221 222 226 228 229 231 232 233 239 242 243 244 246 247 250 252 254 257 290 291 294 295 297 304 307 310 312 315 323 324 326 328 330 331 332 338 339 340 345 348 349 350 353 354 355 357 358 359 363 365 366 376 383 385 389 391
+Pulley,"15t Aluminum Pulley (HTD 5mm, 9mm Wide, 1/2"" Hex Bore)",28 14.287 28,2,2,2,0,0,0,0,55 57
+Pulley,"18t Aluminum Pulley (HTD 5mm, 9mm Wide, 1/2"" Hex Bore)",32 14.287 32,2,2,0,0,2,0,0,264 265
+Revolve,Revolve family,varies,48,48,12,24,0,12,0,12 17 24 26 41 54 72 76 86 88 95 102 117 129 132 135 145 148 152 165 172 175 181 195 198 202 210 219 223 235 240 241 245 248 249 251 293 302 306 311 327 344 361 368 370 375 386 388
+Screw,"#10-32 x 1-1/4"" L SHCS (Steel, Black Oxide)",7.925 7.925 36.576,6,6,0,6,0,0,0,127 137 166 185 234 253
+Screw,"#10-32 x 1-3/4"" L SHCS (Steel, Black Oxide)",7.925 7.925 49.276,9,9,0,9,0,0,0,118 128 156 167 170 186 215 224 258
+Unresolved bore,Round Bore,17.469 101.6 101.6,2,2,2,0,0,0,0,27 30
+Unresolved bore,Round Bore,18.91 38.1 38.1,2,2,2,0,0,0,0,63 79
+Wheel,"2"" Compliant Wheel (60A, 3/4"" Wide, 3/8"" Hex Stretch Bore)",50.782 12.7 50.782,4,4,0,0,4,0,0,269 270 278 280
+Shaft / MaxSpline,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Nut,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Washer,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Retainer / collar,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Insert,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Belt,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Spring,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+N20,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,
+Set screw,No explicit leaf name. Physical quantity unresolved,,0,0,0,0,0,0,0,

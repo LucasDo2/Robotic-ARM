@@ -1,0 +1,206 @@
+{
+  "reports": [
+    {
+      "label": "Upper link mount -1,-1",
+      "motorLeaf": 14,
+      "plate": [
+        111,
+        1
+      ],
+      "ringSupport": 0.5198782260625396,
+      "holeRemovalMm3": 5.93761011528477,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Upper link mount -1,+1",
+      "motorLeaf": 14,
+      "plate": [
+        111,
+        1
+      ],
+      "ringSupport": 0.5198782260382886,
+      "holeRemovalMm3": 5.937610115284706,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Upper link mount +1,-1",
+      "motorLeaf": 14,
+      "plate": [
+        111,
+        1
+      ],
+      "ringSupport": 0.5066023132323263,
+      "holeRemovalMm3": 5.937610115284599,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Upper link mount +1,+1",
+      "motorLeaf": 14,
+      "plate": [
+        111,
+        1
+      ],
+      "ringSupport": 0.5066023132275455,
+      "holeRemovalMm3": 5.93761011528472,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Wrist A mount -1,-1",
+      "motorLeaf": 103,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 0.41819732353712097,
+      "holeRemovalMm3": 5.395803192264911,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Wrist A mount -1,+1",
+      "motorLeaf": 103,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 0.4181973235371228,
+      "holeRemovalMm3": 5.395803192264989,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Wrist A mount +1,-1",
+      "motorLeaf": 103,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 0.0,
+      "holeRemovalMm3": 0.0,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Wrist A mount +1,+1",
+      "motorLeaf": 103,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 0.4181973235371231,
+      "holeRemovalMm3": 5.39580319226506,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Wrist B mount -1,-1",
+      "motorLeaf": 288,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 0.0,
+      "holeRemovalMm3": 0.0,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "Wrist B mount -1,+1",
+      "motorLeaf": 288,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 1.0,
+      "holeRemovalMm3": 5.6555736348086825,
+      "screwPlateOverlapMm3": 0.0,
+      "hits": [],
+      "accepted": true,
+      "engagementMm": 3.6899999999999995
+    },
+    {
+      "label": "Wrist B mount +1,-1",
+      "motorLeaf": 288,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 1.0000000000000002,
+      "holeRemovalMm3": 5.655573634808633,
+      "screwPlateOverlapMm3": 0.0,
+      "hits": [],
+      "accepted": true,
+      "engagementMm": 3.6899999999999995
+    },
+    {
+      "label": "Wrist B mount +1,+1",
+      "motorLeaf": 288,
+      "plate": [
+        393,
+        24
+      ],
+      "ringSupport": 1.0000000000000002,
+      "holeRemovalMm3": 5.655573634808732,
+      "screwPlateOverlapMm3": 0.0,
+      "hits": [],
+      "accepted": true,
+      "engagementMm": 3.6899999999999995
+    },
+    {
+      "label": "100 to 1 drive mount -1,-1",
+      "motorLeaf": 304,
+      "plate": [
+        319,
+        1
+      ],
+      "ringSupport": 0.5066023132014591,
+      "holeRemovalMm3": 5.937610115284794,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "100 to 1 drive mount -1,+1",
+      "motorLeaf": 304,
+      "plate": [
+        319,
+        1
+      ],
+      "ringSupport": 0.5198782260556867,
+      "holeRemovalMm3": 5.937610115284688,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "100 to 1 drive mount +1,-1",
+      "motorLeaf": 304,
+      "plate": [
+        319,
+        1
+      ],
+      "ringSupport": 0.5066023132014575,
+      "holeRemovalMm3": 5.937610115284716,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    },
+    {
+      "label": "100 to 1 drive mount +1,+1",
+      "motorLeaf": 304,
+      "plate": [
+        319,
+        1
+      ],
+      "ringSupport": 0.5198782260549198,
+      "holeRemovalMm3": 5.937610115284816,
+      "accepted": false,
+      "reason": "Incomplete seating support; no hole or screw added"
+    }
+  ],
+  "acceptedCount": 3,
+  "total": 16,
+  "parts": 9,
+  "note": "M3 screw geometry threads intentionally smooth; nominal tap depth and physical locking/strength must be measured. No screw inserted if seating support or interference inadequate."
+}

@@ -1,0 +1,29 @@
+{
+  "candidateBaseCenterMm": 92.98276335959349,
+  "outerAFmm": 12.6,
+  "dBoreDiameterMm": 5.1,
+  "dFlatAtYmm": -1.95,
+  "originalMotorFlatYmm": -1.9,
+  "adapterMinZMm": 4.65,
+  "collarZMm": [
+    18.75,
+    22.8
+  ],
+  "hexAngleDeg": 9.6220877823874,
+  "angleScreen": [
+    [
+      -20.3779122176126,
+      118.22935878585386
+    ],
+    [
+      9.6220877823874,
+      0.0
+    ]
+  ],
+  "adapterPulleyOverlapMm3": 0.0,
+  "adapterMotorOverlapMm3": 0.0,
+  "screwMotorOverlapMm3": 0.0,
+  "adapterValid": true,
+  "screwValid": true,
+  "note": "D flat is measured original NEMA17 geometry; actual chosen iCL shaft and tolerance require verification. Screw threads intentionally not modeled; no physical torque/load rating."
+}

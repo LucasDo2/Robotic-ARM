@@ -1,0 +1,57 @@
+# Engineering journal
+
+## 2026-09-07 · Public design record
+
+The [commit trail](CREDITS.md) records the README and CAD links. Lucas described a stackable cycloidal stage, independent wrist transmissions and a spring-loaded roller gripper. See the [owner’s journal](https://forge.hackclub.com/projects/1393) for the original narrative. These dates describe repository activity, not fabrication dates.
+
+## 2026-12-31 · B1 inspection and integration review
+
+Times are Central time from the local engineering records. This entry summarizes prior work and a documentation cross-check. No hours or physical results are inferred.
+
+| Time | Recorded evidence | Decision |
+|---|---|---|
+| 14:20 | STATUS.md identifies 39 top-level instances in the [original B1 workspace](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255) | Preserve the original and review the visible export separately |
+| 14:26 | ELECTRONICS_ENGINEERING_LOG.md compares integrated STEP/DIR and CANopen drives | Defer selection pending mount, mass, continuous torque and power-off retention checks |
+| 14:30 | Visible AP214 STEP exported in mm, Z up. First importer rejected a conical surface angle | Retain the source file and try an independent reader |
+| 14:37 | OCP STEPCAFControl_Reader imported one root, four assembly occurrences including the root, 394 leaf occurrences and 541 solids | Investigate seven invalid imported leaves before relying on their geometry |
+
+### What the import flagged
+
+![Y–Z projection of 392 leaf centroids with seven flagged inventory indices](b1.svg)
+
+Each point represents one reported geometric centroid in the exported pose. Two records lack centroids. The view drops X, so points can coincide. Labels are one-based positions in the full inventory’s leaves array. The plot locates records for inspection and cannot establish contact or clearance.
+
+| Leaf | Parent under Robotic ARM | Imported name | Solids in leaf |
+|---:|---|---|---:|
+| 16 | Root | Part 5 | 1 |
+| 207 | NEMA 24 V2 10:1 Assembly &lt;1&gt; | Part 5 | 1 |
+| 261 | NEMA 24 V2 10:1 Assembly &lt;1&gt; | 0:1:1:87 | 25 |
+| 287 | Assembly 1 &lt;1&gt; | 0:1:1:92 | 39 |
+| 372 | NEMA 17 100:1 &lt;1&gt; | Part 5 | 1 |
+| 380 | NEMA 17 100:1 &lt;1&gt; | Part 5 | 1 |
+| 394 | Root | 0:1:1:94 | 88 |
+
+BRepCheck_Analyzer returned false at the leaf level. A compound failure does not identify which constituent solids failed. Compare each occurrence with its native source and a fresh export. Isolate failing subshapes, correct the transfer or geometry in a separate revision as warranted, then repeat the checks. All seven remain open.
+
+### Reproducing the baseline
+
+The following identifiers describe the original input. The neutral STEP archive is now available in [CAD/baseline](../CAD/baseline/README.md); internal notes remain private.
+
+- **Robotic_ARM_B1_Original_Visible.step** · 29,068,815 bytes · SHA-256 `2533992E33A88A879A154FC3070895D093C2B871364F7CD6668130B5438B5036`
+- **Robotic_ARM_B1_Original_Visible.xde_inventory.json** · SHA-256 `30C6342442FCA2A9B712511E119A24A87811BEAEB445BD7FB4159E7615EA5639`
+
+The documentation review rechecked the hashes, counted **91 PRODUCT records** and **394 NEXT_ASSEMBLY_USAGE_OCCURRENCE relationships** in STEP, summed the leaf solid counts and filtered for false validity flags in the stored full XDE inventory. It did not rerun the geometry kernel. STEP relationships and XDE leaf occurrences are separate counts even though both equal 394. Neither counts purchasable items.
+
+Five occurrences named Nema 17 (37) have a local Y span of 60 mm. An integrated drive needs a separate mounting and cable-space check. The original shoulder description and the NEMA 24 and NEMA 17 assembly names also require reconciliation before motor selection.
+
+---
+
+## Entry template · YYYY-MM-DD · subsystem
+
+- **Contributor and assistance** — name, role, AI involvement and reviewer.
+- **Question** — what changed, why and which validation row applies?
+- **Source** — fixed revision, configuration, tool version, units and input hash.
+- **Illustration** — insert an approved relative image with alt text, scale, orientation and credit. Explain what it shows.
+- **Method** — identify digital analysis or physical test, setup, acceptance threshold and assumptions.
+- **Observation** — measured value with units, uncertainty, evidence link and pass, fail or unresolved outcome.
+- **Decision** — alternatives considered, remaining risk, next owner and retest date. Record only actual time spent.

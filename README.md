@@ -1,52 +1,44 @@
-# Robotic ARM
+# 6-DOF Robotic ARM
 
-I am designing and building a six-degree-of-freedom robotic arm from scratch. The goal is to create a strong, modular, and mostly 3D-printable arm while learning how to design every major mechanical system myself, including the gearboxes, rotating joints, arm links, wrist, and gripper.
+A modular six-degree-of-freedom robotic arm designed by [Lucas Do](https://github.com/LucasDo2) around reusable cycloidal reduction stages, FRC-style mechanical hardware, and a spring-loaded compliant roller gripper.
 
-## How It Works
+**Status: editable engineering prototype.** The original mechanical design is preserved. The December 2026 integration adds digitally checked actuator packaging, revised mounting and coupling geometry, low-voltage electrical distribution, wiring documentation, and a mock-only ESP32-S3 firmware prototype. No physical load, powered motion, brake, or safety qualification is claimed.
 
-The arm uses several motors and custom reduction systems (Independently-Designed Cycloidal Drive) to create enough torque to move each joint accurately. Instead of designing a completely different gearbox for every joint, I created a modular 10:1 cycloidal gearbox that can be stacked or combined with belts and gears to reach the reduction needed for each part of the arm.
+[Native Onshape CAD](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255) | [Original project journal](https://forge.hackclub.com/projects/1393) | [Engineering log](docs/ENGINEERING_LOG.md)
 
-The rotating base uses a NEMA 17 motor with an approximately 20:1 reduction. The first main link uses a NEMA 23 motor with a 100:1 reduction because it needs to support and move most of the arm’s weight. The second link uses an approximately 80:1 reduction, while the wrist uses two independent transmission paths so its bevel gears can rotate separately.
+![Original B1 centroid/geometry inspection diagram](docs/b1.svg)
 
-For the gripper, I decided not to make a normal rigid claw. My design uses spring-loaded links and compliant rollers. The springs keep the gripper closed around an object, while an N20 gearmotor spins the rollers and pulls the object inward. This should let the gripper adjust around objects of different shapes and sizes without needing the motor to provide all of the gripping force.
+*Illustrative diagram derived from original CAD inspection; not a photograph or physical build.*
 
-## Design Approach
+## Mechanical architecture
 
-I wanted the arm to be configurable and use hardware I already have experience with through my school robotics team. The design uses parts such as REV MaxSpline, hex shafts, bearings, pulleys, belts, heat-set inserts, and custom 3D-printed components.
+- Rotating base: 15T/30T HTD belt stage and modular cycloidal reduction, original design approximately 20:1.
+- Shoulder: original modular reduction design approximately 100:1; NEMA23-size integrated closed-loop motor candidate, registered spacer and D-shaft coupling.
+- Elbow: original approximately 80:1 reduction; physical joint ratio and calibration remain to be verified.
+- Wrist: independent bevel transmissions, retaining the original mechanical architecture.
+- Gripper: spring-loaded compliant rollers with a separate N20 gearmotor.
 
-Weight is especially important because every joint has to support everything above it. I added lightening patterns to the links, gearboxes, and bevel gears while keeping material around the bearings, shafts, motors, and other high-stress areas. This has helped make the arm much lighter without removing the support needed for the mechanical parts.
+The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys and belts, and lightweighted primarily printable mechanical components. See the [original design README before this integration](https://github.com/LucasDo2/Robotic-ARM/blob/e288ea37b76c6ee00beff38c2f138d4d35da333a/README.md).
 
-## Current Progress
+## Editable source and evidence
 
-The main gearbox system, rotating base, first link, second link, third link, independent wrist transmission, bevel-gear system, and gripper have all been designed in CAD. I have also been checking clearances, correcting collisions, adding the real hardware into the assemblies, and updating the mass estimates so the motor and torque calculations are more accurate.
+| Area | Files |
+|---|---|
+| Original mechanical baseline | [CAD source index](CAD/README.md), [downloadable B1 STEP archive](CAD/baseline/Robotic_ARM_B1_Original_Visible.step.zip) |
+| Latest mechanical integration | [CAD integration models and reports](CAD/integration/) |
+| Hardware procurement | [Baseline mechanical BOM](hardware/BOM_original_inventory.csv), [fastener audit](hardware/FASTENER_AUDIT.md) |
+| Electrical design | [Candidate electronics BOM](electronics/BOM_candidates.csv), [165-connection wiring schedule](electronics/Wiring_schedule.csv), [engineering rationale](electronics/Rationale.md) |
+| Editable PCB | [Arm IO Patch Rev A KiCad project](electronics/pcb/Arm_IO_Patch_RevA/) — 84 independent signal/field nets, 24 polarized connectors |
+| Firmware | [ESP32-S3 mock-only firmware and tests](firmware/arm-s3/) |
+| Journal | [Original journal](https://forge.hackclub.com/projects/1393), [engineering integration log](docs/ENGINEERING_LOG.md), [baseline inspection](docs/JOURNAL.md) |
+| Attribution | [Credits and status](docs/CREDITS.md) |
 
-The project is still in progress. My next steps are finishing the remaining motor mounts and fasteners, preparing the parts for manufacturing, assembling the physical arm, adding the electronics, and writing the control software.
+The native PCB's KiCad checks: zero ERC findings, zero board DRC findings, zero unconnected items, zero schematic/PCB parity findings. This board is a low-voltage passive patch panel; active signal drivers, isolation, motor power, brakes and independent stop hardware are external. The firmware currently uses a mock HAL; physical motion is disabled until a verified hardware configuration and safety qualification exist.
 
-## Bill of Materials
+## Validation status
 
-Prices and quantities will be updated as the physical build progresses.
+Original visible assembly: 91 STEP product records, 394 assembly usage relationships, and 541 solids in the independent import. Seven imported leaf occurrences were flagged; translator findings require investigation.
 
-| Part | Quantity | Estimated Unit Price | Estimated Total | Link |
-|---|---:|---:|---:|---|
-| NEMA 23 stepper motor | TBD | $TBD | $TBD | Add purchase link |
-| NEMA 17 stepper motor | TBD | $TBD | $TBD | Add purchase link |
-| N20 geared motor | TBD | $TBD | $TBD | Add purchase link |
-| REV MaxSpline shaft | TBD | $TBD | $TBD | Add purchase link |
-| Hex shaft | TBD | $TBD | $TBD | Add purchase link |
-| Bearings | TBD | $TBD | $TBD | Add purchase link |
-| Timing belts and pulleys | TBD | $TBD | $TBD | Add purchase link |
-| Compliant rollers | TBD | $TBD | $TBD | Add purchase link |
-| Springs | TBD | $TBD | $TBD | Add purchase link |
-| Heat-set inserts and fasteners | TBD | $TBD | $TBD | Add purchase link |
-| 3D-printing filament | TBD | $TBD | $TBD | Add purchase link |
-| **Total** |  |  | **$TBD** |  |
+New CAD component and clearance trials are documented with source, measured geometric decisions, and fit JSON; full assembled joint travel and physical testing remain pending. The base mount, 300mm belt envelope, shaft adapter, and revised shoulder spacer are neutral-fit candidates, not released load-rated parts.
 
-## CAD Files
-
-The editable CAD and exported design files are available in the [CAD folder](./CAD).
-
-The complete Onshape document can be viewed here: [Open the editable CAD](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255).
-
-## Project Journal
-
-My complete build journal, progress pictures, design changes, and recorded hours are available on my [Hack Club Forge project](https://forge.hackclub.com/projects/1393).
+Lucas created the original mechanical concept and CAD; subsequent completion and review were AI-assisted. No fabricated build hours or physical results are inferred from the digital design.

@@ -1,0 +1,59 @@
+{
+  "centerMm": 92.98276335959349,
+  "originalCenterMm": 67.691,
+  "shiftMm": 25.29176335959349,
+  "pitchLengthMm": 299.99999999999994,
+  "originalPitchLengthMm": 249.99240795871123,
+  "mountFaceZMm": 29.21,
+  "roofThicknessMm": 3.81,
+  "newPartCount": 14,
+  "partValid": {
+    "Replacement base enclosure, offset 300 mm belt": true,
+    "HTD 5M 60T 9mm belt envelope": true,
+    "Relocated 15T motor pulley": true,
+    "Relocated existing motor shaft and housing proxy": true,
+    "Integrated motor rear packaging envelope": true,
+    "Motor connector and unplug keep-out": true,
+    "M3 flat washer -1,-1": true,
+    "M3x8 socket head screw -1,-1": true,
+    "M3 flat washer -1,+1": true,
+    "M3x8 socket head screw -1,+1": true,
+    "M3 flat washer +1,-1": true,
+    "M3x8 socket head screw +1,-1": true,
+    "M3 flat washer +1,+1": true,
+    "M3x8 socket head screw +1,+1": true
+  },
+  "reports": [
+    {
+      "name": "Integrated motor rear packaging envelope",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "Motor connector and unplug keep-out",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "Replacement base enclosure, offset 300 mm belt",
+      "hits": [],
+      "valid": true
+    },
+    {
+      "name": "HTD 5M 60T 9mm belt envelope",
+      "hits": [
+        {
+          "leaf": 393,
+          "solid": 70,
+          "path": [
+            "Robotic ARM",
+            "=>[0:1:1:94]"
+          ],
+          "volumeMm3": 318.86076313434285
+        }
+      ],
+      "valid": true
+    }
+  ],
+  "note": "Provisional relocation, exact neutral geometry screen; belt tooth engagement, base structural and combined joint motion verification pending; actual vendor motor CAD unresolved."
+}

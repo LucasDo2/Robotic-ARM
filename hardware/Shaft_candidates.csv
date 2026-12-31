@@ -1,0 +1,25 @@
+Body ID,Region,Bore mm,Bore segment length mm,End A mm,End B mm,Action
+287.04,roller group,4.953,40.9626,-375.561 41.997 415.112,-374.071 82.633 420.053,Verify section and retention
+287.08,roller group,4.953,11.7475,-288.095 67.252 377.145,-288.523 55.598 375.729,Verify section and retention
+287.10,roller group,4.953,41.91,-292.217 90.729 332.696,-293.742 49.153 327.641,Verify section and retention
+287.15,roller group,4.953,11.7475,-295.372 70.451 353.021,-295.799 58.797 351.604,Verify section and retention
+287.16,roller group,4.953,35.2425,-260.891 80.997 376.977,-262.173 46.035 372.727,Verify section and retention
+287.23,roller group,4.953,41.91,-340.994 91.476 341.271,-342.518 49.899 336.216,Verify section and retention
+287.25,roller group,4.953,40.9626,-390.964 48.77 364.046,-389.474 89.406 368.986,Verify section and retention
+287.26,roller group,4.953,33.02,-362.633 86.357 353.043,-363.835 53.6 349.06,Verify section and retention
+287.27,roller group,4.953,41.91,-272.934 82.25 396.625,-274.459 40.674 391.57,Verify section and retention
+287.34,roller group,4.953,41.91,-318.316 81.504 416.452,-319.841 39.928 411.397,Verify section and retention
+287.38,roller group,4.953,33.02,-343.18 77.803 417.537,-344.381 45.046 413.554,Verify section and retention
+394.11,arm,4.953,44.1198,18.249 24.106 372.454,18.249 -20.014 372.454,Verify section and retention
+394.20,arm,4.953,50.8,-8.339 37.136 399.744,-8.339 -13.664 399.744,Verify section and retention
+394.25,arm,4.953,95.25,-47.298 -7.314 439.732,-47.298 87.936 439.732,Verify section and retention
+394.38,arm,4.953,110.49,0 -20.014 114.3,0 90.476 114.3,Verify section and retention
+394.40,arm,4.953,102.235,94.502 -11.759 294.188,94.502 90.476 294.188,Verify section and retention
+394.48,arm,4.953,85.09,-168.117 2.846 327.212,-168.117 87.936 327.212,Overlap check
+394.50,arm,5.15,22.0,-99.335 69.016 423.977,-99.335 91.016 423.977,Verify section and retention
+394.50,arm,4.3815,29.34,-99.335 69.016 423.977,-99.335 39.676 423.977,Verify section and retention
+394.60,arm,4.953,34.8742,0 0 38.354,0 0 3.48,Verify section and retention
+394.67,arm,4.953,81.9404,-112.615 106.046 378.902,-112.615 24.106 378.902,Verify section and retention
+394.84,arm,4.953,108.6979,-168.117 10.727 327.212,-168.117 119.425 327.212,Overlap check
+394.85,arm,5.15,22.0,-66.711 69.016 388.946,-66.711 91.016 388.946,Verify section and retention
+394.85,arm,4.3815,13.7698,-66.711 69.016 388.946,-66.711 55.246 388.946,Verify section and retention
