@@ -47,3 +47,19 @@ See [alternative electronics comparison](COST_DOWN_ALTERNATIVES.csv). The compac
 The new lower-cost candidate architecture includes five 17HE15-1504S motors ($21.71 set), five DM320T drivers ($66.55), one 23HS32-4004S ($18.92), one DM556T ($22.92), S-350-24 supply ($25.72), Dold LG5925-48-61-24 two-channel stop relay ($143), and IDEM ES-P-230001 2NC/1NO enclosed emergency-stop actuator ($43). Separate price snapshot: **$341.82** for these seven groups alone, $26.82 over the $315 cap before brakes, controller, remaining independent stop components, cabinet, PCB, harness, feedback, hardware, fabrication, shipping or tax. These candidates are not purchase-ready; exact driver revisions, input ratings, relay feedback/contactor architecture, load retention, and physical performance remain to be qualified. A less expensive single-channel relay was not accepted as an equivalent safety architecture. [IDEM distributor datasheet](https://cdn.automationdirect.com/static/specs/idemestops.pdf). Owner-held bearings, shafts, belts, gears and pulleys remain listed at gross replacement value; separately credit matching stock against incremental purchases. The earlier priced basket remains historical and is not added to this new core screen.
 
 Editable [Rev B command interface](pcb/Arm_Command_Interface_RevB_Trial06/) has passed native digital layout and pin-mapping checks, but does not implement safety-rated interruption, gravity retention, field-feedback reception or complete hardware integration. No purchase or physical test is implied.
+
+## 1 January 2027 — independent cost recheck
+
+The [LE-400-24](https://www.omc-stepperonline.com/400w-24v-16-6a-115-230v-switching-power-supply-stepper-motor-cnc-router-kits-le-400-24) is listed at $19.86 for a 400 W, 24 V/16.6 A nominal supply, 215 × 115 × 30 mm, saving $5.86 versus the provisional S-350-24. It is **only an alternate screening part**, not an automatic replacement: exact inrush, protective-earth and input isolation, output transient/regenerative behavior, restart behavior, enclosure mounting and fault protection need verification. The supplier's product page and linked data sheet must be reconciled before selection.
+
+| Partial essential groups | Lower-cost price screen |
+|---|---:|
+| Five NEMA17 motors, five DM320T drives, one NEMA23 motor and one DM556T | $130.10 |
+| LE-400-24 alternative | $19.86 |
+| Dold LG5925-48-61-24 | $143.00 |
+| IDEM ES-P-230001 | $43.00 |
+| **Partial new cash subtotal** | **$335.96** |
+| Historical owner-stock replacement-cost benchmark | $395.42 |
+| **Partial gross benchmark** | **$731.38** |
+
+Vendor-listed pre-tax prices use the lowest warehouse tier (five-drive quantity price for DM320T); US local-stock surcharges and shipping are not included. [DM320T](https://www.omc-stepperonline.com/digital-stepper-driver-0-3-2-2a-10-30vdc-for-nema-8-11-14-16-17-stepper-motor-dm320t), [DM556T](https://www.omc-stepperonline.com/digital-stepper-driver-1-8-5-6a-20-50vdc-for-nema-23-24-34-stepper-motor-dm556t), [Dold price and model](https://www.automationdirect.com/adc/shopping/catalog/safety/safety_relay_modules/2-channel_e-stop_-z-_safety_gate_relays/lg5925-48-61-24), [IDEM model](https://www.automationdirect.com/adc/shopping/catalog/pushbuttons_-z-_switches_-z-_indicators/emergency_stop_control_stations/es-p-230001). The owner-stock replacement benchmark is historical and incomplete, not a new quotation. The gross scenario exceeds $315 by $416.38 before controller, contactors, brakes, feedback, wiring, PCB, fabrication, and other unpriced items; even without owner stock the partial cash subtotal exceeds $315 by $20.96. No verified equivalent cheaper independent stop/gravity-retention architecture has been established. Leave full moving-arm budget and safety qualification open; do not downgrade independent protection to fit the cap. This is an alternative quote screen, not a new completed BOM or order.

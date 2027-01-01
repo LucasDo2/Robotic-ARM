@@ -34,3 +34,7 @@ The following remain explicit separate design tasks rather than falsely filling 
 - **Misconnection controls:** board labels J101/J302/J1 etc are reused across independent boards. Use distinct harness IDs and mechanically incompatible connections wherever domain voltage or pin assignment differs; do not infer compatibility from matching connector pitch or reference. Verify keying, pin 1 at both ends and mating orientation against the delivered parts before any energization.
 
 No hardware was built, purchased, or energized, and no physical continuity test has been performed. The 60 matched design connections are a documented partial wiring plan and complement—not replace—the native schematic sources, budget review, physical tests, and remaining engineering work.
+
+## Additional external driver and motor candidate schedule (1 January 2027)
+
+The [external driver and motor review](EXTERNAL_DRIVER_HARNESS_CANDIDATE.md) documents 54 additional prospective conductors in the [candidate CSV](External_Driver_Motor_Wiring_Candidate.csv), separately from the 60 native-board matches. The selected-driver revisions, actual winding/phase orientation, protection branches, ENA/ALM, cable design, independent stop and gravity load retention remain unresolved; no physical continuity or commissioning claim.

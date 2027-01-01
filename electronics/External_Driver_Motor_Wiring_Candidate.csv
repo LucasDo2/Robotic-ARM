@@ -1,0 +1,55 @@
+harness_id,axis_channel,from,from_terminal,to,to_terminal,nominal_domain,manufacturer_wire_color,status
+CMD-1,J1,Command Rev B Trial06,J201.1 5V_OPTO,DM320T_candidate,OPTO,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-1,J1,Command Rev B Trial06,J201.2 J1_PUL_SINK,DM320T_candidate,PUL,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-1,J1,Command Rev B Trial06,J201.3 J1_DIR_SINK,DM320T_candidate,DIR,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+PWR-1,J1,Branch protection/distribution design,Protected branch +24V,DM320T_candidate,+Vdc,24V motion,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+PWR-1,J1,Branch protection/distribution design,Protected branch return,DM320T_candidate,GND,motion return,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+MTR-1,J1,DM320T_candidate,A+,17HE15-1504S,phase A+,driver phase,Black,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-1,J1,DM320T_candidate,A-,17HE15-1504S,phase A-,driver phase,Blue,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-1,J1,DM320T_candidate,B+,17HE15-1504S,phase B+,driver phase,Green,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-1,J1,DM320T_candidate,B-,17HE15-1504S,phase B-,driver phase,Red,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-2,J2,Command Rev B Trial06,J202.1 5V_OPTO,DM556T_V4.0_candidate,PUL+ and DIR+ local split,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-2,J2,Command Rev B Trial06,J202.2 J2_PUL_SINK,DM556T_V4.0_candidate,PUL-,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-2,J2,Command Rev B Trial06,J202.3 J2_DIR_SINK,DM556T_V4.0_candidate,DIR-,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+PWR-2,J2,Branch protection/distribution design,Protected branch +24V,DM556T_V4.0_candidate,+Vdc,24V motion,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+PWR-2,J2,Branch protection/distribution design,Protected branch return,DM556T_V4.0_candidate,GND,motion return,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+MTR-2,J2,DM556T_V4.0_candidate,A+,23HS32-4004S,phase A+,driver phase,Black,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-2,J2,DM556T_V4.0_candidate,A-,23HS32-4004S,phase A-,driver phase,Green,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-2,J2,DM556T_V4.0_candidate,B+,23HS32-4004S,phase B+,driver phase,Red,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-2,J2,DM556T_V4.0_candidate,B-,23HS32-4004S,phase B-,driver phase,Blue,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-3,J3,Command Rev B Trial06,J203.1 5V_OPTO,DM320T_candidate,OPTO,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-3,J3,Command Rev B Trial06,J203.2 J3_PUL_SINK,DM320T_candidate,PUL,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-3,J3,Command Rev B Trial06,J203.3 J3_DIR_SINK,DM320T_candidate,DIR,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+PWR-3,J3,Branch protection/distribution design,Protected branch +24V,DM320T_candidate,+Vdc,24V motion,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+PWR-3,J3,Branch protection/distribution design,Protected branch return,DM320T_candidate,GND,motion return,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+MTR-3,J3,DM320T_candidate,A+,17HE15-1504S,phase A+,driver phase,Black,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-3,J3,DM320T_candidate,A-,17HE15-1504S,phase A-,driver phase,Blue,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-3,J3,DM320T_candidate,B+,17HE15-1504S,phase B+,driver phase,Green,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-3,J3,DM320T_candidate,B-,17HE15-1504S,phase B-,driver phase,Red,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-4,J4,Command Rev B Trial06,J204.1 5V_OPTO,DM320T_candidate,OPTO,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-4,J4,Command Rev B Trial06,J204.2 J4_PUL_SINK,DM320T_candidate,PUL,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-4,J4,Command Rev B Trial06,J204.3 J4_DIR_SINK,DM320T_candidate,DIR,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+PWR-4,J4,Branch protection/distribution design,Protected branch +24V,DM320T_candidate,+Vdc,24V motion,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+PWR-4,J4,Branch protection/distribution design,Protected branch return,DM320T_candidate,GND,motion return,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+MTR-4,J4,DM320T_candidate,A+,17HE15-1504S,phase A+,driver phase,Black,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-4,J4,DM320T_candidate,A-,17HE15-1504S,phase A-,driver phase,Blue,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-4,J4,DM320T_candidate,B+,17HE15-1504S,phase B+,driver phase,Green,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-4,J4,DM320T_candidate,B-,17HE15-1504S,phase B-,driver phase,Red,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-5,J5,Command Rev B Trial06,J205.1 5V_OPTO,DM320T_candidate,OPTO,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-5,J5,Command Rev B Trial06,J205.2 J5_PUL_SINK,DM320T_candidate,PUL,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-5,J5,Command Rev B Trial06,J205.3 J5_DIR_SINK,DM320T_candidate,DIR,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+PWR-5,J5,Branch protection/distribution design,Protected branch +24V,DM320T_candidate,+Vdc,24V motion,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+PWR-5,J5,Branch protection/distribution design,Protected branch return,DM320T_candidate,GND,motion return,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+MTR-5,J5,DM320T_candidate,A+,17HE15-1504S,phase A+,driver phase,Black,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-5,J5,DM320T_candidate,A-,17HE15-1504S,phase A-,driver phase,Blue,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-5,J5,DM320T_candidate,B+,17HE15-1504S,phase B+,driver phase,Green,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-5,J5,DM320T_candidate,B-,17HE15-1504S,phase B-,driver phase,Red,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-6,J6,Command Rev B Trial06,J206.1 5V_OPTO,DM320T_candidate,OPTO,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-6,J6,Command Rev B Trial06,J206.2 J6_PUL_SINK,DM320T_candidate,PUL,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+CMD-6,J6,Command Rev B Trial06,J206.3 J6_DIR_SINK,DM320T_candidate,DIR,protected 5V opto,,DOCUMENTED_CANDIDATE_NOT_TESTED
+PWR-6,J6,Branch protection/distribution design,Protected branch +24V,DM320T_candidate,+Vdc,24V motion,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+PWR-6,J6,Branch protection/distribution design,Protected branch return,DM320T_candidate,GND,motion return,,TERMINALS_ONLY_PROTECTION_NOT_FINAL
+MTR-6,J6,DM320T_candidate,A+,17HE15-1504S,phase A+,driver phase,Black,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-6,J6,DM320T_candidate,A-,17HE15-1504S,phase A-,driver phase,Blue,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-6,J6,DM320T_candidate,B+,17HE15-1504S,phase B+,driver phase,Green,DOCUMENTED_CANDIDATE_NOT_TESTED
+MTR-6,J6,DM320T_candidate,B-,17HE15-1504S,phase B-,driver phase,Red,DOCUMENTED_CANDIDATE_NOT_TESTED
