@@ -40,3 +40,8 @@ Trial109 is the independently reopened 977-occurrence local neutral mechanical/f
 ![Actual Trial120 render](../docs/images/Arm_Integrated_Neutral_Trial120.jpg)
 
 The offline assembly visualization is based on all 1,028 reopened occurrences. One visual face was not meshed; the underlying exact solid remained valid. Image SHA-256 `261631f60d8517119c7c3a5cc9c14a935feaa18dd6c29ec68ee3afe5610bc488`. [Stage-local motion and connector review](../docs/ENGINEERING_LOG.md) documents additional checks and limitations. These do not change the requirement for a separate Onshape copy and official verified export.
+
+
+**Trial122 offline neutral J2 anchor checkpoint (development only):** Reopened 1,032 unique valid single-solid occurrences from 2,033,582 STEP entities, 125,098,010 bytes, SHA-256 `c52b973ceb77cb2cde20d1759c334c3d606fb51c9fa5833d2bb4a2e4f7763de2`. All 78 repeated changed near comparisons zero common volume, no inherited parent overlaps or unresolved. Max native bbox transfer delta 1.000003×10⁻⁷ mm, default integral difference 1.106×10⁻⁹ mm³. Two M6×12 nominal screw and washer envelope sets in a conditional separate parent clone, rephased with the downstream group. No thread-strength, movement, fabrication or original Onshape changes. Separate verified Onshape copy and official export remain pending.
+
+**Cabinet Trial60 (development only):** actual new native board substrates, nominal rectangular mating proxies and replacement sleeve envelopes reopen as 735 valid solid occurrences, 203 repeated changed comparisons clear. Larger service reserve conflicts remain separately documented; [electrical/packaging rationale](../electronics/CONNECTOR_KEYING_REVISION.md) distinguishes nominal CAD fit from physical and service verification.

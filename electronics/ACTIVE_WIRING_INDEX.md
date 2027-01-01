@@ -60,3 +60,6 @@ The 12 remaining headers/38 positions are explicitly assigned **status, not fict
 
 
 **Connector-keying development checkpoint (January 1):** [Editable candidate archive and pin audit](CONNECTOR_KEYING_REVISION.md) corrects the mating-family design in three separate checked boards. The 200-position inventory above describes the prior native revisions and their 173 partial design rows; it is not the final mated harness. The new five affected header occurrences preserve net order: carrier J301 Micro-Fit 3; carrier/field J302 ZH-4; field J301 GH-2; cabinet J101 Mini-Fit Jr 2. Reconcile new actual housings, crimp contacts, conductor endpoints and length after cabinet fitting. No external harness has been commissioned.
+
+
+**Trial59/60 provisional sleeve update:** the changed I²C route between carrier and field ZH4 candidates screens at 202.785 mm with 10 mm bend radius, and the GH field-pair path to the earlier *unassigned terminal breakout reserve* screens at 474.255 mm, also R10. OD4.5 mm geometry is only a sleeve reserve, not a wire length or connector/termination qualification. [Source and mating ledger](CONNECTOR_KEYING_REVISION.md); select B4B-ZR-3.4 variant on 1.51 mm substrate. Installed axis identity and actual endpoint verification remain required; continuity of an uninstalled loom does not prove correct joint identity.

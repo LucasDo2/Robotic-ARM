@@ -198,3 +198,6 @@ The 1,028-occurrence CAD view above is rendered directly from the independently 
 
 
 **Follow-up — connector-keying and retention checks (AI-assisted):** Three editable native KiCad candidates independently pass ERC, DRC, connectivity, and parity; 851 baseline pin assignments match. [Archive and calculations](../electronics/CONNECTOR_KEYING_REVISION.md) preserve the actual digital evidence. Revised field return stitching and original copper isolation corridor; physical fit and wiring qualification remain open. J3 has 40 clear rib-fork candidates; J4 fork variants and direct wrist gear fastening have unresolved mechanical retention issues and need alternative designs. Original Onshape unchanged. Owner time: not added (AI-assisted).
+
+
+**Follow-up — J2 and cabinet integration (AI-assisted):** The updated offline arm reopens with 1,032 valid solids; all 78 repeated J2 near checks clear. The separate cabinet reopens 735 valid occurrences including three actual keying-board substrates, revised mating envelopes and two provisional cable sleeves; 203 repeated exact changed comparisons clear. Larger release-access reserves still conflict, so the nominal cabinet checkpoint is not an approved build. Owner time: not added (AI-assisted). Original Onshape assembly stays unchanged.
