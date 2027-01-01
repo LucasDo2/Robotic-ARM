@@ -204,3 +204,6 @@ The 1,028-occurrence CAD view above is rendered directly from the independently 
 
 
 **Follow-up — wrong-axis wiring acceptance (AI-assisted):** A separate [host-only six-axis identity matrix and mock](../firmware/axis-identity-host/VALIDATION.md) passes twelve test groups, including 5,760 synthetic permutations. Physical identity requires an independently observed joint location, matching motor, switches and angle node. No physical verification or motion; owner time not added.
+
+
+**Follow-up — J4 keeper revision (AI-assisted):** A clear static fork or lip is not necessarily a retention mechanism. Screened 48 reinforced lip variants against the original geometry, then separately tested virtual escape across 432 samples. Selected keyed removable brackets at station 95 and verified the actual rephased neutral assembly. Independent STEP reimport now contains 1,036 valid solids, with all 57 changed near-neighbor checks repeated clear. The sampled straight-Y restraint is only a nominal geometric witness, not a strength or physical assembly claim. [Engineering calculations](ENGINEERING_LOG.md). Original Onshape unchanged. Owner time: not added (AI-assisted).
