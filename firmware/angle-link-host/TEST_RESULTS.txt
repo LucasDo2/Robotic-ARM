@@ -1,0 +1,19 @@
+test_bad_power (test_sequencer.Tests.test_bad_power) ... ok
+test_every_bus_position (test_sequencer.Tests.test_every_bus_position) ... ok
+test_explicit_reset_mid_transmission (test_sequencer.Tests.test_explicit_reset_mid_transmission) ... ok
+test_fault_during_receive_polled_after_blank (test_sequencer.Tests.test_fault_during_receive_polled_after_blank) ... ok
+test_fault_during_stagger (test_sequencer.Tests.test_fault_during_stagger) ... ok
+test_faults_and_explicit_recovery (test_sequencer.Tests.test_faults_and_explicit_recovery) ... ok
+test_invalid_requests_and_clock (test_sequencer.Tests.test_invalid_requests_and_clock) ... ok
+test_missing_stop_despite_empty_fifo (test_sequencer.Tests.test_missing_stop_despite_empty_fifo) ... ok
+test_persistent_bus_loss (test_sequencer.Tests.test_persistent_bus_loss) ... ok
+test_reset_power_and_idle_during_tx (test_sequencer.Tests.test_reset_power_and_idle_during_tx) ... ok
+test_retained_startup (test_sequencer.Tests.test_retained_startup) ... ok
+test_six_private_links_and_timing (test_sequencer.Tests.test_six_private_links_and_timing) ... ok
+test_stale_early_missing_or_wrong_response (test_sequencer.Tests.test_stale_early_missing_or_wrong_response) ... ok
+test_stuck_pins (test_sequencer.Tests.test_stuck_pins) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.108s
+
+OK
