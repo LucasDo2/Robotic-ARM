@@ -1,0 +1,90 @@
+{
+  "source": "Arm_Angle_Node_RevA_Substrate_Trial04.step",
+  "rootCount": 1,
+  "assemblyOccurrenceCount": 1,
+  "leafOccurrenceCount": 1,
+  "solidCount": 1,
+  "invalidLeafOccurrences": 0,
+  "assemblies": [
+    {
+      "path": [
+        "Arm_Angle_Node_RevA_Substrate_Trial04 1"
+      ],
+      "definition": "Arm_Angle_Node_RevA_Substrate_Trial04 1",
+      "count": 1,
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "leaves": [
+    {
+      "path": [
+        "Arm_Angle_Node_RevA_Substrate_Trial04 1",
+        "=>[0:1:1:2]"
+      ],
+      "definition": "Arm_Angle_Node_RevA_PCB",
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "localBoundsMm": [
+        0.0,
+        -35.0,
+        0.0,
+        35.0,
+        0.0,
+        1.51
+      ],
+      "worldBoundsMm": [
+        0.0,
+        -35.0,
+        0.0,
+        35.0,
+        0.0,
+        1.51
+      ],
+      "solids": 1,
+      "volumeMm3": 1796.5037547978818,
+      "centroidMm": [
+        17.500000000000004,
+        -17.505829896955746,
+        0.7550000000000006
+      ],
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "allTrackViaGeometriesAndNetsMatch": true,
+  "trackViaCount": 222,
+  "allPadXYNetAndDrillSizesMatch": true,
+  "padCountIncludingNPTH": 85,
+  "substrateWorldBoundsMm": [
+    0.0,
+    -35.0,
+    0.0,
+    35.0,
+    0.0,
+    1.51
+  ],
+  "substrateVolumeDeltaMm3": 0.0,
+  "connectors": [
+    {
+      "ref": "J1",
+      "at": [
+        19.0,
+        4.2
+      ],
+      "ori": 0.0,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "J2",
+      "at": [
+        9.5,
+        30.0
+      ],
+      "ori": 0.0,
+      "boardLayer": "B.Cu"
+    }
+  ]
+}
