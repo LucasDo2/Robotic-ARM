@@ -114,3 +114,9 @@ Added the stationary encoder support around the existing elbow drive, using a ho
 ## 1 January 2027 — AI-assisted current wiring cross-reference
 
 Reconciled 60 proposed board-to-board conductors (120 endpoint labels) across 14 harness IDs using the five current native PCB pin maps. The newer separated-driver architecture is now explicitly distinguished from the historical integrated-motor schedule. Added the [active wiring index](../electronics/ACTIVE_WIRING_INDEX.md), [machine-readable pin-to-pin schedule](../electronics/Active_Board_To_Board_Wiring.csv) and linked the latest verified mechanical CAD views in the README. This is a document and pin-map comparison, not physical continuity, complete harness CAD or commissioning; motor power, driver-side, independent stop, retained-load protection and moving cable details remain open. Owner time: not added (AI-assisted entry).
+
+## 1 January 2027 — AI-assisted J4 paired encoder support
+
+![Actual local J4 CAD from the independently reopened assembly](images/J4_Encoder_Paired_Bridge.jpg)
+
+Replaced the obstructed full collar concept with two open parent-link saddles, a hollow bridge, revised rail adapter and three removable cross-bolted tenons. All eight screw-direction configurations passed 1,524 exact nominal comparisons, including static service envelopes. The full local encoder package independently reopened as 109 valid named solids and passed another 354 exact nominal fit comparisons. The first rail collision was corrected rather than waived. Positive axial retention, dynamic travel, wiring and physical qualification remain open. See [engineering log section 24](ENGINEERING_LOG.md#24-j4-paired-stationary-encoder-support-and-cross-locked-bridge-2027-01-01-ai-assisted-digital-development) for geometry choices and calculations. Owner time: not added (AI-assisted entry).
