@@ -1,0 +1,174 @@
+{
+  "previous": "Trial04",
+  "current": "Trial09",
+  "oldPadsPreserved": 85,
+  "netChanges": [
+    {
+      "ref": "U3",
+      "pin": "6",
+      "oldNet": "RS485_A",
+      "newNet": "PHY_A"
+    },
+    {
+      "ref": "U3",
+      "pin": "7",
+      "oldNet": "RS485_B",
+      "newNet": "PHY_B"
+    }
+  ],
+  "newPads": [
+    {
+      "ref": "R6",
+      "pin": "1",
+      "xy": [
+        28.175,
+        10.0
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "PHY_A",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R6",
+      "pin": "2",
+      "xy": [
+        29.825,
+        10.0
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "RS485_A",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R7",
+      "pin": "1",
+      "xy": [
+        28.175,
+        14.0
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "PHY_B",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R7",
+      "pin": "2",
+      "xy": [
+        29.825,
+        14.0
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "RS485_B",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R8",
+      "pin": "1",
+      "xy": [
+        22.1,
+        14.175
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "NODE_3V3",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R8",
+      "pin": "2",
+      "xy": [
+        22.1,
+        15.825
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "TXD",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R9",
+      "pin": "1",
+      "xy": [
+        22.1,
+        18.175
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "NODE_3V3",
+      "layer": "B.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R9",
+      "pin": "2",
+      "xy": [
+        22.1,
+        19.825
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "RXD",
+      "layer": "B.Cu",
+      "plated": false
+    }
+  ],
+  "allOldPadCoordinatesDrillsSizesSidesPreserved": true
+}

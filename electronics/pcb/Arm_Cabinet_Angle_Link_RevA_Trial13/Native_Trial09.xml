@@ -1,0 +1,3646 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Arm_Cabinet_Angle_Link_RevA.kicad_sch</source>
+    <date>2026-12-31T21:12:11</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Robotic ARM - six private angle diagnostic links</title>
+        <company/>
+        <rev>A trial 09</rev>
+        <date/>
+        <source>Arm_Cabinet_Angle_Link_RevA.kicad_sch</source>
+        <comment number="1" value="Protected 5V branch feeds and shared 3V3 logic; diagnostic only, not safety rated."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>37a2b648-ca0a-4bc5-a471-1c1721b94d11</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c5d7cf4d-65fa-4e50-8f6a-b8eac602b2cd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85ac5374-1e5c-4ac7-a6a3-70062533bf8f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63a6e156-60d5-4bab-a48c-ec5636c7d7f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2de83baa-a316-4589-8723-645262471e09</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>21a3ba12-613d-4983-be84-fa226ba4fc99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f988829-c810-4a57-8e9e-4979915bb41d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100nF 16V X7R logic bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5957c36e-f7e4-4981-aa87-227fcdafad1a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>22uF 10V X7R local 5V bulk candidate</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d04b5a5f-815a-4081-9f89-b6a0e74d62c5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10uF 10V X7R local 3V3 bulk candidate</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>63253994-782e-4761-8d36-8f766216686d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C101">
+      <value>100nF 16V X7R switch input</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>65e4d3ec-eb61-49fb-adc4-5fabbed10f71</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>100nF 16V X7R switch input</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>610c94fa-ac97-4b14-b798-9183da17bf6b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C103">
+      <value>100nF 16V X7R switch input</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97ed0acc-321e-454c-b958-8703918ee874</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C104">
+      <value>100nF 16V X7R switch input</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00417c8e-fec7-430a-989a-a0cd9f94c1c8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C105">
+      <value>100nF 16V X7R switch input</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08bdd863-a72d-48ed-91f5-91c9b31457d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C106">
+      <value>100nF 16V X7R switch input</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>770c6974-604d-44a0-ba8d-701a09159ccb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C201">
+      <value>1uF 16V X7R switch output</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>51cb7fe2-45e5-4d34-ad31-95262c6c9062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C202">
+      <value>1uF 16V X7R switch output</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7356db2-bc3b-4d6c-9077-e1ced607a8cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C203">
+      <value>1uF 16V X7R switch output</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4e775f7c-2ea0-49b9-95f5-057d4c1627f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C204">
+      <value>1uF 16V X7R switch output</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bfcc166f-35ab-47e2-9f2e-f0f868b1c255</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C205">
+      <value>1uF 16V X7R switch output</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de1ef767-3aff-44db-ac94-eb5944b4ff8a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C206">
+      <value>1uF 16V X7R switch output</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31236f43-fb33-4338-a8f5-f14e7779878d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C301">
+      <value>100nF 16V X7R PHY bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bf84566b-9f3b-4118-b611-3e77ceda7801</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C302">
+      <value>100nF 16V X7R PHY bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>252d215b-e313-43a8-9add-f138262253cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C303">
+      <value>100nF 16V X7R PHY bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcbbf5e0-e028-444d-946d-41a0b7560d48</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C304">
+      <value>100nF 16V X7R PHY bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>78dc2919-984d-4029-8abe-4de0d514cc42</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C305">
+      <value>100nF 16V X7R PHY bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40245799-d98f-4669-855e-57c4341b30be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C306">
+      <value>100nF 16V X7R PHY bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e6960edc-a60d-4de3-bcc1-f40672b9baa3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>CDSOT23-SM712 TVS candidate, surge not qualified</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f534e2a5-429d-4f48-83eb-f3847e61488b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>CDSOT23-SM712 TVS candidate, surge not qualified</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>856ba878-adf8-4d39-b765-56dff2621dc0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>CDSOT23-SM712 TVS candidate, surge not qualified</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>aaa996fb-9f29-4ddb-8b31-bfb1a3f571ed</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>CDSOT23-SM712 TVS candidate, surge not qualified</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>881a9f37-8e02-4817-a277-f3b52ce69006</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>CDSOT23-SM712 TVS candidate, surge not qualified</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ec1aabb-4a4d-4185-83d6-684e4ca4df0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>CDSOT23-SM712 TVS candidate, surge not qualified</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>23e01665-bc57-40ef-8817-278327d8b471</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>AXIS 1 PRIVATE LINK +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>113d51f1-fe7a-441d-8b09-3d2f17446f99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>AXIS 2 PRIVATE LINK +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5ebeeac-39fd-417c-92dc-0af38175f051</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>AXIS 3 PRIVATE LINK +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7179604d-dd91-41a5-bcf6-46ccc876b6ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>AXIS 4 PRIVATE LINK +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a477a9e-491c-4429-a28f-360e706efd5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>AXIS 5 PRIVATE LINK +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97fbd3a7-6ef4-47ac-a7cf-dd414813cc27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>AXIS 6 PRIVATE LINK +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0dbec542-0b9e-4a44-a7ca-ab3c522d3607</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J100">
+      <value>LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX</value>
+      <footprint>Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_XH_8" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>86230786-237f-49d2-bc48-9af3edd4cfba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>PROTECTED 5V 0.6A allocated node power input only</value>
+      <footprint>Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="JST_VH_2" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>385bf4ac-ce77-4442-b95f-da95303c28d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>4.7k address default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>411e0b36-4543-42fa-9f95-e74413e0099b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k address default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3bc189d-84e7-47b0-9fcc-0708ffae9f9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>4.7k address default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72664eeb-7ea6-4933-ab6b-6cdff8c69449</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>4.7k local signal default</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cce36e4b-e0b9-4fb4-bbc3-37afaf8f45a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>4.7k local signal default</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>325d6dc9-fb10-457d-a6a9-a031731a3788</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>4.7k local signal default</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17169db0-3797-4fc5-b472-2881e4f8cf52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>4.7k local signal default</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11a17c86-43c7-471b-ae6c-1cae81ba9f61</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>4.7k local signal default</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e972a208-e55d-40f2-872d-0c7e3ca83c62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4.7k local signal default</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4bda05aa-0b22-47a9-8f6c-2740cc237a7a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>120R 1% 0.25W endpoint</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9634b3e5-6969-434e-900e-da117b5522f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>120R 1% 0.25W endpoint</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>04ad564c-8a1d-4974-ab17-1f85a3ed3ba0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>120R 1% 0.25W endpoint</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f028976-7e57-4627-9461-f97901a40537</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>120R 1% 0.25W endpoint</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a08b81e3-8545-4e2e-b9da-fdfd908c132b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>120R 1% 0.25W endpoint</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1ab94356-e639-43e9-a81d-02a68bd7b840</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>120R 1% 0.25W endpoint</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e93d7dac-78b4-4d7e-bb8e-33ce6c71caec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>210k 1% ILIM candidate 110-150mA</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0eb74922-027b-4593-bb51-5e52cd8875a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R202">
+      <value>210k 1% ILIM candidate 110-150mA</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b4d357c-9789-4fd0-a21c-d62c6fa76410</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>210k 1% ILIM candidate 110-150mA</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c658428-690d-41b6-9928-e058dfad9178</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R204">
+      <value>210k 1% ILIM candidate 110-150mA</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>74c64866-c51d-4040-8fa1-fd0c5a5b6342</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R205">
+      <value>210k 1% ILIM candidate 110-150mA</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30f77de3-87e8-4275-902c-356a2da076ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R206">
+      <value>210k 1% ILIM candidate 110-150mA</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d7b335f6-8eee-4fee-a560-187e8ad72fda</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>4.7k branch EN default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>62ff31e0-096d-4640-a120-fbe3ffe95a9f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>4.7k branch EN default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>facd7c29-8d2b-4e1c-9dde-2aa9896777e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>4.7k branch EN default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2aeb5fab-bd5c-4a27-afdd-eb354a79b525</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>4.7k branch EN default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a7be26b3-da60-4406-8268-f574cb15ea0a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R305">
+      <value>4.7k branch EN default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2f3223f-d3ec-4c9c-a56c-a39beaec7803</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R306">
+      <value>4.7k branch EN default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00ba1bb8-8f45-405a-bb51-147d77bc7bbe</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R401">
+      <value>4.7k branch FAULT pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f9f925d-1136-4564-9870-0f99ef172dea</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R402">
+      <value>4.7k branch FAULT pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e96ca6db-21cf-4701-bab5-15956be9db75</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R403">
+      <value>4.7k branch FAULT pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9a5e9b88-4c61-4017-aaad-755d4b2865a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R404">
+      <value>4.7k branch FAULT pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>40b45729-bc07-40da-b280-1027ecca0a1d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R405">
+      <value>4.7k branch FAULT pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa57027e-578d-4dbd-b10d-92e3c5448840</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R406">
+      <value>4.7k branch FAULT pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2982c574-b446-495e-a09b-3b70a089ce62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R501">
+      <value>4.7k DE_RE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>096ed8c3-d597-4e9f-a216-f716bfa89020</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R502">
+      <value>4.7k DE_RE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28acdb19-13fc-4fba-af5f-d10b73c406dd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R503">
+      <value>4.7k DE_RE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5fdba134-26e9-4ed3-acc5-c3ed8b9d4efb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R504">
+      <value>4.7k DE_RE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ca2906b6-8dd1-4ad5-b3a7-779aaa06695a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R505">
+      <value>4.7k DE_RE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e1dd534-a48d-4ae9-8031-3c9a33ad037b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R506">
+      <value>4.7k DE_RE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3afc4b62-38be-47e1-9429-dd11bf96e517</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R601">
+      <value>4.7k RX idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c364db55-9fd1-499e-a8af-6d7591031f53</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R602">
+      <value>4.7k RX idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d23ff3b1-a371-4395-86cc-3b1de4ad4910</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R603">
+      <value>4.7k RX idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c564116b-f9f7-4de4-b625-9b7f487a9e12</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R604">
+      <value>4.7k RX idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>987a41ec-e121-4442-a407-081e30906b12</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R605">
+      <value>4.7k RX idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>daeda32e-fabc-4ede-ab49-60c72fb898b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R606">
+      <value>4.7k RX idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>73945c8d-16b9-4e22-b258-a7bca9b35826</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R701">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a510251-24a5-40b8-a280-c461003d539c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R702">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5ce5ec97-7311-4508-958a-ea13b991cc64</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R703">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e576ed92-a2a3-4e0f-9b74-fca54824430e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R704">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4a2104a8-0f83-434d-abb1-781dabada0e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R705">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc1e3fc6-a45a-4c5b-a8cd-c29f67fbcc60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R706">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ab6b7d19-19e5-4397-84ad-e03f82a6db0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R801">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>54859bcc-c01d-4f89-b3c6-d0100f111f2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R802">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c432bc2a-c0eb-4662-b698-df60a497b1b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R803">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>58073740-7345-43cf-919e-cd15746f7ab1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R804">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd316876-5042-48ca-aa38-85fb7394e999</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R805">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5f6271f5-61e5-427d-9ded-f6a424303bfb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R806">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77722463-9601-4f05-9912-6d4e4d624b55</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>74HC238PW,118 3V3 decoder</value>
+      <footprint>Package_SO:TSSOP-16_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-16_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="HC238PW" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96d3433c-f9e2-488e-b410-9cc27c223fec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>SN74HC151DR 3V3 receiver multiplexer</value>
+      <footprint>Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_3.9x9.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="SN74HC151DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c992ab43-3a39-4061-8efe-138ba5f1a56b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5</value>
+      <footprint>Package_SO:TSSOP-16_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-16_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TCA9534PWR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>97a1fa7c-8935-4812-932f-094af52e4ba0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults</value>
+      <footprint>Package_SO:TSSOP-16_4.4x5mm_P0.65mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:TSSOP-16_4.4x5mm_P0.65mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TCA9534PWR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b4b4b5e-8efb-4c5c-85d6-456869a10354</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TPS3839G33DBZR 3.08V monitor</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS3839G33DBZR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3470e2a8-926f-4fd1-b8e8-b04a3582e1f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>SN74LVC1G08DBVR hardware TX request and supply gate</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="SN74LVC1G08DBVR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cadaf54e-489c-460a-bf34-b9bae4289c13</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>SN74LVC1G32DBVR RX blank during transmit or request</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="SN74LVC1G32DBVR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>054dae37-69a3-4679-b4ee-7ff41d15c7b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U8">
+      <value>SN74LVC1G32DBVR force RX idle high</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="SN74LVC1G32DBVR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7af36ecc-d715-48a9-93f9-2c2c5ed5bf96</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>TPS2553DBVR-1 active-high latch-off branch switch</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS2553DBVR_1" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>06f519e8-eb94-458f-9db0-01a3e5b9e974</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U12">
+      <value>TPS2553DBVR-1 active-high latch-off branch switch</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS2553DBVR_1" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>224ca09e-0f21-4a32-92e9-1fbe0b907182</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U13">
+      <value>TPS2553DBVR-1 active-high latch-off branch switch</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS2553DBVR_1" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f11a526d-ed02-4dcd-a1b1-3e1f74b2838f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U14">
+      <value>TPS2553DBVR-1 active-high latch-off branch switch</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS2553DBVR_1" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96af46c0-f4d7-4e54-b15c-27217b4368e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U15">
+      <value>TPS2553DBVR-1 active-high latch-off branch switch</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS2553DBVR_1" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07009083-8d8c-4be6-9736-f79a7a98463e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U16">
+      <value>TPS2553DBVR-1 active-high latch-off branch switch</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="TPS2553DBVR_1" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>de379602-da7b-4d84-b6ce-bf584517e8c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U21">
+      <value>THVD1400DR private 3V3 PHY</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>927a51cd-ce2d-47c3-beee-c2f0e728a808</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U22">
+      <value>THVD1400DR private 3V3 PHY</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68182147-240b-4538-b333-315265af9b5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U23">
+      <value>THVD1400DR private 3V3 PHY</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2ce58d4-5362-4bbc-8a6e-f2775acde5f5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U24">
+      <value>THVD1400DR private 3V3 PHY</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>25be8614-7d83-4a27-9c2e-5657f22063f7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U25">
+      <value>THVD1400DR private 3V3 PHY</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ea6051f-b594-411f-995e-e62669d310a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U26">
+      <value>THVD1400DR private 3V3 PHY</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCabLink" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Cabinet_Angle_Link_RevA"/>
+      <property name="Sheetfile" value="Arm_Cabinet_Angle_Link_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0dd5c0a5-ad1a-4006-bfac-0b3e27c8c211</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ArmCabLink" part="C0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="C0805">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C0805</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="C1206">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C1206</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="CDSOT23_SM712">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">CDSOT23_SM712</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="COMMON" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="HC238PW">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">HC238PW</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A0" type="input"/>
+        <pin num="2" name="A1" type="input"/>
+        <pin num="3" name="A2" type="input"/>
+        <pin num="4" name="E1_N" type="input"/>
+        <pin num="5" name="E2_N" type="input"/>
+        <pin num="6" name="E3" type="input"/>
+        <pin num="7" name="Y7" type="output"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="Y6" type="output"/>
+        <pin num="10" name="Y5" type="output"/>
+        <pin num="11" name="Y4" type="output"/>
+        <pin num="12" name="Y3" type="output"/>
+        <pin num="13" name="Y2" type="output"/>
+        <pin num="14" name="Y1" type="output"/>
+        <pin num="15" name="Y0" type="output"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="JST_PH_4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_PH_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="JST_VH_2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_VH_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="JST_XH_8">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_8</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+        <pin num="5" name="PIN5" type="passive"/>
+        <pin num="6" name="PIN6" type="passive"/>
+        <pin num="7" name="PIN7" type="passive"/>
+        <pin num="8" name="PIN8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="R0603">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="R1206">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R1206</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="SN74HC151DR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74HC151DR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="D3" type="input"/>
+        <pin num="2" name="D2" type="input"/>
+        <pin num="3" name="D1" type="input"/>
+        <pin num="4" name="D0" type="input"/>
+        <pin num="5" name="Y" type="output"/>
+        <pin num="6" name="W_N" type="output"/>
+        <pin num="7" name="G_N" type="input"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="C" type="input"/>
+        <pin num="10" name="B" type="input"/>
+        <pin num="11" name="A" type="input"/>
+        <pin num="12" name="D7" type="input"/>
+        <pin num="13" name="D6" type="input"/>
+        <pin num="14" name="D5" type="input"/>
+        <pin num="15" name="D4" type="input"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="SN74LVC1G08DBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G08DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="SN74LVC1G32DBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G32DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="TCA9534PWR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TCA9534PWR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A0" type="input"/>
+        <pin num="2" name="A1" type="input"/>
+        <pin num="3" name="A2" type="input"/>
+        <pin num="4" name="P0" type="bidirectional"/>
+        <pin num="5" name="P1" type="bidirectional"/>
+        <pin num="6" name="P2" type="bidirectional"/>
+        <pin num="7" name="P3" type="bidirectional"/>
+        <pin num="8" name="GND" type="power_in"/>
+        <pin num="9" name="P4" type="bidirectional"/>
+        <pin num="10" name="P5" type="bidirectional"/>
+        <pin num="11" name="P6" type="bidirectional"/>
+        <pin num="12" name="P7" type="bidirectional"/>
+        <pin num="13" name="INT_N" type="open_collector"/>
+        <pin num="14" name="SCL" type="input"/>
+        <pin num="15" name="SDA" type="bidirectional"/>
+        <pin num="16" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="THVD1400DR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">THVD1400DR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="R" type="output"/>
+        <pin num="2" name="RE_N" type="input"/>
+        <pin num="3" name="DE" type="input"/>
+        <pin num="4" name="D" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="A" type="bidirectional"/>
+        <pin num="7" name="B" type="bidirectional"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="TPS2553DBVR_1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS2553DBVR_1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="FAULT_N" type="open_collector"/>
+        <pin num="5" name="ILIM" type="passive"/>
+        <pin num="6" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCabLink" part="TPS3839G33DBZR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3839G33DBZR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ArmCabLink">
+      <uri>${KIPRJMOD}/ArmCabLink.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/BRANCH_EN1" class="Default">
+      <node ref="R301" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U3" pin="7" pinfunction="P3_7" pintype="bidirectional"/>
+    </net>
+    <net code="2" name="/BRANCH_EN2" class="Default">
+      <node ref="R302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U12" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U3" pin="9" pinfunction="P4_9" pintype="bidirectional"/>
+    </net>
+    <net code="3" name="/BRANCH_EN3" class="Default">
+      <node ref="R303" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U13" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U3" pin="10" pinfunction="P5_10" pintype="bidirectional"/>
+    </net>
+    <net code="4" name="/BRANCH_EN4" class="Default">
+      <node ref="R304" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U14" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U3" pin="11" pinfunction="P6_11" pintype="bidirectional"/>
+    </net>
+    <net code="5" name="/BRANCH_EN5" class="Default">
+      <node ref="R305" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U15" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U3" pin="12" pinfunction="P7_12" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="/BRANCH_EN6" class="Default">
+      <node ref="R306" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U16" pin="3" pinfunction="EN_3" pintype="input"/>
+      <node ref="U4" pin="4" pinfunction="P0_4" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/BRANCH_FAULT_N1" class="Default">
+      <node ref="R401" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
+      <node ref="U4" pin="6" pinfunction="P2_6" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="/BRANCH_FAULT_N2" class="Default">
+      <node ref="R402" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
+      <node ref="U4" pin="7" pinfunction="P3_7" pintype="bidirectional"/>
+    </net>
+    <net code="9" name="/BRANCH_FAULT_N3" class="Default">
+      <node ref="R403" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
+      <node ref="U4" pin="9" pinfunction="P4_9" pintype="bidirectional"/>
+    </net>
+    <net code="10" name="/BRANCH_FAULT_N4" class="Default">
+      <node ref="R404" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
+      <node ref="U4" pin="10" pinfunction="P5_10" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="/BRANCH_FAULT_N5" class="Default">
+      <node ref="R405" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U15" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
+      <node ref="U4" pin="11" pinfunction="P6_11" pintype="bidirectional"/>
+    </net>
+    <net code="12" name="/BRANCH_FAULT_N6" class="Default">
+      <node ref="R406" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U16" pin="4" pinfunction="FAULT_N_4" pintype="open_collector"/>
+      <node ref="U4" pin="12" pinfunction="P7_12" pintype="bidirectional"/>
+    </net>
+    <net code="13" name="/CAB_3V3" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C301" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C303" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C304" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C305" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C306" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J100" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R401" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R402" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R403" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R404" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R405" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R406" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R601" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R602" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R603" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R604" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R605" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R606" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="VCC_16" pintype="power_in"/>
+      <node ref="U2" pin="12" pinfunction="D7_12" pintype="input"/>
+      <node ref="U2" pin="13" pinfunction="D6_13" pintype="input"/>
+      <node ref="U2" pin="16" pinfunction="VCC_16" pintype="power_in"/>
+      <node ref="U21" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U22" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U23" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U24" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U25" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U26" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U3" pin="16" pinfunction="VCC_16" pintype="power_in"/>
+      <node ref="U4" pin="1" pinfunction="A0_1" pintype="input"/>
+      <node ref="U4" pin="16" pinfunction="VCC_16" pintype="power_in"/>
+      <node ref="U5" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U7" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+      <node ref="U8" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="14" name="/CAB_GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C104" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C105" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C106" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C203" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C204" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C205" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C206" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C303" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C304" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C305" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C306" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D1" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="D2" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="D3" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="D4" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="D5" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="D6" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J100" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R203" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R204" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R205" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R206" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R303" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R304" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R305" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R306" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R501" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R502" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R503" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R504" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R505" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R506" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="E2_N_5" pintype="input"/>
+      <node ref="U1" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U11" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U12" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U13" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U14" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U15" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U16" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U2" pin="7" pinfunction="G_N_7" pintype="input"/>
+      <node ref="U2" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U21" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U22" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U23" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U24" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U25" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U26" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U3" pin="1" pinfunction="A0_1" pintype="input"/>
+      <node ref="U3" pin="2" pinfunction="A1_2" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="A2_3" pintype="input"/>
+      <node ref="U3" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="A1_2" pintype="input"/>
+      <node ref="U4" pin="3" pinfunction="A2_3" pintype="input"/>
+      <node ref="U4" pin="8" pinfunction="GND_8" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U7" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U8" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="15" name="/CAB_PWR_OK" class="Default">
+      <node ref="U5" pin="2" pinfunction="RESET_N_2" pintype="output"/>
+      <node ref="U6" pin="2" pinfunction="B_2" pintype="input"/>
+    </net>
+    <net code="16" name="/CH1_A" class="Default">
+      <node ref="D1" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R701" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="17" name="/CH1_B" class="Default">
+      <node ref="D1" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R801" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="18" name="/CH1_DE_RE" class="Default">
+      <node ref="R501" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="Y0_15" pintype="output"/>
+      <node ref="U21" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U21" pin="3" pinfunction="DE_3" pintype="input"/>
+    </net>
+    <net code="19" name="/CH1_PHY_A" class="Default">
+      <node ref="R701" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U21" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="20" name="/CH1_PHY_B" class="Default">
+      <node ref="R801" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U21" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="21" name="/CH1_RX" class="Default">
+      <node ref="R601" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="D0_4" pintype="input"/>
+      <node ref="U21" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="22" name="/CH2_A" class="Default">
+      <node ref="D2" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R702" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="23" name="/CH2_B" class="Default">
+      <node ref="D2" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R802" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="24" name="/CH2_DE_RE" class="Default">
+      <node ref="R502" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="Y1_14" pintype="output"/>
+      <node ref="U22" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U22" pin="3" pinfunction="DE_3" pintype="input"/>
+    </net>
+    <net code="25" name="/CH2_PHY_A" class="Default">
+      <node ref="R702" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U22" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="26" name="/CH2_PHY_B" class="Default">
+      <node ref="R802" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U22" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="27" name="/CH2_RX" class="Default">
+      <node ref="R602" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="D1_3" pintype="input"/>
+      <node ref="U22" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="28" name="/CH3_A" class="Default">
+      <node ref="D3" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R703" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="29" name="/CH3_B" class="Default">
+      <node ref="D3" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R803" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="30" name="/CH3_DE_RE" class="Default">
+      <node ref="R503" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="Y2_13" pintype="output"/>
+      <node ref="U23" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U23" pin="3" pinfunction="DE_3" pintype="input"/>
+    </net>
+    <net code="31" name="/CH3_PHY_A" class="Default">
+      <node ref="R703" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U23" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="32" name="/CH3_PHY_B" class="Default">
+      <node ref="R803" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U23" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="33" name="/CH3_RX" class="Default">
+      <node ref="R603" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="D2_2" pintype="input"/>
+      <node ref="U23" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="34" name="/CH4_A" class="Default">
+      <node ref="D4" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R104" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R704" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="35" name="/CH4_B" class="Default">
+      <node ref="D4" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R104" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R804" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="36" name="/CH4_DE_RE" class="Default">
+      <node ref="R504" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="Y3_12" pintype="output"/>
+      <node ref="U24" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U24" pin="3" pinfunction="DE_3" pintype="input"/>
+    </net>
+    <net code="37" name="/CH4_PHY_A" class="Default">
+      <node ref="R704" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U24" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="38" name="/CH4_PHY_B" class="Default">
+      <node ref="R804" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U24" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="39" name="/CH4_RX" class="Default">
+      <node ref="R604" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="D3_1" pintype="input"/>
+      <node ref="U24" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="40" name="/CH5_A" class="Default">
+      <node ref="D5" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R105" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R705" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="41" name="/CH5_B" class="Default">
+      <node ref="D5" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R105" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R805" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="42" name="/CH5_DE_RE" class="Default">
+      <node ref="R505" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="Y4_11" pintype="output"/>
+      <node ref="U25" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U25" pin="3" pinfunction="DE_3" pintype="input"/>
+    </net>
+    <net code="43" name="/CH5_PHY_A" class="Default">
+      <node ref="R705" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U25" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="44" name="/CH5_PHY_B" class="Default">
+      <node ref="R805" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U25" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="45" name="/CH5_RX" class="Default">
+      <node ref="R605" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="15" pinfunction="D4_15" pintype="input"/>
+      <node ref="U25" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="46" name="/CH6_A" class="Default">
+      <node ref="D6" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R106" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R706" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="47" name="/CH6_B" class="Default">
+      <node ref="D6" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J6" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R106" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R806" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="48" name="/CH6_DE_RE" class="Default">
+      <node ref="R506" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="Y5_10" pintype="output"/>
+      <node ref="U26" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U26" pin="3" pinfunction="DE_3" pintype="input"/>
+    </net>
+    <net code="49" name="/CH6_PHY_A" class="Default">
+      <node ref="R706" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U26" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="/CH6_PHY_B" class="Default">
+      <node ref="R806" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U26" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="51" name="/CH6_RX" class="Default">
+      <node ref="R606" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="14" pinfunction="D5_14" pintype="input"/>
+      <node ref="U26" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="52" name="/DIAG_ADDR0" class="Default">
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="A0_1" pintype="input"/>
+      <node ref="U2" pin="11" pinfunction="A_11" pintype="input"/>
+      <node ref="U3" pin="4" pinfunction="P0_4" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="/DIAG_ADDR1" class="Default">
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="A1_2" pintype="input"/>
+      <node ref="U2" pin="10" pinfunction="B_10" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="P1_5" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="/DIAG_ADDR2" class="Default">
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="A2_3" pintype="input"/>
+      <node ref="U2" pin="9" pinfunction="C_9" pintype="input"/>
+      <node ref="U3" pin="6" pinfunction="P2_6" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="/DIAG_I2C_SCL" class="Default">
+      <node ref="J100" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="14" pinfunction="SCL_14" pintype="input"/>
+      <node ref="U4" pin="14" pinfunction="SCL_14" pintype="input"/>
+    </net>
+    <net code="56" name="/DIAG_I2C_SDA" class="Default">
+      <node ref="J100" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="15" pinfunction="SDA_15" pintype="bidirectional"/>
+      <node ref="U4" pin="15" pinfunction="SDA_15" pintype="bidirectional"/>
+    </net>
+    <net code="57" name="/GATED_TX" class="Default">
+      <node ref="U1" pin="6" pinfunction="E3_6" pintype="input"/>
+      <node ref="U6" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="58" name="/ILIM1" class="Default">
+      <node ref="R201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="59" name="/ILIM2" class="Default">
+      <node ref="R202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U12" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="60" name="/ILIM3" class="Default">
+      <node ref="R203" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U13" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="61" name="/ILIM4" class="Default">
+      <node ref="R204" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U14" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="62" name="/ILIM5" class="Default">
+      <node ref="R205" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U15" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="63" name="/ILIM6" class="Default">
+      <node ref="R206" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U16" pin="5" pinfunction="ILIM_5" pintype="passive"/>
+    </net>
+    <net code="64" name="/MUX_RX" class="Default">
+      <node ref="U2" pin="5" pinfunction="Y_5" pintype="output"/>
+      <node ref="U8" pin="2" pinfunction="B_2" pintype="input"/>
+    </net>
+    <net code="65" name="/PROTECTED_5V_CH1" class="Default">
+      <node ref="C201" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="66" name="/PROTECTED_5V_CH2" class="Default">
+      <node ref="C202" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U12" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="67" name="/PROTECTED_5V_CH3" class="Default">
+      <node ref="C203" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U13" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="68" name="/PROTECTED_5V_CH4" class="Default">
+      <node ref="C204" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U14" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="69" name="/PROTECTED_5V_CH5" class="Default">
+      <node ref="C205" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U15" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="70" name="/PROTECTED_5V_CH6" class="Default">
+      <node ref="C206" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U16" pin="6" pinfunction="OUT_6" pintype="power_out"/>
+    </net>
+    <net code="71" name="/PROTECTED_5V_IN" class="Default">
+      <node ref="C101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C103" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C104" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C105" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C106" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U12" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U13" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U14" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U15" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U16" pin="1" pinfunction="IN_1" pintype="power_in"/>
+    </net>
+    <net code="72" name="/RX_BLANK" class="Default">
+      <node ref="U7" pin="4" pinfunction="Y_4" pintype="output"/>
+      <node ref="U8" pin="1" pinfunction="A_1" pintype="input"/>
+    </net>
+    <net code="73" name="/RX_BLANK_REQUEST" class="Default">
+      <node ref="J100" pin="6" pinfunction="PIN6_6" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="A_1" pintype="input"/>
+    </net>
+    <net code="74" name="/TX_INHIBIT" class="Default">
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="E1_N_4" pintype="input"/>
+      <node ref="U4" pin="5" pinfunction="P1_5" pintype="bidirectional"/>
+    </net>
+    <net code="75" name="/TX_REQUEST" class="Default">
+      <node ref="J100" pin="5" pinfunction="PIN5_5" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="A_1" pintype="input"/>
+      <node ref="U7" pin="2" pinfunction="B_2" pintype="input"/>
+    </net>
+    <net code="76" name="/UART_RX" class="Default">
+      <node ref="J100" pin="8" pinfunction="PIN8_8" pintype="passive"/>
+      <node ref="U8" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="77" name="/UART_TX" class="Default">
+      <node ref="J100" pin="7" pinfunction="PIN7_7" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U21" pin="4" pinfunction="D_4" pintype="input"/>
+      <node ref="U22" pin="4" pinfunction="D_4" pintype="input"/>
+      <node ref="U23" pin="4" pinfunction="D_4" pintype="input"/>
+      <node ref="U24" pin="4" pinfunction="D_4" pintype="input"/>
+      <node ref="U25" pin="4" pinfunction="D_4" pintype="input"/>
+      <node ref="U26" pin="4" pinfunction="D_4" pintype="input"/>
+    </net>
+    <net code="78" name="unconnected-(U1-Y6-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="Y6_9" pintype="output+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U1-Y7-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="Y7_7" pintype="output+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U2-W_N-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="W_N_6" pintype="output+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U3-INT_N-Pad13)" class="Default">
+      <node ref="U3" pin="13" pinfunction="INT_N_13" pintype="open_collector+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U4-INT_N-Pad13)" class="Default">
+      <node ref="U4" pin="13" pinfunction="INT_N_13" pintype="open_collector+no_connect"/>
+    </net>
+  </nets>
+</export>

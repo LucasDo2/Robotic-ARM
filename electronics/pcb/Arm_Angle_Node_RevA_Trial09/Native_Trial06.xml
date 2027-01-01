@@ -1,0 +1,1020 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Arm_Angle_Node_RevA.kicad_sch</source>
+    <date>2026-12-31T21:09:55</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Robotic ARM - diagnostic joint angle node</title>
+        <company/>
+        <rev>A trial 06</rev>
+        <date/>
+        <source>Arm_Angle_Node_RevA.kicad_sch</source>
+        <comment number="1" value="5V protected input and isolated point-to-point cable topology; nonisolated electronics, not safety rated."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>2.2uF 16V X7R input</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>31ace6eb-3b7a-4daf-a9d4-9391fff3bc66</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>4.7uF 16V X7R output candidate</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>465224fd-f80d-4954-98b7-5e0f58f14b1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100nF MCU bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7654446e-d1bc-49d9-b02f-109502aa7e52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100nF AS5600 bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>273aeb67-6bde-4fac-9377-cfe4b28ec7c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100nF THVD bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>504964f4-c1e1-41cb-b4d0-49021419056e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100nF supervisor bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c21a92b6-6771-4e7e-8ac9-5238cca13f39</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100nF gate bypass</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fe2805f-5b66-43a5-b8d9-4f723d660252</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>10uF 16V X7R local bulk candidate</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="C0805" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>79ec4fcf-183d-4fe0-a61c-ad9cd657fc86</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>1N5819HW-7-F reverse-feed candidate</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="B5819W" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bbe4e99e-43f5-4fcc-b9b1-ad934cd52e2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>CDSOT23-SM712 RS485 TVS candidate</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="CDSOT23_SM712" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>411b77fd-3229-4787-b3be-a97dc1d2ad93</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>JST PH B4B-PH-K-S field +5V GND A B</value>
+      <footprint>Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="JST_PH_4" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f2d6592-df4d-42ff-9cc6-3a1d86dfbd1f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>JST PH B3B-PH-K-S UPDI sense GND DATA</value>
+      <footprint>Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="JST_PH_3" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a277b7c5-c727-47e7-b4e5-86cd830cfb3d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>4.7k SDA pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cdbb11c-4c90-4696-b5f9-880ac415435c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>4.7k SCL pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>70c5482b-9239-4a49-8f5a-77a02c3d9573</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>4.7k XDIR default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>984cbc3e-86fb-4333-abb4-3ceeed9f1b9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>4.7k DE default low</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8f438cd6-f7ec-4c69-8dd4-20e101a47806</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>120R 1% 0.25W endpoint termination</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R1206" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1825917e-7d36-4869-a9bd-34d82755e31e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate A</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1ab7d09-ff0d-40bd-9502-4c926cc48c5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>CRCW060310R0JNEAHP 10R pulse-proof candidate B</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>899f1303-0b66-465e-a325-f55357bc3c4d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>4.7k TXD idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c1b71e5b-f916-4989-acc3-e76c892c102c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>4.7k RXD idle pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="R0603" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>765a9a22-8d9c-4e3c-8277-536ce4a7d8d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ATTINY1604-SSNR</value>
+      <footprint>Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-14_3.9x8.7mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="ATTINY1604_SSNR" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69285559-6c50-43ed-8c24-723f88f98e97</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>AS5600-ASOM 3.3V mode</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="AS5600_ASOM" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28b9e930-c410-4b67-9638-7736b7520900</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>THVD1400DR</value>
+      <footprint>Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="THVD1400DR" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8dc23c13-e6cd-4f5c-8f0e-cc084070cf8d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TLV75533PDBVR nominal protected 5V only</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="TLV75533PDBVR" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>191d913e-3f49-44b0-b0c6-98579fdcfa31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TPS3839G33DBZR 3.08V monitor</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="TPS3839G33DBZR" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>98f05d79-d17e-4935-86fb-88527f200e7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>SN74LVC1G08DBVR direction and power gate</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmAngle" part="SN74LVC1G08DBVR" description=""/>
+      <property name="Sheetname" value="Arm_Angle_Node_RevA"/>
+      <property name="Sheetfile" value="Arm_Angle_Node_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3482cde8-15a9-47cd-8df3-3754d3db9ec0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ArmAngle" part="AS5600_ASOM">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">AS5600_ASOM</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD5V" type="power_in"/>
+        <pin num="2" name="VDD3V3" type="power_in"/>
+        <pin num="3" name="OUT" type="output"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="PGO" type="input"/>
+        <pin num="6" name="SDA" type="bidirectional"/>
+        <pin num="7" name="SCL" type="input"/>
+        <pin num="8" name="DIR" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="ATTINY1604_SSNR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ATTINY1604_SSNR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDD" type="power_in"/>
+        <pin num="2" name="PA4_XDIR_ALT" type="output"/>
+        <pin num="3" name="PA5_PGOOD" type="input"/>
+        <pin num="4" name="PA6" type="bidirectional"/>
+        <pin num="5" name="PA7" type="bidirectional"/>
+        <pin num="6" name="PB3" type="bidirectional"/>
+        <pin num="7" name="PB2" type="bidirectional"/>
+        <pin num="8" name="PB1_SDA" type="bidirectional"/>
+        <pin num="9" name="PB0_SCL" type="bidirectional"/>
+        <pin num="10" name="PA0_UPDI" type="bidirectional"/>
+        <pin num="11" name="PA1_TXD_ALT" type="output"/>
+        <pin num="12" name="PA2_RXD_ALT" type="input"/>
+        <pin num="13" name="PA3" type="bidirectional"/>
+        <pin num="14" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="B5819W">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">B5819W</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="C0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="C0805">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C0805</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="CDSOT23_SM712">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">CDSOT23_SM712</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="passive"/>
+        <pin num="2" name="B" type="passive"/>
+        <pin num="3" name="COMMON" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="JST_PH_3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_PH_3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="JST_PH_4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_PH_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="R0603">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="R1206">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R1206</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="SN74LVC1G08DBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G08DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A" type="input"/>
+        <pin num="2" name="B" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="THVD1400DR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">THVD1400DR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="R" type="output"/>
+        <pin num="2" name="RE_N" type="input"/>
+        <pin num="3" name="DE" type="input"/>
+        <pin num="4" name="D" type="input"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="A" type="bidirectional"/>
+        <pin num="7" name="B" type="bidirectional"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="TLV75533PDBVR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TLV75533PDBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="EN" type="input"/>
+        <pin num="4" name="NC" type="no_connect"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmAngle" part="TPS3839G33DBZR">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS3839G33DBZR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="RESET_N" type="output"/>
+        <pin num="3" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ArmAngle">
+      <uri>${KIPRJMOD}/ArmAngle.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/DE_RE" class="Default">
+      <node ref="R4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="RE_N_2" pintype="input"/>
+      <node ref="U3" pin="3" pinfunction="DE_3" pintype="input"/>
+      <node ref="U6" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="2" name="/NODE_3V3" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VDD_1" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="VDD5V_1" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="VDD3V3_2" pintype="power_in"/>
+      <node ref="U3" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+      <node ref="U5" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+      <node ref="U6" pin="5" pinfunction="VCC_5" pintype="power_in"/>
+    </net>
+    <net code="3" name="/NODE_5V_AFTER_DIODE" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="IN_1" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="EN_3" pintype="input"/>
+    </net>
+    <net code="4" name="/NODE_GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D2" pin="3" pinfunction="COMMON_3" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="GND_14" pintype="power_in"/>
+      <node ref="U2" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U2" pin="8" pinfunction="DIR_8" pintype="input"/>
+      <node ref="U3" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U6" pin="3" pinfunction="GND_3" pintype="power_in"/>
+    </net>
+    <net code="5" name="/PHY_A" class="Default">
+      <node ref="R6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="6" pinfunction="A_6" pintype="bidirectional"/>
+    </net>
+    <net code="6" name="/PHY_B" class="Default">
+      <node ref="R7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="B_7" pintype="bidirectional"/>
+    </net>
+    <net code="7" name="/PROTECTED_5V_INPUT" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="P1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/PWR_OK" class="Default">
+      <node ref="U1" pin="3" pinfunction="PA5_PGOOD_3" pintype="input"/>
+      <node ref="U5" pin="2" pinfunction="RESET_N_2" pintype="output"/>
+      <node ref="U6" pin="2" pinfunction="B_2" pintype="input"/>
+    </net>
+    <net code="9" name="/RS485_A" class="Default">
+      <node ref="D2" pin="1" pinfunction="A_1" pintype="passive"/>
+      <node ref="J1" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="R5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R6" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="10" name="/RS485_B" class="Default">
+      <node ref="D2" pin="2" pinfunction="B_2" pintype="passive"/>
+      <node ref="J1" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="R5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R7" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="11" name="/RXD" class="Default">
+      <node ref="R9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="PA2_RXD_ALT_12" pintype="input"/>
+      <node ref="U3" pin="1" pinfunction="R_1" pintype="output"/>
+    </net>
+    <net code="12" name="/SCL" class="Default">
+      <node ref="R2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="PB0_SCL_9" pintype="bidirectional"/>
+      <node ref="U2" pin="7" pinfunction="SCL_7" pintype="input"/>
+    </net>
+    <net code="13" name="/SDA" class="Default">
+      <node ref="R1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="PB1_SDA_8" pintype="bidirectional"/>
+      <node ref="U2" pin="6" pinfunction="SDA_6" pintype="bidirectional"/>
+    </net>
+    <net code="14" name="/TXD" class="Default">
+      <node ref="R8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="PA1_TXD_ALT_11" pintype="output"/>
+      <node ref="U3" pin="4" pinfunction="D_4" pintype="input"/>
+    </net>
+    <net code="15" name="/UPDI" class="Default">
+      <node ref="J2" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="PA0_UPDI_10" pintype="bidirectional"/>
+    </net>
+    <net code="16" name="/XDIR" class="Default">
+      <node ref="R3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="PA4_XDIR_ALT_2" pintype="output"/>
+      <node ref="U6" pin="1" pinfunction="A_1" pintype="input"/>
+    </net>
+    <net code="17" name="unconnected-(U1-PA3-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="PA3_13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="18" name="unconnected-(U1-PA6-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="PA6_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="19" name="unconnected-(U1-PA7-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="PA7_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="20" name="unconnected-(U1-PB2-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="PB2_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="21" name="unconnected-(U1-PB3-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="PB3_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(U2-OUT-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="OUT_3" pintype="output+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(U2-PGO-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="PGO_5" pintype="input+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(U4-NC-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="NC_4" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

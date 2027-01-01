@@ -1,0 +1,42 @@
+{
+  "pinsExpected": 388,
+  "schematicPins": 388,
+  "boardPins": 388,
+  "staticBooleanCases": 8192,
+  "staticScope": "No analog reset, timing, power, fault hardware or firmware claims",
+  "tracks": 1195,
+  "vias": 168,
+  "layers": 2,
+  "zones": [
+    {
+      "net": "/CAB_GND",
+      "layer": "F.Cu",
+      "filled": true
+    },
+    {
+      "net": "/CAB_GND",
+      "layer": "B.Cu",
+      "filled": true
+    }
+  ],
+  "powerTreeLengthMm": {
+    "/CAB_3V3": 425.9254475518754,
+    "/PROTECTED_5V_CH2": 11.64989988466608,
+    "/PROTECTED_5V_IN": 217.9990982022488,
+    "/PROTECTED_5V_CH4": 12.790718971944475,
+    "/PROTECTED_5V_CH3": 12.68074189413338,
+    "/PROTECTED_5V_CH1": 11.710540750197502,
+    "/PROTECTED_5V_CH6": 11.922642050025168,
+    "/PROTECTED_5V_CH5": 11.79663938729162
+  },
+  "powerTreeMinWidthMm": {
+    "/CAB_3V3": 0.25,
+    "/PROTECTED_5V_CH2": 0.25,
+    "/PROTECTED_5V_IN": 0.25,
+    "/PROTECTED_5V_CH4": 0.25,
+    "/PROTECTED_5V_CH3": 0.25,
+    "/PROTECTED_5V_CH1": 0.25,
+    "/PROTECTED_5V_CH6": 0.25,
+    "/PROTECTED_5V_CH5": 0.25
+  }
+}

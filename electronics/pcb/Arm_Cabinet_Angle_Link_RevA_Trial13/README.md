@@ -1,0 +1,1 @@
+Six independently terminated diagnostic links, no motion/safety authority. Dedicated local diagnostic I2C (not existing field bus), 2x TCA9534 PWR for 3-bit address and 6 switched branches plus TX inhibit and 6 fault inputs. Native candidate placement only, no hardware or fabrication. See ENGINEERING_NOTE.md.

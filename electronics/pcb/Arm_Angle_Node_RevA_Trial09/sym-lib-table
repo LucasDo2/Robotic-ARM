@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "ArmAngle") (type "KiCad") (uri "${KIPRJMOD}/ArmAngle.kicad_sym") (options "") (descr "Arm ESP carrier symbols")))

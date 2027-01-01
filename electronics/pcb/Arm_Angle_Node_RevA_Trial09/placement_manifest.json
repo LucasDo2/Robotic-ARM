@@ -1,0 +1,640 @@
+{
+  "outlineMm": [
+    35,
+    35
+  ],
+  "parts": [
+    {
+      "ref": "J1",
+      "val": "JST PH B4B-PH-K-S field +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_INPUT",
+        "NODE_GND",
+        "RS485_A",
+        "RS485_B"
+      ],
+      "at": [
+        19,
+        4.2
+      ],
+      "sch": [
+        74.93,
+        69.85
+      ],
+      "ori": 0.0,
+      "uuid": "0f2d6592-df4d-42ff-9cc6-3a1d86dfbd1f",
+      "axis": null,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "J2",
+      "val": "JST PH B3B-PH-K-S UPDI sense GND DATA",
+      "sym": "JST_PH_3",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND",
+        "UPDI"
+      ],
+      "at": [
+        9.5,
+        30.0
+      ],
+      "sch": [
+        187.96,
+        69.85
+      ],
+      "ori": 0.0,
+      "uuid": "a277b7c5-c727-47e7-b4e5-86cd830cfb3d",
+      "axis": null,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "U1",
+      "val": "ATTINY1604-SSNR",
+      "sym": "ATTINY1604_SSNR",
+      "nets": [
+        "NODE_3V3",
+        "XDIR",
+        "PWR_OK",
+        null,
+        null,
+        null,
+        null,
+        "SDA",
+        "SCL",
+        "UPDI",
+        "TXD",
+        "RXD",
+        null,
+        "NODE_GND"
+      ],
+      "at": [
+        10,
+        12
+      ],
+      "sch": [
+        300.99,
+        69.85
+      ],
+      "ori": 0,
+      "uuid": "69285559-6c50-43ed-8c24-723f88f98e97",
+      "axis": null
+    },
+    {
+      "ref": "U2",
+      "val": "AS5600-ASOM 3.3V mode",
+      "sym": "AS5600_ASOM",
+      "nets": [
+        "NODE_3V3",
+        "NODE_3V3",
+        null,
+        "NODE_GND",
+        null,
+        "SDA",
+        "SCL",
+        "NODE_GND"
+      ],
+      "at": [
+        17.5,
+        17.5
+      ],
+      "sch": [
+        414.02,
+        69.85
+      ],
+      "ori": 0,
+      "uuid": "28b9e930-c410-4b67-9638-7736b7520900",
+      "axis": null
+    },
+    {
+      "ref": "U3",
+      "val": "THVD1400DR",
+      "sym": "THVD1400DR",
+      "nets": [
+        "RXD",
+        "DE_RE",
+        "DE_RE",
+        "TXD",
+        "NODE_GND",
+        "PHY_A",
+        "PHY_B",
+        "NODE_3V3"
+      ],
+      "at": [
+        27,
+        15
+      ],
+      "sch": [
+        527.05,
+        69.85
+      ],
+      "ori": 0,
+      "uuid": "8dc23c13-e6cd-4f5c-8f0e-cc084070cf8d",
+      "axis": null
+    },
+    {
+      "ref": "U4",
+      "val": "TLV75533PDBVR nominal protected 5V only",
+      "sym": "TLV75533PDBVR",
+      "nets": [
+        "NODE_5V_AFTER_DIODE",
+        "NODE_GND",
+        "NODE_5V_AFTER_DIODE",
+        null,
+        "NODE_3V3"
+      ],
+      "at": [
+        9.8,
+        23.7
+      ],
+      "sch": [
+        640.08,
+        69.85
+      ],
+      "ori": 0,
+      "uuid": "191d913e-3f49-44b0-b0c6-98579fdcfa31",
+      "axis": null
+    },
+    {
+      "ref": "U5",
+      "val": "TPS3839G33DBZR 3.08V monitor",
+      "sym": "TPS3839G33DBZR",
+      "nets": [
+        "NODE_GND",
+        "PWR_OK",
+        "NODE_3V3"
+      ],
+      "at": [
+        23.9,
+        26.0
+      ],
+      "sch": [
+        74.93,
+        152.4
+      ],
+      "ori": 0,
+      "uuid": "98f05d79-d17e-4935-86fb-88527f200e7e",
+      "axis": null
+    },
+    {
+      "ref": "U6",
+      "val": "SN74LVC1G08DBVR direction and power gate",
+      "sym": "SN74LVC1G08DBVR",
+      "nets": [
+        "XDIR",
+        "PWR_OK",
+        "NODE_GND",
+        "DE_RE",
+        "NODE_3V3"
+      ],
+      "at": [
+        18,
+        10
+      ],
+      "sch": [
+        187.96,
+        152.4
+      ],
+      "ori": 0,
+      "uuid": "3482cde8-15a9-47cd-8df3-3754d3db9ec0",
+      "axis": null
+    },
+    {
+      "ref": "D1",
+      "val": "1N5819HW-7-F reverse-feed candidate",
+      "sym": "B5819W",
+      "nets": [
+        "NODE_5V_AFTER_DIODE",
+        "PROTECTED_5V_INPUT"
+      ],
+      "at": [
+        11.7,
+        4.7
+      ],
+      "sch": [
+        300.99,
+        152.4
+      ],
+      "ori": 0,
+      "uuid": "bbe4e99e-43f5-4fcc-b9b1-ad934cd52e2e",
+      "axis": null
+    },
+    {
+      "ref": "D2",
+      "val": "CDSOT23-SM712 RS485 TVS candidate",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "RS485_A",
+        "RS485_B",
+        "NODE_GND"
+      ],
+      "at": [
+        28,
+        10
+      ],
+      "sch": [
+        414.02,
+        152.4
+      ],
+      "ori": 0,
+      "uuid": "411b77fd-3229-4787-b3be-a97dc1d2ad93",
+      "axis": null
+    },
+    {
+      "ref": "R1",
+      "val": "4.7k SDA pullup",
+      "sym": "R0603",
+      "nets": [
+        "NODE_3V3",
+        "SDA"
+      ],
+      "at": [
+        9.2,
+        18.4
+      ],
+      "sch": [
+        527.05,
+        152.4
+      ],
+      "ori": 0,
+      "uuid": "6cdbb11c-4c90-4696-b5f9-880ac415435c",
+      "axis": null
+    },
+    {
+      "ref": "R2",
+      "val": "4.7k SCL pullup",
+      "sym": "R0603",
+      "nets": [
+        "NODE_3V3",
+        "SCL"
+      ],
+      "at": [
+        9.2,
+        20.5
+      ],
+      "sch": [
+        640.08,
+        152.4
+      ],
+      "ori": 0,
+      "uuid": "70c5482b-9239-4a49-8f5a-77a02c3d9573",
+      "axis": null
+    },
+    {
+      "ref": "R3",
+      "val": "4.7k XDIR default low",
+      "sym": "R0603",
+      "nets": [
+        "XDIR",
+        "NODE_GND"
+      ],
+      "at": [
+        15.5,
+        4.8
+      ],
+      "sch": [
+        74.93,
+        236.22
+      ],
+      "ori": 90,
+      "uuid": "984cbc3e-86fb-4333-abb4-3ceeed9f1b9a",
+      "axis": null
+    },
+    {
+      "ref": "R4",
+      "val": "4.7k DE default low",
+      "sym": "R0603",
+      "nets": [
+        "DE_RE",
+        "NODE_GND"
+      ],
+      "at": [
+        22,
+        9.9
+      ],
+      "sch": [
+        187.96,
+        236.22
+      ],
+      "ori": 90,
+      "uuid": "8f438cd6-f7ec-4c69-8dd4-20e101a47806",
+      "axis": null
+    },
+    {
+      "ref": "R5",
+      "val": "120R 1% 0.25W endpoint termination",
+      "sym": "R1206",
+      "nets": [
+        "RS485_A",
+        "RS485_B"
+      ],
+      "at": [
+        30.1,
+        21.1
+      ],
+      "sch": [
+        300.99,
+        236.22
+      ],
+      "ori": 90,
+      "uuid": "1825917e-7d36-4869-a9bd-34d82755e31e",
+      "axis": null
+    },
+    {
+      "ref": "C1",
+      "val": "2.2uF 16V X7R input",
+      "sym": "C0805",
+      "nets": [
+        "NODE_5V_AFTER_DIODE",
+        "NODE_GND"
+      ],
+      "at": [
+        5.3,
+        21.5
+      ],
+      "sch": [
+        414.02,
+        236.22
+      ],
+      "ori": 90,
+      "uuid": "31ace6eb-3b7a-4daf-a9d4-9391fff3bc66",
+      "axis": null
+    },
+    {
+      "ref": "C2",
+      "val": "4.7uF 16V X7R output candidate",
+      "sym": "C0805",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        13.5,
+        24.7
+      ],
+      "sch": [
+        527.05,
+        236.22
+      ],
+      "ori": 90,
+      "uuid": "465224fd-f80d-4954-98b7-5e0f58f14b1f",
+      "axis": null
+    },
+    {
+      "ref": "C3",
+      "val": "100nF MCU bypass",
+      "sym": "C0603",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        8.5,
+        5.0
+      ],
+      "sch": [
+        640.08,
+        236.22
+      ],
+      "ori": 90,
+      "uuid": "7654446e-d1bc-49d9-b02f-109502aa7e52",
+      "axis": null
+    },
+    {
+      "ref": "C4",
+      "val": "100nF AS5600 bypass",
+      "sym": "C0603",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        16,
+        22.0
+      ],
+      "sch": [
+        74.93,
+        318.77
+      ],
+      "ori": 0,
+      "uuid": "273aeb67-6bde-4fac-9377-cfe4b28ec7c1",
+      "axis": null
+    },
+    {
+      "ref": "C5",
+      "val": "100nF THVD bypass",
+      "sym": "C0603",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        32.5,
+        16.5
+      ],
+      "sch": [
+        187.96,
+        318.77
+      ],
+      "ori": 90,
+      "uuid": "504964f4-c1e1-41cb-b4d0-49021419056e",
+      "axis": null
+    },
+    {
+      "ref": "C6",
+      "val": "100nF supervisor bypass",
+      "sym": "C0603",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        28,
+        26
+      ],
+      "sch": [
+        300.99,
+        318.77
+      ],
+      "ori": 90,
+      "uuid": "c21a92b6-6771-4e7e-8ac9-5238cca13f39",
+      "axis": null
+    },
+    {
+      "ref": "C7",
+      "val": "100nF gate bypass",
+      "sym": "C0603",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        21.5,
+        13.2
+      ],
+      "sch": [
+        414.02,
+        318.77
+      ],
+      "ori": 0,
+      "uuid": "2fe2805f-5b66-43a5-b8d9-4f723d660252",
+      "axis": null
+    },
+    {
+      "ref": "C8",
+      "val": "10uF 16V X7R local bulk candidate",
+      "sym": "C0805",
+      "nets": [
+        "NODE_3V3",
+        "NODE_GND"
+      ],
+      "at": [
+        23.2,
+        21.8
+      ],
+      "sch": [
+        527.05,
+        318.77
+      ],
+      "ori": 0,
+      "uuid": "79ec4fcf-183d-4fe0-a61c-ad9cd657fc86",
+      "axis": null
+    },
+    {
+      "ref": "R6",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "PHY_A",
+        "RS485_A"
+      ],
+      "at": [
+        29.0,
+        10.0
+      ],
+      "sch": [
+        640.08,
+        318.77
+      ],
+      "ori": 0.0,
+      "uuid": "c1ab7d09-ff0d-40bd-9502-4c926cc48c5f",
+      "axis": null,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "R7",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "PHY_B",
+        "RS485_B"
+      ],
+      "at": [
+        29.0,
+        14.0
+      ],
+      "sch": [
+        74.93,
+        402.59000000000003
+      ],
+      "ori": 0.0,
+      "uuid": "899f1303-0b66-465e-a325-f55357bc3c4d",
+      "axis": null,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "R8",
+      "val": "4.7k TXD idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "NODE_3V3",
+        "TXD"
+      ],
+      "at": [
+        22.1,
+        15.0
+      ],
+      "sch": [
+        187.96,
+        402.59000000000003
+      ],
+      "ori": -90.0,
+      "uuid": "c1b71e5b-f916-4989-acc3-e76c892c102c",
+      "axis": null,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "R9",
+      "val": "4.7k RXD idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "NODE_3V3",
+        "RXD"
+      ],
+      "at": [
+        22.1,
+        19.0
+      ],
+      "sch": [
+        300.99,
+        402.59000000000003
+      ],
+      "ori": -90.0,
+      "uuid": "765a9a22-8d9c-4e3c-8277-536ce4a7d8d7",
+      "axis": null,
+      "boardLayer": "B.Cu"
+    },
+    {
+      "ref": "#FLG01",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "PROTECTED_5V_INPUT"
+      ],
+      "at": null,
+      "sch": [
+        414.02,
+        402.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "fdcb8edb-ab84-418e-8db5-86ec9843da01",
+      "axis": null
+    },
+    {
+      "ref": "#FLG02",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "NODE_5V_AFTER_DIODE"
+      ],
+      "at": null,
+      "sch": [
+        527.05,
+        402.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "262050e7-63d5-43f1-a24c-6aa1d23dadfa",
+      "axis": null
+    },
+    {
+      "ref": "#FLG03",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "NODE_GND"
+      ],
+      "at": null,
+      "sch": [
+        640.08,
+        402.59000000000003
+      ],
+      "ori": 0,
+      "uuid": "3d7e56ea-49c6-4051-987a-da43386300f1",
+      "axis": null
+    }
+  ],
+  "netCount": 16,
+  "nativeFootprints": 31,
+  "status": "PLACEMENT ONLY, UNROUTED, NO PHYSICAL RELEASE"
+}

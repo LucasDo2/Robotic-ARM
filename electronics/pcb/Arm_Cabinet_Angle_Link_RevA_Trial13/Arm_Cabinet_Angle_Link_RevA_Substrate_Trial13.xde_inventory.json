@@ -1,0 +1,90 @@
+{
+  "source": "Arm_Cabinet_Angle_Link_RevA_Substrate_Trial13.step",
+  "rootCount": 1,
+  "assemblyOccurrenceCount": 1,
+  "leafOccurrenceCount": 1,
+  "solidCount": 1,
+  "invalidLeafOccurrences": 0,
+  "assemblies": [
+    {
+      "path": [
+        "Arm_Cabinet_Angle_Link_RevA_Substrate_Trial13 1"
+      ],
+      "definition": "Arm_Cabinet_Angle_Link_RevA_Substrate_Trial13 1",
+      "count": 1,
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "leaves": [
+    {
+      "path": [
+        "Arm_Cabinet_Angle_Link_RevA_Substrate_Trial13 1",
+        "=>[0:1:1:2]"
+      ],
+      "definition": "Arm_Cabinet_Angle_Link_RevA_PCB",
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "localBoundsMm": [
+        0.0,
+        -76.0,
+        0.0,
+        112.0,
+        0.0,
+        1.51
+      ],
+      "worldBoundsMm": [
+        0.0,
+        -76.0,
+        0.0,
+        112.0,
+        0.0,
+        1.51
+      ],
+      "solids": 1,
+      "volumeMm3": 12773.115730244775,
+      "centroidMm": [
+        56.02324070096938,
+        -38.00076877688772,
+        0.7550000000000013
+      ],
+      "valid": true
+    }
+  ]
+}

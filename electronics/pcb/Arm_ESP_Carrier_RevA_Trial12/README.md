@@ -1,0 +1,3 @@
+# ESP32-S3 DevKitC-1 carrier Rev A Trial01
+Editable two-layer candidate, external regulated 3.3V only: no USB or 5V power simultaneously. Official DevKitC-1 v1.1 drawing 62.74 x25.4 mm, 22 contacts per row 2.54 pitch with 1.27 edge offset, official pin table. Current N16R8 or 1U candidate; N8 EOL. J101..J106 pass STEP/DIR/GND to existing RevB command board; J301 receives 3.3V, J302 I2C 3.3V, J303 four conditioned diagnostic inputs plus ground. No raw 24V input, direct stop, certified safety signal, brake, or actuator power. No hardware or fabrication release. 
+Sources https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html and https://dl.espressif.com/dl/schematics/esp_idf/DXF_ESP32-S3-DevKitC-1_V1.1_20220429.pdf

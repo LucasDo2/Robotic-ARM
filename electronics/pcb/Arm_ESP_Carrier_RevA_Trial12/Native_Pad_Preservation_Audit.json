@@ -1,0 +1,198 @@
+{
+  "previous": "Trial06",
+  "current": "Trial12",
+  "oldPadsPreserved": 89,
+  "netChanges": [
+    {
+      "ref": "J3",
+      "pin": "6",
+      "oldNet": "NC",
+      "newNet": "ANGLE_RX_BLANK"
+    },
+    {
+      "ref": "J3",
+      "pin": "7",
+      "oldNet": "NC",
+      "newNet": "ANGLE_SCL"
+    },
+    {
+      "ref": "J3",
+      "pin": "8",
+      "oldNet": "NC",
+      "newNet": "ANGLE_UART_TX"
+    },
+    {
+      "ref": "J3",
+      "pin": "9",
+      "oldNet": "NC",
+      "newNet": "ANGLE_SDA"
+    },
+    {
+      "ref": "J3",
+      "pin": "16",
+      "oldNet": "NC",
+      "newNet": "ANGLE_UART_RX"
+    },
+    {
+      "ref": "J3",
+      "pin": "17",
+      "oldNet": "NC",
+      "newNet": "ANGLE_TX_REQUEST"
+    }
+  ],
+  "newPads": [
+    {
+      "ref": "J304",
+      "pin": "1",
+      "xy": [
+        48.0,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "3V3_EXTERNAL_ONLY",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "2",
+      "xy": [
+        50.5,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "GND",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "3",
+      "xy": [
+        53.0,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "ANGLE_SDA",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "4",
+      "xy": [
+        55.5,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "ANGLE_SCL",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "5",
+      "xy": [
+        58.0,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "ANGLE_TX_REQUEST",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "6",
+      "xy": [
+        60.5,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "ANGLE_RX_BLANK",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "7",
+      "xy": [
+        63.0,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "ANGLE_UART_TX",
+      "layer": "F.Cu",
+      "plated": true
+    },
+    {
+      "ref": "J304",
+      "pin": "8",
+      "xy": [
+        65.5,
+        5.0
+      ],
+      "drill": [
+        0.95,
+        0.95
+      ],
+      "size": [
+        1.7,
+        1.95
+      ],
+      "net": "ANGLE_UART_RX",
+      "layer": "F.Cu",
+      "plated": true
+    }
+  ],
+  "allOldPadCoordinatesDrillsSizesSidesPreserved": true
+}

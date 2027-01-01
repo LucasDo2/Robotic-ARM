@@ -1,0 +1,90 @@
+{
+  "source": "Arm_ESP_Carrier_RevA_Substrate_Trial12.step",
+  "rootCount": 1,
+  "assemblyOccurrenceCount": 1,
+  "leafOccurrenceCount": 1,
+  "solidCount": 1,
+  "invalidLeafOccurrences": 0,
+  "assemblies": [
+    {
+      "path": [
+        "Arm_ESP_Carrier_RevA_Substrate_Trial12 1"
+      ],
+      "definition": "Arm_ESP_Carrier_RevA_Substrate_Trial12 1",
+      "count": 1,
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "leaves": [
+    {
+      "path": [
+        "Arm_ESP_Carrier_RevA_Substrate_Trial12 1",
+        "=>[0:1:1:2]"
+      ],
+      "definition": "Arm_ESP_Carrier_RevA_PCB",
+      "transform": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "localBoundsMm": [
+        0.0,
+        -60.4,
+        0.0,
+        73.5,
+        0.0,
+        1.51
+      ],
+      "worldBoundsMm": [
+        0.0,
+        -60.4,
+        0.0,
+        73.5,
+        0.0,
+        1.51
+      ],
+      "solids": 1,
+      "volumeMm3": 6554.571139581447,
+      "centroidMm": [
+        36.751003171403944,
+        -30.131623764729422,
+        0.7550000000000007
+      ],
+      "valid": true
+    }
+  ]
+}

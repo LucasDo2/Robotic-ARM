@@ -1,0 +1,388 @@
+{
+  "outlineMm": [
+    73.5,
+    60.4
+  ],
+  "parts": [
+    {
+      "ref": "J1",
+      "val": "ESP32-S3 DevKitC-1 V1.1 J1 socket",
+      "sym": "DevKit_J1",
+      "nets": [
+        "3V3_EXTERNAL_ONLY",
+        "3V3_EXTERNAL_ONLY",
+        null,
+        "J1_STEP_CMD",
+        "J1_DIR_CMD",
+        "J2_STEP_CMD",
+        "J2_DIR_CMD",
+        "J6_DIR_CMD",
+        "FIELD_SDA",
+        "FIELD_SCL",
+        "DIAG_GPIO18",
+        "J3_STEP_CMD",
+        null,
+        null,
+        "J3_DIR_CMD",
+        "J4_STEP_CMD",
+        "J4_DIR_CMD",
+        "J5_STEP_CMD",
+        "J5_DIR_CMD",
+        "J6_STEP_CMD",
+        null,
+        "GND"
+      ],
+      "at": [
+        65.34,
+        31.27
+      ],
+      "sch": [
+        101.6,
+        124.46000000000001
+      ],
+      "ori": -90,
+      "uuid": "130fb789-fe3c-4200-adff-6ee8fe1e5c15",
+      "axis": null
+    },
+    {
+      "ref": "J3",
+      "val": "ESP32-S3 DevKitC-1 V1.1 J3 socket",
+      "sym": "DevKit_J3",
+      "nets": [
+        "GND",
+        null,
+        null,
+        "DIAG_GPIO1",
+        "DIAG_GPIO2",
+        "ANGLE_RX_BLANK",
+        "ANGLE_SCL",
+        "ANGLE_UART_TX",
+        "ANGLE_SDA",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "ANGLE_UART_RX",
+        "ANGLE_TX_REQUEST",
+        "DIAG_GPIO21",
+        null,
+        null,
+        "GND",
+        "GND"
+      ],
+      "at": [
+        65.34,
+        54.13
+      ],
+      "sch": [
+        250.19,
+        124.46000000000001
+      ],
+      "ori": -90,
+      "uuid": "8377f23d-0d8f-42c3-a50f-ff9b185a176b",
+      "axis": null
+    },
+    {
+      "ref": "J101",
+      "val": "AXIS 1 to command board MCU input",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J1_STEP_CMD",
+        "GND",
+        "J1_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        6,
+        13
+      ],
+      "sch": [
+        64.77,
+        224.79
+      ],
+      "ori": 0,
+      "uuid": "cb39c6d2-9e80-4c1d-9749-40a2dae958bf",
+      "axis": 1
+    },
+    {
+      "ref": "J102",
+      "val": "AXIS 2 to command board MCU input",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J2_STEP_CMD",
+        "GND",
+        "J2_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        22,
+        13
+      ],
+      "sch": [
+        214.63,
+        224.79
+      ],
+      "ori": 0,
+      "uuid": "00f4cc1a-1cec-4910-9c94-a2ceff9c0d98",
+      "axis": 2
+    },
+    {
+      "ref": "J103",
+      "val": "AXIS 3 to command board MCU input",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J3_STEP_CMD",
+        "GND",
+        "J3_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        38,
+        13
+      ],
+      "sch": [
+        364.49,
+        224.79
+      ],
+      "ori": 0,
+      "uuid": "d9b48012-4a4b-4c94-a0e8-330d30af46c4",
+      "axis": 3
+    },
+    {
+      "ref": "J104",
+      "val": "AXIS 4 to command board MCU input",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J4_STEP_CMD",
+        "GND",
+        "J4_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        8,
+        21
+      ],
+      "sch": [
+        64.77,
+        294.64
+      ],
+      "ori": 0,
+      "uuid": "6cf8a36f-1c99-4c62-a58d-deb42d51da3d",
+      "axis": 4
+    },
+    {
+      "ref": "J105",
+      "val": "AXIS 5 to command board MCU input",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J5_STEP_CMD",
+        "GND",
+        "J5_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        22,
+        21
+      ],
+      "sch": [
+        214.63,
+        294.64
+      ],
+      "ori": 0,
+      "uuid": "954b7582-a90d-4a5f-a0ef-48725240f9d7",
+      "axis": 5
+    },
+    {
+      "ref": "J106",
+      "val": "AXIS 6 to command board MCU input",
+      "sym": "JST_XH_4",
+      "nets": [
+        "J6_STEP_CMD",
+        "GND",
+        "J6_DIR_CMD",
+        "GND"
+      ],
+      "at": [
+        38,
+        21
+      ],
+      "sch": [
+        364.49,
+        294.64
+      ],
+      "ori": 0,
+      "uuid": "143d3f7f-8ba9-4398-a2d5-b7fd9e9cd183",
+      "axis": 6
+    },
+    {
+      "ref": "J301",
+      "val": "External regulated 3V3 only",
+      "sym": "JST_XH_3",
+      "nets": [
+        "3V3_EXTERNAL_ONLY",
+        "GND",
+        "GND"
+      ],
+      "at": [
+        54,
+        13
+      ],
+      "sch": [
+        539.75,
+        224.79
+      ],
+      "ori": 0,
+      "uuid": "769bef19-8eda-4a1c-a649-9394304bbb02",
+      "axis": null
+    },
+    {
+      "ref": "J302",
+      "val": "Field feedback I2C 3V3 only",
+      "sym": "JST_XH_4",
+      "nets": [
+        "3V3_EXTERNAL_ONLY",
+        "GND",
+        "FIELD_SDA",
+        "FIELD_SCL"
+      ],
+      "at": [
+        54,
+        21
+      ],
+      "sch": [
+        539.75,
+        294.64
+      ],
+      "ori": 0,
+      "uuid": "03b01e32-0d4a-4fb4-8dad-d3de25fc0236",
+      "axis": null
+    },
+    {
+      "ref": "J303",
+      "val": "Conditioned diagnostic inputs only",
+      "sym": "JST_XH_6",
+      "nets": [
+        "DIAG_GPIO1",
+        "DIAG_GPIO2",
+        "DIAG_GPIO18",
+        "DIAG_GPIO21",
+        "GND",
+        "GND"
+      ],
+      "at": [
+        6,
+        5
+      ],
+      "sch": [
+        539.75,
+        369.57
+      ],
+      "ori": 0,
+      "uuid": "5b619207-c4cd-4c19-b1a0-c268c407a8d8",
+      "axis": null
+    },
+    {
+      "ref": "J304",
+      "val": "Dedicated cabinet angle link 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX",
+      "sym": "JST_XH_8",
+      "nets": [
+        "3V3_EXTERNAL_ONLY",
+        "GND",
+        "ANGLE_SDA",
+        "ANGLE_SCL",
+        "ANGLE_TX_REQUEST",
+        "ANGLE_RX_BLANK",
+        "ANGLE_UART_TX",
+        "ANGLE_UART_RX"
+      ],
+      "at": [
+        48,
+        5
+      ],
+      "sch": [
+        539.75,
+        454.66
+      ],
+      "ori": 0,
+      "uuid": "7f530ee3-29a0-41ec-9b38-6971e9604abb",
+      "axis": null
+    },
+    {
+      "ref": "C1",
+      "val": "10uF 10V X7R",
+      "sym": "C_0805",
+      "nets": [
+        "3V3_EXTERNAL_ONLY",
+        "GND"
+      ],
+      "at": [
+        37,
+        4.925
+      ],
+      "sch": [
+        115.57000000000001,
+        384.81
+      ],
+      "ori": 0,
+      "uuid": "d11e86a2-9a32-49bd-aa3f-8c2fe561f628",
+      "axis": null
+    },
+    {
+      "ref": "C2",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "3V3_EXTERNAL_ONLY",
+        "GND"
+      ],
+      "at": [
+        42.8,
+        4.7
+      ],
+      "sch": [
+        245.11,
+        384.81
+      ],
+      "ori": 0,
+      "uuid": "7a47aa4f-16de-4822-b4aa-a40f073e7dae",
+      "axis": null
+    },
+    {
+      "ref": "#FLG01",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "GND"
+      ],
+      "at": null,
+      "sch": [
+        425.45,
+        389.89
+      ],
+      "ori": 0,
+      "uuid": "5b6fd23a-7963-47a3-8f9a-f796927ba502",
+      "axis": null
+    },
+    {
+      "ref": "#FLG02",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "3V3_EXTERNAL_ONLY"
+      ],
+      "at": null,
+      "sch": [
+        469.90000000000003,
+        389.89
+      ],
+      "ori": 0,
+      "uuid": "ef1b2a08-eca2-4ba9-bdde-e13f5eb029d4",
+      "axis": null
+    }
+  ],
+  "netCount": 26,
+  "nativeFootprints": 18,
+  "status": "PLACEMENT ONLY, UNROUTED, NO PHYSICAL RELEASE"
+}

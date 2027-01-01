@@ -1,0 +1,120 @@
+Ref,Design_value,Native_footprint,Manufacturer,MPN,Pins
+C1,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C2,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C3,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C4,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C5,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C6,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C7,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C8,100nF 16V X7R logic bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C9,22uF 10V X7R local 5V bulk candidate,Capacitor_SMD:C_1206_3216Metric,Taiyo,LMK316AB7226KL-TR,2
+C10,10uF 10V X7R local 3V3 bulk candidate,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B106KPQNNNE,2
+C101,100nF 16V X7R switch input,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C102,100nF 16V X7R switch input,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C103,100nF 16V X7R switch input,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C104,100nF 16V X7R switch input,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C105,100nF 16V X7R switch input,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C106,100nF 16V X7R switch input,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C201,1uF 16V X7R switch output,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B105KOFNNNE,2
+C202,1uF 16V X7R switch output,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B105KOFNNNE,2
+C203,1uF 16V X7R switch output,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B105KOFNNNE,2
+C204,1uF 16V X7R switch output,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B105KOFNNNE,2
+C205,1uF 16V X7R switch output,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B105KOFNNNE,2
+C206,1uF 16V X7R switch output,Capacitor_SMD:C_0805_2012Metric,Samsung,CL21B105KOFNNNE,2
+C301,100nF 16V X7R PHY bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C302,100nF 16V X7R PHY bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C303,100nF 16V X7R PHY bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C304,100nF 16V X7R PHY bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C305,100nF 16V X7R PHY bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+C306,100nF 16V X7R PHY bypass,Capacitor_SMD:C_0603_1608Metric,Samsung,CL10B104KO8NNNC,2
+D1,"CDSOT23-SM712 TVS candidate, surge not qualified",Package_TO_SOT_SMD:SOT-23,Bourns,CDSOT23-SM712,3
+D2,"CDSOT23-SM712 TVS candidate, surge not qualified",Package_TO_SOT_SMD:SOT-23,Bourns,CDSOT23-SM712,3
+D3,"CDSOT23-SM712 TVS candidate, surge not qualified",Package_TO_SOT_SMD:SOT-23,Bourns,CDSOT23-SM712,3
+D4,"CDSOT23-SM712 TVS candidate, surge not qualified",Package_TO_SOT_SMD:SOT-23,Bourns,CDSOT23-SM712,3
+D5,"CDSOT23-SM712 TVS candidate, surge not qualified",Package_TO_SOT_SMD:SOT-23,Bourns,CDSOT23-SM712,3
+D6,"CDSOT23-SM712 TVS candidate, surge not qualified",Package_TO_SOT_SMD:SOT-23,Bourns,CDSOT23-SM712,3
+J1,AXIS 1 PRIVATE LINK +5V GND A B,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S,4
+J2,AXIS 2 PRIVATE LINK +5V GND A B,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S,4
+J3,AXIS 3 PRIVATE LINK +5V GND A B,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S,4
+J4,AXIS 4 PRIVATE LINK +5V GND A B,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S,4
+J5,AXIS 5 PRIVATE LINK +5V GND A B,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S,4
+J6,AXIS 6 PRIVATE LINK +5V GND A B,Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical,JST,B4B-PH-K-S,4
+J100,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX,Connector_JST:JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical,JST,B8B-XH-A,8
+J101,PROTECTED 5V 0.6A allocated node power input only,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,JST,B2P-VH,2
+R1,4.7k address default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R2,4.7k address default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R3,4.7k address default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R4,4.7k local signal default,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R5,4.7k local signal default,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R6,4.7k local signal default,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R7,4.7k local signal default,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R8,4.7k local signal default,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R9,4.7k local signal default,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R101,120R 1% 0.25W endpoint,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-07120RL,2
+R102,120R 1% 0.25W endpoint,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-07120RL,2
+R103,120R 1% 0.25W endpoint,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-07120RL,2
+R104,120R 1% 0.25W endpoint,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-07120RL,2
+R105,120R 1% 0.25W endpoint,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-07120RL,2
+R106,120R 1% 0.25W endpoint,Resistor_SMD:R_1206_3216Metric,Yageo,RC1206FR-07120RL,2
+R201,210k 1% ILIM candidate 110-150mA,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07210KL,2
+R202,210k 1% ILIM candidate 110-150mA,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07210KL,2
+R203,210k 1% ILIM candidate 110-150mA,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07210KL,2
+R204,210k 1% ILIM candidate 110-150mA,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07210KL,2
+R205,210k 1% ILIM candidate 110-150mA,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07210KL,2
+R206,210k 1% ILIM candidate 110-150mA,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07210KL,2
+R301,4.7k branch EN default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R302,4.7k branch EN default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R303,4.7k branch EN default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R304,4.7k branch EN default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R305,4.7k branch EN default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R306,4.7k branch EN default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R401,4.7k branch FAULT pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R402,4.7k branch FAULT pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R403,4.7k branch FAULT pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R404,4.7k branch FAULT pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R405,4.7k branch FAULT pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R406,4.7k branch FAULT pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R501,4.7k DE_RE default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R502,4.7k DE_RE default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R503,4.7k DE_RE default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R504,4.7k DE_RE default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R505,4.7k DE_RE default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R506,4.7k DE_RE default low,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R601,4.7k RX idle pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R602,4.7k RX idle pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R603,4.7k RX idle pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R604,4.7k RX idle pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R605,4.7k RX idle pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+R606,4.7k RX idle pullup,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2
+U1,"74HC238PW,118 3V3 decoder",Package_SO:TSSOP-16_4.4x5mm_P0.65mm,Nexperia,"74HC238PW,118",16
+U2,SN74HC151DR 3V3 receiver multiplexer,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,TI,SN74HC151DR,16
+U3,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,TI,TCA9534PWR,16
+U4,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults,Package_SO:TSSOP-16_4.4x5mm_P0.65mm,TI,TCA9534PWR,16
+U5,TPS3839G33DBZR 3.08V monitor,Package_TO_SOT_SMD:SOT-23,TI,TPS3839G33DBZR,3
+U6,SN74LVC1G08DBVR hardware TX request and supply gate,Package_TO_SOT_SMD:SOT-23-5,TI,SN74LVC1G08DBVR,5
+U7,SN74LVC1G32DBVR RX blank during transmit or request,Package_TO_SOT_SMD:SOT-23-5,TI,SN74LVC1G32DBVR,5
+U8,SN74LVC1G32DBVR force RX idle high,Package_TO_SOT_SMD:SOT-23-5,TI,SN74LVC1G32DBVR,5
+U11,TPS2553DBVR-1 active-high latch-off branch switch,Package_TO_SOT_SMD:SOT-23-6,TI,TPS2553DBVR-1,6
+U12,TPS2553DBVR-1 active-high latch-off branch switch,Package_TO_SOT_SMD:SOT-23-6,TI,TPS2553DBVR-1,6
+U13,TPS2553DBVR-1 active-high latch-off branch switch,Package_TO_SOT_SMD:SOT-23-6,TI,TPS2553DBVR-1,6
+U14,TPS2553DBVR-1 active-high latch-off branch switch,Package_TO_SOT_SMD:SOT-23-6,TI,TPS2553DBVR-1,6
+U15,TPS2553DBVR-1 active-high latch-off branch switch,Package_TO_SOT_SMD:SOT-23-6,TI,TPS2553DBVR-1,6
+U16,TPS2553DBVR-1 active-high latch-off branch switch,Package_TO_SOT_SMD:SOT-23-6,TI,TPS2553DBVR-1,6
+U21,THVD1400DR private 3V3 PHY,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,THVD1400DR,8
+U22,THVD1400DR private 3V3 PHY,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,THVD1400DR,8
+U23,THVD1400DR private 3V3 PHY,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,THVD1400DR,8
+U24,THVD1400DR private 3V3 PHY,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,THVD1400DR,8
+U25,THVD1400DR private 3V3 PHY,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,THVD1400DR,8
+U26,THVD1400DR private 3V3 PHY,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,THVD1400DR,8
+R701,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R702,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R703,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R704,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R705,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R706,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R801,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R802,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R803,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R804,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R805,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2
+R806,10 ohm pulse-proof candidate,Resistor_SMD:R_0603_1608Metric,Vishay Dale,CRCW060310R0JNEAHP,2

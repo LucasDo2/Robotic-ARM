@@ -1,0 +1,538 @@
+{
+  "previous": "Trial08",
+  "current": "Trial13",
+  "oldPadsPreserved": 368,
+  "netChanges": [
+    {
+      "ref": "U24",
+      "pin": "6",
+      "oldNet": "CH4_A",
+      "newNet": "CH4_PHY_A"
+    },
+    {
+      "ref": "U24",
+      "pin": "7",
+      "oldNet": "CH4_B",
+      "newNet": "CH4_PHY_B"
+    },
+    {
+      "ref": "U23",
+      "pin": "6",
+      "oldNet": "CH3_A",
+      "newNet": "CH3_PHY_A"
+    },
+    {
+      "ref": "U23",
+      "pin": "7",
+      "oldNet": "CH3_B",
+      "newNet": "CH3_PHY_B"
+    },
+    {
+      "ref": "U26",
+      "pin": "6",
+      "oldNet": "CH6_A",
+      "newNet": "CH6_PHY_A"
+    },
+    {
+      "ref": "U26",
+      "pin": "7",
+      "oldNet": "CH6_B",
+      "newNet": "CH6_PHY_B"
+    },
+    {
+      "ref": "U25",
+      "pin": "6",
+      "oldNet": "CH5_A",
+      "newNet": "CH5_PHY_A"
+    },
+    {
+      "ref": "U25",
+      "pin": "7",
+      "oldNet": "CH5_B",
+      "newNet": "CH5_PHY_B"
+    },
+    {
+      "ref": "U22",
+      "pin": "6",
+      "oldNet": "CH2_A",
+      "newNet": "CH2_PHY_A"
+    },
+    {
+      "ref": "U22",
+      "pin": "7",
+      "oldNet": "CH2_B",
+      "newNet": "CH2_PHY_B"
+    },
+    {
+      "ref": "U21",
+      "pin": "6",
+      "oldNet": "CH1_A",
+      "newNet": "CH1_PHY_A"
+    },
+    {
+      "ref": "U21",
+      "pin": "7",
+      "oldNet": "CH1_B",
+      "newNet": "CH1_PHY_B"
+    }
+  ],
+  "newPads": [
+    {
+      "ref": "R701",
+      "pin": "1",
+      "xy": [
+        16.675,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH1_PHY_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R701",
+      "pin": "2",
+      "xy": [
+        18.325,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH1_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R702",
+      "pin": "1",
+      "xy": [
+        33.675,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH2_PHY_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R702",
+      "pin": "2",
+      "xy": [
+        35.325,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH2_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R703",
+      "pin": "1",
+      "xy": [
+        50.675,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH3_PHY_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R703",
+      "pin": "2",
+      "xy": [
+        52.325,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH3_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R704",
+      "pin": "1",
+      "xy": [
+        67.675,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH4_PHY_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R704",
+      "pin": "2",
+      "xy": [
+        69.325,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH4_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R705",
+      "pin": "1",
+      "xy": [
+        84.675,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH5_PHY_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R705",
+      "pin": "2",
+      "xy": [
+        86.325,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH5_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R706",
+      "pin": "1",
+      "xy": [
+        101.675,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH6_PHY_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R706",
+      "pin": "2",
+      "xy": [
+        103.325,
+        29.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH6_A",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R801",
+      "pin": "1",
+      "xy": [
+        16.675,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH1_PHY_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R801",
+      "pin": "2",
+      "xy": [
+        18.325,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH1_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R802",
+      "pin": "1",
+      "xy": [
+        33.675,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH2_PHY_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R802",
+      "pin": "2",
+      "xy": [
+        35.325,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH2_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R803",
+      "pin": "1",
+      "xy": [
+        50.675,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH3_PHY_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R803",
+      "pin": "2",
+      "xy": [
+        52.325,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH3_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R804",
+      "pin": "1",
+      "xy": [
+        67.675,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH4_PHY_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R804",
+      "pin": "2",
+      "xy": [
+        69.325,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH4_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R805",
+      "pin": "1",
+      "xy": [
+        84.675,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH5_PHY_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R805",
+      "pin": "2",
+      "xy": [
+        86.325,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH5_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R806",
+      "pin": "1",
+      "xy": [
+        101.675,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH6_PHY_B",
+      "layer": "F.Cu",
+      "plated": false
+    },
+    {
+      "ref": "R806",
+      "pin": "2",
+      "xy": [
+        103.325,
+        32.5
+      ],
+      "drill": [
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.8,
+        0.95
+      ],
+      "net": "CH6_B",
+      "layer": "F.Cu",
+      "plated": false
+    }
+  ],
+  "allOldPadCoordinatesDrillsSizesSidesPreserved": true
+}

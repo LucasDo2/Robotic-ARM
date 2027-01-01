@@ -1,0 +1,309 @@
+{
+  "note": "Reviewed editable candidate, only source path and third-party spreadsheet metadata sanitized. Router logs, user configuration and preliminary rule reports excluded. No energized tests or fabrication release.",
+  "files": [
+    {
+      "path": "Arm_Cabinet_Angle_Link_RevA.kicad_dru",
+      "size": 193,
+      "sha": "9426d88799b7801e01340099702677fe3e6522af",
+      "originalSha256": "20014ad21bdfe7977e72bc0ef88cae42294b22b75266f158a7cba5330adc5cf2",
+      "reviewSha256": "20014ad21bdfe7977e72bc0ef88cae42294b22b75266f158a7cba5330adc5cf2",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Cabinet_Angle_Link_RevA.kicad_pcb",
+      "size": 1360020,
+      "sha": "f4312182e433f2a42ff1a9dec2ed9f9ea0ed87f1",
+      "originalSha256": "4210a09f7d66cee34a67ac2aba793ea388a7766b20e49a908c6ba5b2603b76b5",
+      "reviewSha256": "d64f99f5312e97a6712be9c3146fd8164f497d029770fed5feaa70dc05c6e8a7",
+      "metadataEdited": true
+    },
+    {
+      "path": "Arm_Cabinet_Angle_Link_RevA.kicad_pro",
+      "size": 9765,
+      "sha": "bcab9a34bae3a7c63419b73b91a246e634267498",
+      "originalSha256": "5b128ef31831c374ae7e72dae5bafe07dc70c4f6e0eb60f4528ea34397853b00",
+      "reviewSha256": "5b128ef31831c374ae7e72dae5bafe07dc70c4f6e0eb60f4528ea34397853b00",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Cabinet_Angle_Link_RevA.kicad_sch",
+      "size": 234202,
+      "sha": "9e8838d31fb6f05a3e09f06e2ff73168da872990",
+      "originalSha256": "740996a629818cdf3d91c2709215bb3d4605b554a65f33d35d2bb9bcbffb4e95",
+      "reviewSha256": "740996a629818cdf3d91c2709215bb3d4605b554a65f33d35d2bb9bcbffb4e95",
+      "metadataEdited": false
+    },
+    {
+      "path": "ArmCabLink.kicad_sym",
+      "size": 24253,
+      "sha": "7616098d4c521e43516ecf2aa8682eb49e458ea6",
+      "originalSha256": "60ddc46cb20266c68881eec014b7ed96caf02f326d5eeaaf243e9eb40fec1989",
+      "reviewSha256": "60ddc46cb20266c68881eec014b7ed96caf02f326d5eeaaf243e9eb40fec1989",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Cabinet_Angle_Link_RevA_Substrate_Trial13.step",
+      "size": 66967,
+      "sha": "1017b82acee9241b55060469bfe929634cc4bca1",
+      "originalSha256": "140e57b45a4c316176c1668f5cc8d683a8a0391de1bf80c34d6f591732a21d2f",
+      "reviewSha256": "140e57b45a4c316176c1668f5cc8d683a8a0391de1bf80c34d6f591732a21d2f",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Cabinet_Angle_Link_RevA_Substrate_Trial13.xde_inventory.json",
+      "size": 1644,
+      "sha": "ebde1dfef59ef018ca6e4c0eb9495e3881fcf65e",
+      "originalSha256": "1f99badf2107d2a8cdf7c8ac5767ec004f7684c2db7fc6f5fea60642d7ec8931",
+      "reviewSha256": "1f99badf2107d2a8cdf7c8ac5767ec004f7684c2db7fc6f5fea60642d7ec8931",
+      "metadataEdited": false
+    },
+    {
+      "path": "ERC_Trial09.json",
+      "size": 1036,
+      "sha": "145602f326f2cffb294eca53852afbf06beff625",
+      "originalSha256": "84a952be23374fa3eb399e9dd15ab837d8a973a0623c3071e8323d1aa28f5013",
+      "reviewSha256": "84a952be23374fa3eb399e9dd15ab837d8a973a0623c3071e8323d1aa28f5013",
+      "metadataEdited": false
+    },
+    {
+      "path": "Native_Trial09.xml",
+      "size": 143252,
+      "sha": "dc41b9a8aaa47f068fe10d08dba9885b9e983ba3",
+      "originalSha256": "3f8d2bef93040d97358def70c3f96bb37339a5fd5ad3a519a189bccd3709ba1b",
+      "reviewSha256": "7effe49e10951b9b213903a326c102fba7d6ec585d3550ba993daaff36f28d2b",
+      "metadataEdited": true
+    },
+    {
+      "path": "ENGINEERING_NOTE.md",
+      "size": 12650,
+      "sha": "a588acd8b2b1a6c4ff28990dec1275d8cc4e0f31",
+      "originalSha256": "1a9332a367dc006ce9280af13f25fdb9e57663098a0c2b9bc5f08a5237ce8126",
+      "reviewSha256": "1a9332a367dc006ce9280af13f25fdb9e57663098a0c2b9bc5f08a5237ce8126",
+      "metadataEdited": false
+    },
+    {
+      "path": "README.md",
+      "size": 310,
+      "sha": "814c28f05441cb9b9ce6c05aeb53cfd98921a4b7",
+      "originalSha256": "336f2957be4351eaa5ab997a6aef83ea4b77f1f88d848edf305be4c39fde1f03",
+      "reviewSha256": "336f2957be4351eaa5ab997a6aef83ea4b77f1f88d848edf305be4c39fde1f03",
+      "metadataEdited": false
+    },
+    {
+      "path": "pin_map.csv",
+      "size": 21674,
+      "sha": "5cd0687be1cbb5bfd5287b766057d1d19acdef0a",
+      "originalSha256": "d05a9c1e345c5d95645d56b19ddbaf31837da9fcd58d3b064570bfb01fe7e1cb",
+      "reviewSha256": "d05a9c1e345c5d95645d56b19ddbaf31837da9fcd58d3b064570bfb01fe7e1cb",
+      "metadataEdited": false
+    },
+    {
+      "path": "placement_manifest.json",
+      "size": 49872,
+      "sha": "3d6cce210bf07a2a82174838f34a209366b12bc9",
+      "originalSha256": "2fd2d8eb5d772e7e8e32cd0e9b1f2c9eb40585d9f930e2aa61f76efb18e5b113",
+      "reviewSha256": "2fd2d8eb5d772e7e8e32cd0e9b1f2c9eb40585d9f930e2aa61f76efb18e5b113",
+      "metadataEdited": false
+    },
+    {
+      "path": "fp-lib-table",
+      "size": 933,
+      "sha": "f2a0441ce2f0505318d61ad7ba453ed0b96e0b21",
+      "originalSha256": "8bbfa724325d98269e81f155f5679c851ec849ee49bee52f53a711464a00db9d",
+      "reviewSha256": "8bbfa724325d98269e81f155f5679c851ec849ee49bee52f53a711464a00db9d",
+      "metadataEdited": false
+    },
+    {
+      "path": "sym-lib-table",
+      "size": 156,
+      "sha": "3175e6df922c1c4b1ca66141d6cab56aaeed4f52",
+      "originalSha256": "be68bb4d2db4383a37c850d2779adaa9baa5a4a9f7117374da98cf1ac348d3af",
+      "reviewSha256": "be68bb4d2db4383a37c850d2779adaa9baa5a4a9f7117374da98cf1ac348d3af",
+      "metadataEdited": false
+    },
+    {
+      "path": "Native_Pad_Preservation_Audit.json",
+      "size": 8565,
+      "sha": "18d30bc0043a3207dd7109662fdcafc0cfa5ee1b",
+      "originalSha256": "00b4ed29e72c829e44ef49c579e5bfc82fbe7c5e6bfab53731225cb6ed635887",
+      "reviewSha256": "00b4ed29e72c829e44ef49c579e5bfc82fbe7c5e6bfab53731225cb6ed635887",
+      "metadataEdited": false
+    },
+    {
+      "path": "DRC_Trial13.json",
+      "size": 1120,
+      "sha": "c15a031592284491749d97bff16637bc013de18e",
+      "originalSha256": "95550a57f2ff5914c7ac6c11524f893987af4a6b7371511895c2a9e9c8e89a6f",
+      "reviewSha256": "95550a57f2ff5914c7ac6c11524f893987af4a6b7371511895c2a9e9c8e89a6f",
+      "metadataEdited": false
+    },
+    {
+      "path": "Native_Pin_Logic_Audit.json",
+      "size": 1098,
+      "sha": "cc7c36895c07d0a3f0929a3eea21697762c41f0e",
+      "originalSha256": "bc53839f9f66123707f5c56008dc754848ac2b86189a3daa6273dd3e89a4648a",
+      "reviewSha256": "bc53839f9f66123707f5c56008dc754848ac2b86189a3daa6273dd3e89a4648a",
+      "metadataEdited": false
+    },
+    {
+      "path": "Native_5V_Trace_Drop_Screen.json",
+      "size": 1930,
+      "sha": "efe836f56252559529034bd31448f150ad3f651d",
+      "originalSha256": "ab1de6c0cabaa9f0fee5f6f7ed3bb6cf41d8322e391e801c7d54dcd79315d2bd",
+      "reviewSha256": "ab1de6c0cabaa9f0fee5f6f7ed3bb6cf41d8322e391e801c7d54dcd79315d2bd",
+      "metadataEdited": false
+    },
+    {
+      "path": "power_width_selection.json",
+      "size": 807,
+      "sha": "d75f2662e292b597dc643ddbda4e357858895409",
+      "originalSha256": "12c4ca869807f7e9503eb0895ab4c194ba018e585dfa4683f122a37c7b0a38c8",
+      "reviewSha256": "12c4ca869807f7e9503eb0895ab4c194ba018e585dfa4683f122a37c7b0a38c8",
+      "metadataEdited": false
+    },
+    {
+      "path": "Cabinet-119.csv",
+      "size": 11092,
+      "sha": "4f4ce1f01c50078129421fac5cac8ae5d8e7d489",
+      "originalSha256": "1fc6a907a9149fbdffaf3dee005388c673e1c49daf8d9a52efabf9ff41f79e29",
+      "reviewSha256": "1fc6a907a9149fbdffaf3dee005388c673e1c49daf8d9a52efabf9ff41f79e29",
+      "metadataEdited": false
+    },
+    {
+      "path": "Combined_Trial13_Trial09_Carrier_Additions_BOM.csv",
+      "size": 9193,
+      "sha": "d3f3690980f594d25659b4267a3da79c71e3f514",
+      "originalSha256": "545ffd35ed142c5ea9976074ce72a2cfc524199661f3ccab00a256ad0cb1758c",
+      "reviewSha256": "545ffd35ed142c5ea9976074ce72a2cfc524199661f3ccab00a256ad0cb1758c",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+      "size": 2040,
+      "sha": "05126fc3766c5468858ca98b34a7c94137d9f29d",
+      "originalSha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857",
+      "reviewSha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Capacitor_SMD.pretty/C_0805_2012Metric.kicad_mod",
+      "size": 2075,
+      "sha": "8df3026ecb471a3e6c7750b43e87cb78563f013e",
+      "originalSha256": "e890bdf55fa18fc6df6878eb1b5251a991e1b93985509175eb269d3d002880b4",
+      "reviewSha256": "8e3a91cca77e179b92796e7a2740976d96c44821d1e82a20d6b928de2d6eccdd",
+      "metadataEdited": true
+    },
+    {
+      "path": "pinned_footprints/Capacitor_SMD.pretty/C_1206_3216Metric.kicad_mod",
+      "size": 2050,
+      "sha": "2cfd8915a5bbbc042ec643e2dfc7ccb421b8b2c9",
+      "originalSha256": "420c3ac494743fbc47653b6e7d0107d51620e25c77eaf73f083e799807fd1381",
+      "reviewSha256": "420c3ac494743fbc47653b6e7d0107d51620e25c77eaf73f083e799807fd1381",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Connector_JST.pretty/JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical.kicad_mod",
+      "size": 6023,
+      "sha": "19c95f17935cb6642e95aea22087b70647636fe6",
+      "originalSha256": "01dd746f84eb4313f1468e41d88a90fad630cfed39c74294d49d993778799515",
+      "reviewSha256": "01dd746f84eb4313f1468e41d88a90fad630cfed39c74294d49d993778799515",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Connector_JST.pretty/JST_VH_B2P-VH_1x02_P3.96mm_Vertical.kicad_mod",
+      "size": 3765,
+      "sha": "5aff777f0db6e25c8c37b6e8c35cacf9ad4ed965",
+      "originalSha256": "3434a8aa158c885ef63e3efcc2d28587d7fac7c6bb712364bcb83f838d69c6ab",
+      "reviewSha256": "3434a8aa158c885ef63e3efcc2d28587d7fac7c6bb712364bcb83f838d69c6ab",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Connector_JST.pretty/JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical.kicad_mod",
+      "size": 4416,
+      "sha": "88111c4e0350fe15adc321432e8ce5605f4cd125",
+      "originalSha256": "2e7e35e34b81a06679166344cbd07c0163b93fbe796beb55c2b5823c5edbddba",
+      "reviewSha256": "2e7e35e34b81a06679166344cbd07c0163b93fbe796beb55c2b5823c5edbddba",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/MountingHole.pretty/MountingHole_3.2mm_M3.kicad_mod",
+      "size": 1364,
+      "sha": "f92dead4e6e8ddf0fcff1c5b3b333c6792af8115",
+      "originalSha256": "3853c52bba27d3e3e3e18db44a20dfb296eb9e6cd16ebf26fe4a96a2ee8add3b",
+      "reviewSha256": "3853c52bba27d3e3e3e18db44a20dfb296eb9e6cd16ebf26fe4a96a2ee8add3b",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_SO.pretty/SOIC-16_3.9x9.9mm_P1.27mm.kicad_mod",
+      "size": 6072,
+      "sha": "7205e6c57a041430457bcd65f666b32e9ddc5b5b",
+      "originalSha256": "a3e0cad48591b1bf41f77aa964868c62b28d32f1014a42a763a17ac184231f7f",
+      "reviewSha256": "a3e0cad48591b1bf41f77aa964868c62b28d32f1014a42a763a17ac184231f7f",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+      "size": 4882,
+      "sha": "730602deffcd5e54b68fe25c2068bad639e089d9",
+      "originalSha256": "3c9b63198dd4dbf5e6c28c84702c29fad46a35103b821a19306c4ac888ad8e76",
+      "reviewSha256": "3c9b63198dd4dbf5e6c28c84702c29fad46a35103b821a19306c4ac888ad8e76",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_SO.pretty/TSSOP-16_4.4x5mm_P0.65mm.kicad_mod",
+      "size": 5580,
+      "sha": "2103f7b8d4280f76975d6ecb30d79a787d2965ba",
+      "originalSha256": "639c5bfa7d9f028326a201ce1507171d1a2093361a4b16c0db055b2bf858ab9f",
+      "reviewSha256": "639c5bfa7d9f028326a201ce1507171d1a2093361a4b16c0db055b2bf858ab9f",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_TO_SOT_SMD.pretty/SOT-23-5.kicad_mod",
+      "size": 5072,
+      "sha": "ebf55a8eefb57ed3615ed5b093b4d56bd28bb87c",
+      "originalSha256": "684a94089f59798a46492dac8dd0242edfa4d915e76a210abdca369e4faa4f9b",
+      "reviewSha256": "684a94089f59798a46492dac8dd0242edfa4d915e76a210abdca369e4faa4f9b",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_TO_SOT_SMD.pretty/SOT-23-6.kicad_mod",
+      "size": 4568,
+      "sha": "996306881cdefe7a6542a4f0003b04ff3ddc6f72",
+      "originalSha256": "ea29040bed73e5dfa455e36f2c9324b0de7782c5a6cf79040b7d885ff766fdb4",
+      "reviewSha256": "ea29040bed73e5dfa455e36f2c9324b0de7782c5a6cf79040b7d885ff766fdb4",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+      "size": 4800,
+      "sha": "e27075be589eedf70e9e8f8c64e11a39d1ec11d3",
+      "originalSha256": "7fb2859c6463f3a37966a1a20c31d8bfe7d4e8459d00bb165d5a7488270816c5",
+      "reviewSha256": "7fb2859c6463f3a37966a1a20c31d8bfe7d4e8459d00bb165d5a7488270816c5",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+      "size": 2055,
+      "sha": "e7b7750a67281897b9e4b3c121fb33e709737aca",
+      "originalSha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b",
+      "reviewSha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+      "size": 2055,
+      "sha": "f3ef2df680abcbf14c67b8e4115b7b29d2fbe322",
+      "originalSha256": "f45a0f7c60b15463e1126a75a9ff484349ecd1861de62f1cbff41574e03b7643",
+      "reviewSha256": "f45a0f7c60b15463e1126a75a9ff484349ecd1861de62f1cbff41574e03b7643",
+      "metadataEdited": false
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 532,
+      "sha": "268babb121b16633cc684fbd9c6dd2d79bb6906b",
+      "originalSha256": null,
+      "reviewSha256": "39cbe48ca26a5f0401c758287911bc14647a5d8a38e0a9e67edb2ad154fa433f",
+      "metadataEdited": true
+    }
+  ]
+}

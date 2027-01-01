@@ -1,0 +1,2589 @@
+{
+  "outlineMm": [
+    112,
+    76
+  ],
+  "parts": [
+    {
+      "ref": "J100",
+      "val": "LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX",
+      "sym": "JST_XH_8",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND",
+        "DIAG_I2C_SDA",
+        "DIAG_I2C_SCL",
+        "TX_REQUEST",
+        "RX_BLANK_REQUEST",
+        "UART_TX",
+        "UART_RX"
+      ],
+      "at": [
+        46,
+        70
+      ],
+      "sch": [
+        74.93,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "86230786-237f-49d2-bc48-9af3edd4cfba",
+      "axis": null
+    },
+    {
+      "ref": "J101",
+      "val": "PROTECTED 5V 0.6A allocated node power input only",
+      "sym": "JST_VH_2",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        15,
+        69
+      ],
+      "sch": [
+        180.34,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "385bf4ac-ce77-4442-b95f-da95303c28d4",
+      "axis": null
+    },
+    {
+      "ref": "J1",
+      "val": "AXIS 1 PRIVATE LINK +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_CH1",
+        "CAB_GND",
+        "CH1_A",
+        "CH1_B"
+      ],
+      "at": [
+        11,
+        7
+      ],
+      "sch": [
+        284.48,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "113d51f1-fe7a-441d-8b09-3d2f17446f99",
+      "axis": null
+    },
+    {
+      "ref": "D1",
+      "val": "CDSOT23-SM712 TVS candidate, surge not qualified",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "CH1_A",
+        "CH1_B",
+        "CAB_GND"
+      ],
+      "at": [
+        16.5,
+        14
+      ],
+      "sch": [
+        389.89,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "f534e2a5-429d-4f48-83eb-f3847e61488b",
+      "axis": null
+    },
+    {
+      "ref": "R101",
+      "val": "120R 1% 0.25W endpoint",
+      "sym": "R1206",
+      "nets": [
+        "CH1_A",
+        "CH1_B"
+      ],
+      "at": [
+        16.5,
+        20
+      ],
+      "sch": [
+        495.3,
+        59.69
+      ],
+      "ori": 90,
+      "uuid": "9634b3e5-6969-434e-900e-da117b5522f4",
+      "axis": null
+    },
+    {
+      "ref": "U11",
+      "val": "TPS2553DBVR-1 active-high latch-off branch switch",
+      "sym": "TPS2553DBVR_1",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND",
+        "BRANCH_EN1",
+        "BRANCH_FAULT_N1",
+        "ILIM1",
+        "PROTECTED_5V_CH1"
+      ],
+      "at": [
+        8,
+        18
+      ],
+      "sch": [
+        599.44,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "06f519e8-eb94-458f-9db0-01a3e5b9e974",
+      "axis": null
+    },
+    {
+      "ref": "R201",
+      "val": "210k 1% ILIM candidate 110-150mA",
+      "sym": "R0603",
+      "nets": [
+        "ILIM1",
+        "CAB_GND"
+      ],
+      "at": [
+        8,
+        24
+      ],
+      "sch": [
+        704.85,
+        59.69
+      ],
+      "ori": 90,
+      "uuid": "0eb74922-027b-4593-bb51-5e52cd8875a9",
+      "axis": null
+    },
+    {
+      "ref": "R301",
+      "val": "4.7k branch EN default low",
+      "sym": "R0603",
+      "nets": [
+        "BRANCH_EN1",
+        "CAB_GND"
+      ],
+      "at": [
+        13,
+        25
+      ],
+      "sch": [
+        810.26,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "62ff31e0-096d-4640-a120-fbe3ffe95a9f",
+      "axis": null
+    },
+    {
+      "ref": "R401",
+      "val": "4.7k branch FAULT pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "BRANCH_FAULT_N1"
+      ],
+      "at": [
+        7,
+        29
+      ],
+      "sch": [
+        914.4,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "5f9f925d-1136-4564-9870-0f99ef172dea",
+      "axis": null
+    },
+    {
+      "ref": "C101",
+      "val": "100nF 16V X7R switch input",
+      "sym": "C0603",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        6,
+        13
+      ],
+      "sch": [
+        74.93,
+        121.92
+      ],
+      "ori": 90,
+      "uuid": "65e4d3ec-eb61-49fb-adc4-5fabbed10f71",
+      "axis": null
+    },
+    {
+      "ref": "C201",
+      "val": "1uF 16V X7R switch output",
+      "sym": "C0805",
+      "nets": [
+        "PROTECTED_5V_CH1",
+        "CAB_GND"
+      ],
+      "at": [
+        11,
+        13
+      ],
+      "sch": [
+        180.34,
+        121.92
+      ],
+      "ori": 90,
+      "uuid": "51cb7fe2-45e5-4d34-ad31-95262c6c9062",
+      "axis": null
+    },
+    {
+      "ref": "R701",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "CH1_PHY_A",
+        "CH1_A"
+      ],
+      "at": [
+        17.5,
+        29.5
+      ],
+      "sch": [
+        284.48,
+        121.92
+      ],
+      "ori": 0,
+      "uuid": "6a510251-24a5-40b8-a280-c461003d539c",
+      "axis": null
+    },
+    {
+      "ref": "R801",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "CH1_PHY_B",
+        "CH1_B"
+      ],
+      "at": [
+        17.5,
+        32.5
+      ],
+      "sch": [
+        389.89,
+        121.92
+      ],
+      "ori": 0,
+      "uuid": "54859bcc-c01d-4f89-b3c6-d0100f111f2e",
+      "axis": null
+    },
+    {
+      "ref": "U21",
+      "val": "THVD1400DR private 3V3 PHY",
+      "sym": "THVD1400DR",
+      "nets": [
+        "CH1_RX",
+        "CH1_DE_RE",
+        "CH1_DE_RE",
+        "UART_TX",
+        "CAB_GND",
+        "CH1_PHY_A",
+        "CH1_PHY_B",
+        "CAB_3V3"
+      ],
+      "at": [
+        12,
+        37
+      ],
+      "sch": [
+        495.3,
+        121.92
+      ],
+      "ori": 0,
+      "uuid": "927a51cd-ce2d-47c3-beee-c2f0e728a808",
+      "axis": null
+    },
+    {
+      "ref": "R501",
+      "val": "4.7k DE_RE default low",
+      "sym": "R0603",
+      "nets": [
+        "CH1_DE_RE",
+        "CAB_GND"
+      ],
+      "at": [
+        6.5,
+        32.5
+      ],
+      "sch": [
+        599.44,
+        121.92
+      ],
+      "ori": 90,
+      "uuid": "096ed8c3-d597-4e9f-a216-f716bfa89020",
+      "axis": null
+    },
+    {
+      "ref": "R601",
+      "val": "4.7k RX idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "CH1_RX"
+      ],
+      "at": [
+        6.5,
+        41
+      ],
+      "sch": [
+        704.85,
+        121.92
+      ],
+      "ori": 90,
+      "uuid": "c364db55-9fd1-499e-a8af-6d7591031f53",
+      "axis": null
+    },
+    {
+      "ref": "C301",
+      "val": "100nF 16V X7R PHY bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        18,
+        37
+      ],
+      "sch": [
+        810.26,
+        121.92
+      ],
+      "ori": 90,
+      "uuid": "bf84566b-9f3b-4118-b611-3e77ceda7801",
+      "axis": null
+    },
+    {
+      "ref": "J2",
+      "val": "AXIS 2 PRIVATE LINK +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_CH2",
+        "CAB_GND",
+        "CH2_A",
+        "CH2_B"
+      ],
+      "at": [
+        26,
+        7
+      ],
+      "sch": [
+        914.4,
+        121.92
+      ],
+      "ori": 0,
+      "uuid": "a5ebeeac-39fd-417c-92dc-0af38175f051",
+      "axis": null
+    },
+    {
+      "ref": "D2",
+      "val": "CDSOT23-SM712 TVS candidate, surge not qualified",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "CH2_A",
+        "CH2_B",
+        "CAB_GND"
+      ],
+      "at": [
+        33.5,
+        14
+      ],
+      "sch": [
+        74.93,
+        184.15
+      ],
+      "ori": 0,
+      "uuid": "856ba878-adf8-4d39-b765-56dff2621dc0",
+      "axis": null
+    },
+    {
+      "ref": "R102",
+      "val": "120R 1% 0.25W endpoint",
+      "sym": "R1206",
+      "nets": [
+        "CH2_A",
+        "CH2_B"
+      ],
+      "at": [
+        33.5,
+        20
+      ],
+      "sch": [
+        180.34,
+        184.15
+      ],
+      "ori": 90,
+      "uuid": "04ad564c-8a1d-4974-ab17-1f85a3ed3ba0",
+      "axis": null
+    },
+    {
+      "ref": "U12",
+      "val": "TPS2553DBVR-1 active-high latch-off branch switch",
+      "sym": "TPS2553DBVR_1",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND",
+        "BRANCH_EN2",
+        "BRANCH_FAULT_N2",
+        "ILIM2",
+        "PROTECTED_5V_CH2"
+      ],
+      "at": [
+        25,
+        18
+      ],
+      "sch": [
+        284.48,
+        184.15
+      ],
+      "ori": 0,
+      "uuid": "224ca09e-0f21-4a32-92e9-1fbe0b907182",
+      "axis": null
+    },
+    {
+      "ref": "R202",
+      "val": "210k 1% ILIM candidate 110-150mA",
+      "sym": "R0603",
+      "nets": [
+        "ILIM2",
+        "CAB_GND"
+      ],
+      "at": [
+        25,
+        24
+      ],
+      "sch": [
+        389.89,
+        184.15
+      ],
+      "ori": 90,
+      "uuid": "5b4d357c-9789-4fd0-a21c-d62c6fa76410",
+      "axis": null
+    },
+    {
+      "ref": "R302",
+      "val": "4.7k branch EN default low",
+      "sym": "R0603",
+      "nets": [
+        "BRANCH_EN2",
+        "CAB_GND"
+      ],
+      "at": [
+        30,
+        25
+      ],
+      "sch": [
+        495.3,
+        184.15
+      ],
+      "ori": 0,
+      "uuid": "facd7c29-8d2b-4e1c-9dde-2aa9896777e6",
+      "axis": null
+    },
+    {
+      "ref": "R402",
+      "val": "4.7k branch FAULT pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "BRANCH_FAULT_N2"
+      ],
+      "at": [
+        24,
+        29
+      ],
+      "sch": [
+        599.44,
+        184.15
+      ],
+      "ori": 0,
+      "uuid": "e96ca6db-21cf-4701-bab5-15956be9db75",
+      "axis": null
+    },
+    {
+      "ref": "C102",
+      "val": "100nF 16V X7R switch input",
+      "sym": "C0603",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        23,
+        13
+      ],
+      "sch": [
+        704.85,
+        184.15
+      ],
+      "ori": 90,
+      "uuid": "610c94fa-ac97-4b14-b798-9183da17bf6b",
+      "axis": null
+    },
+    {
+      "ref": "C202",
+      "val": "1uF 16V X7R switch output",
+      "sym": "C0805",
+      "nets": [
+        "PROTECTED_5V_CH2",
+        "CAB_GND"
+      ],
+      "at": [
+        28,
+        13
+      ],
+      "sch": [
+        810.26,
+        184.15
+      ],
+      "ori": 90,
+      "uuid": "a7356db2-bc3b-4d6c-9077-e1ced607a8cc",
+      "axis": null
+    },
+    {
+      "ref": "R702",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "CH2_PHY_A",
+        "CH2_A"
+      ],
+      "at": [
+        34.5,
+        29.5
+      ],
+      "sch": [
+        914.4,
+        184.15
+      ],
+      "ori": 0,
+      "uuid": "5ce5ec97-7311-4508-958a-ea13b991cc64",
+      "axis": null
+    },
+    {
+      "ref": "R802",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "CH2_PHY_B",
+        "CH2_B"
+      ],
+      "at": [
+        34.5,
+        32.5
+      ],
+      "sch": [
+        74.93,
+        246.38
+      ],
+      "ori": 0,
+      "uuid": "c432bc2a-c0eb-4662-b698-df60a497b1b8",
+      "axis": null
+    },
+    {
+      "ref": "U22",
+      "val": "THVD1400DR private 3V3 PHY",
+      "sym": "THVD1400DR",
+      "nets": [
+        "CH2_RX",
+        "CH2_DE_RE",
+        "CH2_DE_RE",
+        "UART_TX",
+        "CAB_GND",
+        "CH2_PHY_A",
+        "CH2_PHY_B",
+        "CAB_3V3"
+      ],
+      "at": [
+        29,
+        37
+      ],
+      "sch": [
+        180.34,
+        246.38
+      ],
+      "ori": 0,
+      "uuid": "68182147-240b-4538-b333-315265af9b5a",
+      "axis": null
+    },
+    {
+      "ref": "R502",
+      "val": "4.7k DE_RE default low",
+      "sym": "R0603",
+      "nets": [
+        "CH2_DE_RE",
+        "CAB_GND"
+      ],
+      "at": [
+        23.5,
+        32.5
+      ],
+      "sch": [
+        284.48,
+        246.38
+      ],
+      "ori": 90,
+      "uuid": "28acdb19-13fc-4fba-af5f-d10b73c406dd",
+      "axis": null
+    },
+    {
+      "ref": "R602",
+      "val": "4.7k RX idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "CH2_RX"
+      ],
+      "at": [
+        23.5,
+        41
+      ],
+      "sch": [
+        389.89,
+        246.38
+      ],
+      "ori": 90,
+      "uuid": "d23ff3b1-a371-4395-86cc-3b1de4ad4910",
+      "axis": null
+    },
+    {
+      "ref": "C302",
+      "val": "100nF 16V X7R PHY bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        35,
+        37
+      ],
+      "sch": [
+        495.3,
+        246.38
+      ],
+      "ori": 90,
+      "uuid": "252d215b-e313-43a8-9add-f138262253cc",
+      "axis": null
+    },
+    {
+      "ref": "J3",
+      "val": "AXIS 3 PRIVATE LINK +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_CH3",
+        "CAB_GND",
+        "CH3_A",
+        "CH3_B"
+      ],
+      "at": [
+        43,
+        7
+      ],
+      "sch": [
+        599.44,
+        246.38
+      ],
+      "ori": 0,
+      "uuid": "7179604d-dd91-41a5-bcf6-46ccc876b6ad",
+      "axis": null
+    },
+    {
+      "ref": "D3",
+      "val": "CDSOT23-SM712 TVS candidate, surge not qualified",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "CH3_A",
+        "CH3_B",
+        "CAB_GND"
+      ],
+      "at": [
+        50.5,
+        14
+      ],
+      "sch": [
+        704.85,
+        246.38
+      ],
+      "ori": 0,
+      "uuid": "aaa996fb-9f29-4ddb-8b31-bfb1a3f571ed",
+      "axis": null
+    },
+    {
+      "ref": "R103",
+      "val": "120R 1% 0.25W endpoint",
+      "sym": "R1206",
+      "nets": [
+        "CH3_A",
+        "CH3_B"
+      ],
+      "at": [
+        50.5,
+        20
+      ],
+      "sch": [
+        810.26,
+        246.38
+      ],
+      "ori": 90,
+      "uuid": "4f028976-7e57-4627-9461-f97901a40537",
+      "axis": null
+    },
+    {
+      "ref": "U13",
+      "val": "TPS2553DBVR-1 active-high latch-off branch switch",
+      "sym": "TPS2553DBVR_1",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND",
+        "BRANCH_EN3",
+        "BRANCH_FAULT_N3",
+        "ILIM3",
+        "PROTECTED_5V_CH3"
+      ],
+      "at": [
+        42,
+        18
+      ],
+      "sch": [
+        914.4,
+        246.38
+      ],
+      "ori": 0,
+      "uuid": "f11a526d-ed02-4dcd-a1b1-3e1f74b2838f",
+      "axis": null
+    },
+    {
+      "ref": "R203",
+      "val": "210k 1% ILIM candidate 110-150mA",
+      "sym": "R0603",
+      "nets": [
+        "ILIM3",
+        "CAB_GND"
+      ],
+      "at": [
+        42,
+        24
+      ],
+      "sch": [
+        74.93,
+        308.61
+      ],
+      "ori": 90,
+      "uuid": "4c658428-690d-41b6-9928-e058dfad9178",
+      "axis": null
+    },
+    {
+      "ref": "R303",
+      "val": "4.7k branch EN default low",
+      "sym": "R0603",
+      "nets": [
+        "BRANCH_EN3",
+        "CAB_GND"
+      ],
+      "at": [
+        47,
+        25
+      ],
+      "sch": [
+        180.34,
+        308.61
+      ],
+      "ori": 0,
+      "uuid": "2aeb5fab-bd5c-4a27-afdd-eb354a79b525",
+      "axis": null
+    },
+    {
+      "ref": "R403",
+      "val": "4.7k branch FAULT pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "BRANCH_FAULT_N3"
+      ],
+      "at": [
+        41,
+        29
+      ],
+      "sch": [
+        284.48,
+        308.61
+      ],
+      "ori": 0,
+      "uuid": "9a5e9b88-4c61-4017-aaad-755d4b2865a6",
+      "axis": null
+    },
+    {
+      "ref": "C103",
+      "val": "100nF 16V X7R switch input",
+      "sym": "C0603",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        40,
+        13
+      ],
+      "sch": [
+        389.89,
+        308.61
+      ],
+      "ori": 90,
+      "uuid": "97ed0acc-321e-454c-b958-8703918ee874",
+      "axis": null
+    },
+    {
+      "ref": "C203",
+      "val": "1uF 16V X7R switch output",
+      "sym": "C0805",
+      "nets": [
+        "PROTECTED_5V_CH3",
+        "CAB_GND"
+      ],
+      "at": [
+        45,
+        13
+      ],
+      "sch": [
+        495.3,
+        308.61
+      ],
+      "ori": 90,
+      "uuid": "4e775f7c-2ea0-49b9-95f5-057d4c1627f7",
+      "axis": null
+    },
+    {
+      "ref": "R703",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "CH3_PHY_A",
+        "CH3_A"
+      ],
+      "at": [
+        51.5,
+        29.5
+      ],
+      "sch": [
+        599.44,
+        308.61
+      ],
+      "ori": 0,
+      "uuid": "e576ed92-a2a3-4e0f-9b74-fca54824430e",
+      "axis": null
+    },
+    {
+      "ref": "R803",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "CH3_PHY_B",
+        "CH3_B"
+      ],
+      "at": [
+        51.5,
+        32.5
+      ],
+      "sch": [
+        704.85,
+        308.61
+      ],
+      "ori": 0,
+      "uuid": "58073740-7345-43cf-919e-cd15746f7ab1",
+      "axis": null
+    },
+    {
+      "ref": "U23",
+      "val": "THVD1400DR private 3V3 PHY",
+      "sym": "THVD1400DR",
+      "nets": [
+        "CH3_RX",
+        "CH3_DE_RE",
+        "CH3_DE_RE",
+        "UART_TX",
+        "CAB_GND",
+        "CH3_PHY_A",
+        "CH3_PHY_B",
+        "CAB_3V3"
+      ],
+      "at": [
+        46,
+        37
+      ],
+      "sch": [
+        810.26,
+        308.61
+      ],
+      "ori": 0,
+      "uuid": "f2ce58d4-5362-4bbc-8a6e-f2775acde5f5",
+      "axis": null
+    },
+    {
+      "ref": "R503",
+      "val": "4.7k DE_RE default low",
+      "sym": "R0603",
+      "nets": [
+        "CH3_DE_RE",
+        "CAB_GND"
+      ],
+      "at": [
+        40.5,
+        32.5
+      ],
+      "sch": [
+        914.4,
+        308.61
+      ],
+      "ori": 90,
+      "uuid": "5fdba134-26e9-4ed3-acc5-c3ed8b9d4efb",
+      "axis": null
+    },
+    {
+      "ref": "R603",
+      "val": "4.7k RX idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "CH3_RX"
+      ],
+      "at": [
+        40.5,
+        41
+      ],
+      "sch": [
+        74.93,
+        369.57
+      ],
+      "ori": 90,
+      "uuid": "c564116b-f9f7-4de4-b625-9b7f487a9e12",
+      "axis": null
+    },
+    {
+      "ref": "C303",
+      "val": "100nF 16V X7R PHY bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        52,
+        37
+      ],
+      "sch": [
+        180.34,
+        369.57
+      ],
+      "ori": 90,
+      "uuid": "dcbbf5e0-e028-444d-946d-41a0b7560d48",
+      "axis": null
+    },
+    {
+      "ref": "J4",
+      "val": "AXIS 4 PRIVATE LINK +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_CH4",
+        "CAB_GND",
+        "CH4_A",
+        "CH4_B"
+      ],
+      "at": [
+        60,
+        7
+      ],
+      "sch": [
+        284.48,
+        369.57
+      ],
+      "ori": 0,
+      "uuid": "5a477a9e-491c-4429-a28f-360e706efd5c",
+      "axis": null
+    },
+    {
+      "ref": "D4",
+      "val": "CDSOT23-SM712 TVS candidate, surge not qualified",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "CH4_A",
+        "CH4_B",
+        "CAB_GND"
+      ],
+      "at": [
+        67.5,
+        14
+      ],
+      "sch": [
+        389.89,
+        369.57
+      ],
+      "ori": 0,
+      "uuid": "881a9f37-8e02-4817-a277-f3b52ce69006",
+      "axis": null
+    },
+    {
+      "ref": "R104",
+      "val": "120R 1% 0.25W endpoint",
+      "sym": "R1206",
+      "nets": [
+        "CH4_A",
+        "CH4_B"
+      ],
+      "at": [
+        67.5,
+        20
+      ],
+      "sch": [
+        495.3,
+        369.57
+      ],
+      "ori": 90,
+      "uuid": "a08b81e3-8545-4e2e-b9da-fdfd908c132b",
+      "axis": null
+    },
+    {
+      "ref": "U14",
+      "val": "TPS2553DBVR-1 active-high latch-off branch switch",
+      "sym": "TPS2553DBVR_1",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND",
+        "BRANCH_EN4",
+        "BRANCH_FAULT_N4",
+        "ILIM4",
+        "PROTECTED_5V_CH4"
+      ],
+      "at": [
+        59,
+        18
+      ],
+      "sch": [
+        599.44,
+        369.57
+      ],
+      "ori": 0,
+      "uuid": "96af46c0-f4d7-4e54-b15c-27217b4368e0",
+      "axis": null
+    },
+    {
+      "ref": "R204",
+      "val": "210k 1% ILIM candidate 110-150mA",
+      "sym": "R0603",
+      "nets": [
+        "ILIM4",
+        "CAB_GND"
+      ],
+      "at": [
+        59,
+        24
+      ],
+      "sch": [
+        704.85,
+        369.57
+      ],
+      "ori": 90,
+      "uuid": "74c64866-c51d-4040-8fa1-fd0c5a5b6342",
+      "axis": null
+    },
+    {
+      "ref": "R304",
+      "val": "4.7k branch EN default low",
+      "sym": "R0603",
+      "nets": [
+        "BRANCH_EN4",
+        "CAB_GND"
+      ],
+      "at": [
+        64,
+        25
+      ],
+      "sch": [
+        810.26,
+        369.57
+      ],
+      "ori": 0,
+      "uuid": "a7be26b3-da60-4406-8268-f574cb15ea0a",
+      "axis": null
+    },
+    {
+      "ref": "R404",
+      "val": "4.7k branch FAULT pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "BRANCH_FAULT_N4"
+      ],
+      "at": [
+        58,
+        29
+      ],
+      "sch": [
+        914.4,
+        369.57
+      ],
+      "ori": 0,
+      "uuid": "40b45729-bc07-40da-b280-1027ecca0a1d",
+      "axis": null
+    },
+    {
+      "ref": "C104",
+      "val": "100nF 16V X7R switch input",
+      "sym": "C0603",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        57,
+        13
+      ],
+      "sch": [
+        74.93,
+        431.8
+      ],
+      "ori": 90,
+      "uuid": "00417c8e-fec7-430a-989a-a0cd9f94c1c8",
+      "axis": null
+    },
+    {
+      "ref": "C204",
+      "val": "1uF 16V X7R switch output",
+      "sym": "C0805",
+      "nets": [
+        "PROTECTED_5V_CH4",
+        "CAB_GND"
+      ],
+      "at": [
+        62,
+        13
+      ],
+      "sch": [
+        180.34,
+        431.8
+      ],
+      "ori": 90,
+      "uuid": "bfcc166f-35ab-47e2-9f2e-f0f868b1c255",
+      "axis": null
+    },
+    {
+      "ref": "R704",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "CH4_PHY_A",
+        "CH4_A"
+      ],
+      "at": [
+        68.5,
+        29.5
+      ],
+      "sch": [
+        284.48,
+        431.8
+      ],
+      "ori": 0,
+      "uuid": "4a2104a8-0f83-434d-abb1-781dabada0e2",
+      "axis": null
+    },
+    {
+      "ref": "R804",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "CH4_PHY_B",
+        "CH4_B"
+      ],
+      "at": [
+        68.5,
+        32.5
+      ],
+      "sch": [
+        389.89,
+        431.8
+      ],
+      "ori": 0,
+      "uuid": "dd316876-5042-48ca-aa38-85fb7394e999",
+      "axis": null
+    },
+    {
+      "ref": "U24",
+      "val": "THVD1400DR private 3V3 PHY",
+      "sym": "THVD1400DR",
+      "nets": [
+        "CH4_RX",
+        "CH4_DE_RE",
+        "CH4_DE_RE",
+        "UART_TX",
+        "CAB_GND",
+        "CH4_PHY_A",
+        "CH4_PHY_B",
+        "CAB_3V3"
+      ],
+      "at": [
+        63,
+        37
+      ],
+      "sch": [
+        495.3,
+        431.8
+      ],
+      "ori": 0,
+      "uuid": "25be8614-7d83-4a27-9c2e-5657f22063f7",
+      "axis": null
+    },
+    {
+      "ref": "R504",
+      "val": "4.7k DE_RE default low",
+      "sym": "R0603",
+      "nets": [
+        "CH4_DE_RE",
+        "CAB_GND"
+      ],
+      "at": [
+        57.5,
+        32.5
+      ],
+      "sch": [
+        599.44,
+        431.8
+      ],
+      "ori": 90,
+      "uuid": "ca2906b6-8dd1-4ad5-b3a7-779aaa06695a",
+      "axis": null
+    },
+    {
+      "ref": "R604",
+      "val": "4.7k RX idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "CH4_RX"
+      ],
+      "at": [
+        57.5,
+        41
+      ],
+      "sch": [
+        704.85,
+        431.8
+      ],
+      "ori": 90,
+      "uuid": "987a41ec-e121-4442-a407-081e30906b12",
+      "axis": null
+    },
+    {
+      "ref": "C304",
+      "val": "100nF 16V X7R PHY bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        69,
+        37
+      ],
+      "sch": [
+        810.26,
+        431.8
+      ],
+      "ori": 90,
+      "uuid": "78dc2919-984d-4029-8abe-4de0d514cc42",
+      "axis": null
+    },
+    {
+      "ref": "J5",
+      "val": "AXIS 5 PRIVATE LINK +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_CH5",
+        "CAB_GND",
+        "CH5_A",
+        "CH5_B"
+      ],
+      "at": [
+        77,
+        7
+      ],
+      "sch": [
+        914.4,
+        431.8
+      ],
+      "ori": 0,
+      "uuid": "97fbd3a7-6ef4-47ac-a7cf-dd414813cc27",
+      "axis": null
+    },
+    {
+      "ref": "D5",
+      "val": "CDSOT23-SM712 TVS candidate, surge not qualified",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "CH5_A",
+        "CH5_B",
+        "CAB_GND"
+      ],
+      "at": [
+        84.5,
+        14
+      ],
+      "sch": [
+        74.93,
+        494.03000000000003
+      ],
+      "ori": 0,
+      "uuid": "4ec1aabb-4a4d-4185-83d6-684e4ca4df0e",
+      "axis": null
+    },
+    {
+      "ref": "R105",
+      "val": "120R 1% 0.25W endpoint",
+      "sym": "R1206",
+      "nets": [
+        "CH5_A",
+        "CH5_B"
+      ],
+      "at": [
+        84.5,
+        20
+      ],
+      "sch": [
+        180.34,
+        494.03000000000003
+      ],
+      "ori": 90,
+      "uuid": "1ab94356-e639-43e9-a81d-02a68bd7b840",
+      "axis": null
+    },
+    {
+      "ref": "U15",
+      "val": "TPS2553DBVR-1 active-high latch-off branch switch",
+      "sym": "TPS2553DBVR_1",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND",
+        "BRANCH_EN5",
+        "BRANCH_FAULT_N5",
+        "ILIM5",
+        "PROTECTED_5V_CH5"
+      ],
+      "at": [
+        76,
+        18
+      ],
+      "sch": [
+        284.48,
+        494.03000000000003
+      ],
+      "ori": 0,
+      "uuid": "07009083-8d8c-4be6-9736-f79a7a98463e",
+      "axis": null
+    },
+    {
+      "ref": "R205",
+      "val": "210k 1% ILIM candidate 110-150mA",
+      "sym": "R0603",
+      "nets": [
+        "ILIM5",
+        "CAB_GND"
+      ],
+      "at": [
+        76,
+        24
+      ],
+      "sch": [
+        389.89,
+        494.03000000000003
+      ],
+      "ori": 90,
+      "uuid": "30f77de3-87e8-4275-902c-356a2da076ab",
+      "axis": null
+    },
+    {
+      "ref": "R305",
+      "val": "4.7k branch EN default low",
+      "sym": "R0603",
+      "nets": [
+        "BRANCH_EN5",
+        "CAB_GND"
+      ],
+      "at": [
+        81,
+        25
+      ],
+      "sch": [
+        495.3,
+        494.03000000000003
+      ],
+      "ori": 0,
+      "uuid": "e2f3223f-d3ec-4c9c-a56c-a39beaec7803",
+      "axis": null
+    },
+    {
+      "ref": "R405",
+      "val": "4.7k branch FAULT pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "BRANCH_FAULT_N5"
+      ],
+      "at": [
+        75,
+        29
+      ],
+      "sch": [
+        599.44,
+        494.03000000000003
+      ],
+      "ori": 0,
+      "uuid": "fa57027e-578d-4dbd-b10d-92e3c5448840",
+      "axis": null
+    },
+    {
+      "ref": "C105",
+      "val": "100nF 16V X7R switch input",
+      "sym": "C0603",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        74,
+        13
+      ],
+      "sch": [
+        704.85,
+        494.03000000000003
+      ],
+      "ori": 90,
+      "uuid": "08bdd863-a72d-48ed-91f5-91c9b31457d4",
+      "axis": null
+    },
+    {
+      "ref": "C205",
+      "val": "1uF 16V X7R switch output",
+      "sym": "C0805",
+      "nets": [
+        "PROTECTED_5V_CH5",
+        "CAB_GND"
+      ],
+      "at": [
+        79,
+        13
+      ],
+      "sch": [
+        810.26,
+        494.03000000000003
+      ],
+      "ori": 90,
+      "uuid": "de1ef767-3aff-44db-ac94-eb5944b4ff8a",
+      "axis": null
+    },
+    {
+      "ref": "R705",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "CH5_PHY_A",
+        "CH5_A"
+      ],
+      "at": [
+        85.5,
+        29.5
+      ],
+      "sch": [
+        914.4,
+        494.03000000000003
+      ],
+      "ori": 0,
+      "uuid": "fc1e3fc6-a45a-4c5b-a8cd-c29f67fbcc60",
+      "axis": null
+    },
+    {
+      "ref": "R805",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "CH5_PHY_B",
+        "CH5_B"
+      ],
+      "at": [
+        85.5,
+        32.5
+      ],
+      "sch": [
+        74.93,
+        556.26
+      ],
+      "ori": 0,
+      "uuid": "5f6271f5-61e5-427d-9ded-f6a424303bfb",
+      "axis": null
+    },
+    {
+      "ref": "U25",
+      "val": "THVD1400DR private 3V3 PHY",
+      "sym": "THVD1400DR",
+      "nets": [
+        "CH5_RX",
+        "CH5_DE_RE",
+        "CH5_DE_RE",
+        "UART_TX",
+        "CAB_GND",
+        "CH5_PHY_A",
+        "CH5_PHY_B",
+        "CAB_3V3"
+      ],
+      "at": [
+        80,
+        37
+      ],
+      "sch": [
+        180.34,
+        556.26
+      ],
+      "ori": 0,
+      "uuid": "4ea6051f-b594-411f-995e-e62669d310a8",
+      "axis": null
+    },
+    {
+      "ref": "R505",
+      "val": "4.7k DE_RE default low",
+      "sym": "R0603",
+      "nets": [
+        "CH5_DE_RE",
+        "CAB_GND"
+      ],
+      "at": [
+        74.5,
+        32.5
+      ],
+      "sch": [
+        284.48,
+        556.26
+      ],
+      "ori": 90,
+      "uuid": "5e1dd534-a48d-4ae9-8031-3c9a33ad037b",
+      "axis": null
+    },
+    {
+      "ref": "R605",
+      "val": "4.7k RX idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "CH5_RX"
+      ],
+      "at": [
+        74.5,
+        41
+      ],
+      "sch": [
+        389.89,
+        556.26
+      ],
+      "ori": 90,
+      "uuid": "daeda32e-fabc-4ede-ab49-60c72fb898b8",
+      "axis": null
+    },
+    {
+      "ref": "C305",
+      "val": "100nF 16V X7R PHY bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        86,
+        37
+      ],
+      "sch": [
+        495.3,
+        556.26
+      ],
+      "ori": 90,
+      "uuid": "40245799-d98f-4669-855e-57c4341b30be",
+      "axis": null
+    },
+    {
+      "ref": "J6",
+      "val": "AXIS 6 PRIVATE LINK +5V GND A B",
+      "sym": "JST_PH_4",
+      "nets": [
+        "PROTECTED_5V_CH6",
+        "CAB_GND",
+        "CH6_A",
+        "CH6_B"
+      ],
+      "at": [
+        94,
+        7
+      ],
+      "sch": [
+        599.44,
+        556.26
+      ],
+      "ori": 0,
+      "uuid": "0dbec542-0b9e-4a44-a7ca-ab3c522d3607",
+      "axis": null
+    },
+    {
+      "ref": "D6",
+      "val": "CDSOT23-SM712 TVS candidate, surge not qualified",
+      "sym": "CDSOT23_SM712",
+      "nets": [
+        "CH6_A",
+        "CH6_B",
+        "CAB_GND"
+      ],
+      "at": [
+        101.5,
+        14
+      ],
+      "sch": [
+        704.85,
+        556.26
+      ],
+      "ori": 0,
+      "uuid": "23e01665-bc57-40ef-8817-278327d8b471",
+      "axis": null
+    },
+    {
+      "ref": "R106",
+      "val": "120R 1% 0.25W endpoint",
+      "sym": "R1206",
+      "nets": [
+        "CH6_A",
+        "CH6_B"
+      ],
+      "at": [
+        101.5,
+        20
+      ],
+      "sch": [
+        810.26,
+        556.26
+      ],
+      "ori": 90,
+      "uuid": "e93d7dac-78b4-4d7e-bb8e-33ce6c71caec",
+      "axis": null
+    },
+    {
+      "ref": "U16",
+      "val": "TPS2553DBVR-1 active-high latch-off branch switch",
+      "sym": "TPS2553DBVR_1",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND",
+        "BRANCH_EN6",
+        "BRANCH_FAULT_N6",
+        "ILIM6",
+        "PROTECTED_5V_CH6"
+      ],
+      "at": [
+        93,
+        18
+      ],
+      "sch": [
+        914.4,
+        556.26
+      ],
+      "ori": 0,
+      "uuid": "de379602-da7b-4d84-b6ce-bf584517e8c9",
+      "axis": null
+    },
+    {
+      "ref": "R206",
+      "val": "210k 1% ILIM candidate 110-150mA",
+      "sym": "R0603",
+      "nets": [
+        "ILIM6",
+        "CAB_GND"
+      ],
+      "at": [
+        93,
+        24
+      ],
+      "sch": [
+        74.93,
+        618.49
+      ],
+      "ori": 90,
+      "uuid": "d7b335f6-8eee-4fee-a560-187e8ad72fda",
+      "axis": null
+    },
+    {
+      "ref": "R306",
+      "val": "4.7k branch EN default low",
+      "sym": "R0603",
+      "nets": [
+        "BRANCH_EN6",
+        "CAB_GND"
+      ],
+      "at": [
+        98,
+        25
+      ],
+      "sch": [
+        180.34,
+        618.49
+      ],
+      "ori": 0,
+      "uuid": "00ba1bb8-8f45-405a-bb51-147d77bc7bbe",
+      "axis": null
+    },
+    {
+      "ref": "R406",
+      "val": "4.7k branch FAULT pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "BRANCH_FAULT_N6"
+      ],
+      "at": [
+        92,
+        29
+      ],
+      "sch": [
+        284.48,
+        618.49
+      ],
+      "ori": 0,
+      "uuid": "2982c574-b446-495e-a09b-3b70a089ce62",
+      "axis": null
+    },
+    {
+      "ref": "C106",
+      "val": "100nF 16V X7R switch input",
+      "sym": "C0603",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        91,
+        13
+      ],
+      "sch": [
+        389.89,
+        618.49
+      ],
+      "ori": 90,
+      "uuid": "770c6974-604d-44a0-ba8d-701a09159ccb",
+      "axis": null
+    },
+    {
+      "ref": "C206",
+      "val": "1uF 16V X7R switch output",
+      "sym": "C0805",
+      "nets": [
+        "PROTECTED_5V_CH6",
+        "CAB_GND"
+      ],
+      "at": [
+        96,
+        13
+      ],
+      "sch": [
+        495.3,
+        618.49
+      ],
+      "ori": 90,
+      "uuid": "31236f43-fb33-4338-a8f5-f14e7779878d",
+      "axis": null
+    },
+    {
+      "ref": "R706",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate A",
+      "sym": "R0603",
+      "nets": [
+        "CH6_PHY_A",
+        "CH6_A"
+      ],
+      "at": [
+        102.5,
+        29.5
+      ],
+      "sch": [
+        599.44,
+        618.49
+      ],
+      "ori": 0,
+      "uuid": "ab6b7d19-19e5-4397-84ad-e03f82a6db0d",
+      "axis": null
+    },
+    {
+      "ref": "R806",
+      "val": "CRCW060310R0JNEAHP 10R pulse-proof candidate B",
+      "sym": "R0603",
+      "nets": [
+        "CH6_PHY_B",
+        "CH6_B"
+      ],
+      "at": [
+        102.5,
+        32.5
+      ],
+      "sch": [
+        704.85,
+        618.49
+      ],
+      "ori": 0,
+      "uuid": "77722463-9601-4f05-9912-6d4e4d624b55",
+      "axis": null
+    },
+    {
+      "ref": "U26",
+      "val": "THVD1400DR private 3V3 PHY",
+      "sym": "THVD1400DR",
+      "nets": [
+        "CH6_RX",
+        "CH6_DE_RE",
+        "CH6_DE_RE",
+        "UART_TX",
+        "CAB_GND",
+        "CH6_PHY_A",
+        "CH6_PHY_B",
+        "CAB_3V3"
+      ],
+      "at": [
+        97,
+        37
+      ],
+      "sch": [
+        810.26,
+        618.49
+      ],
+      "ori": 0,
+      "uuid": "0dd5c0a5-ad1a-4006-bfac-0b3e27c8c211",
+      "axis": null
+    },
+    {
+      "ref": "R506",
+      "val": "4.7k DE_RE default low",
+      "sym": "R0603",
+      "nets": [
+        "CH6_DE_RE",
+        "CAB_GND"
+      ],
+      "at": [
+        91.5,
+        32.5
+      ],
+      "sch": [
+        914.4,
+        618.49
+      ],
+      "ori": 90,
+      "uuid": "3afc4b62-38be-47e1-9429-dd11bf96e517",
+      "axis": null
+    },
+    {
+      "ref": "R606",
+      "val": "4.7k RX idle pullup",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "CH6_RX"
+      ],
+      "at": [
+        91.5,
+        41
+      ],
+      "sch": [
+        74.93,
+        679.45
+      ],
+      "ori": 90,
+      "uuid": "73945c8d-16b9-4e22-b258-a7bca9b35826",
+      "axis": null
+    },
+    {
+      "ref": "C306",
+      "val": "100nF 16V X7R PHY bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        103,
+        37
+      ],
+      "sch": [
+        180.34,
+        679.45
+      ],
+      "ori": 90,
+      "uuid": "e6960edc-a60d-4de3-bcc1-f40672b9baa3",
+      "axis": null
+    },
+    {
+      "ref": "U1",
+      "val": "74HC238PW,118 3V3 decoder",
+      "sym": "HC238PW",
+      "nets": [
+        "DIAG_ADDR0",
+        "DIAG_ADDR1",
+        "DIAG_ADDR2",
+        "TX_INHIBIT",
+        "CAB_GND",
+        "GATED_TX",
+        null,
+        "CAB_GND",
+        null,
+        "CH6_DE_RE",
+        "CH5_DE_RE",
+        "CH4_DE_RE",
+        "CH3_DE_RE",
+        "CH2_DE_RE",
+        "CH1_DE_RE",
+        "CAB_3V3"
+      ],
+      "at": [
+        27,
+        52
+      ],
+      "sch": [
+        284.48,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "96d3433c-f9e2-488e-b410-9cc27c223fec",
+      "axis": null
+    },
+    {
+      "ref": "U2",
+      "val": "SN74HC151DR 3V3 receiver multiplexer",
+      "sym": "SN74HC151DR",
+      "nets": [
+        "CH4_RX",
+        "CH3_RX",
+        "CH2_RX",
+        "CH1_RX",
+        "MUX_RX",
+        null,
+        "CAB_GND",
+        "CAB_GND",
+        "DIAG_ADDR2",
+        "DIAG_ADDR1",
+        "DIAG_ADDR0",
+        "CAB_3V3",
+        "CAB_3V3",
+        "CH6_RX",
+        "CH5_RX",
+        "CAB_3V3"
+      ],
+      "at": [
+        42,
+        54
+      ],
+      "sch": [
+        389.89,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "c992ab43-3a39-4061-8efe-138ba5f1a56b",
+      "axis": null
+    },
+    {
+      "ref": "U3",
+      "val": "TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5",
+      "sym": "TCA9534PWR",
+      "nets": [
+        "CAB_GND",
+        "CAB_GND",
+        "CAB_GND",
+        "DIAG_ADDR0",
+        "DIAG_ADDR1",
+        "DIAG_ADDR2",
+        "BRANCH_EN1",
+        "CAB_GND",
+        "BRANCH_EN2",
+        "BRANCH_EN3",
+        "BRANCH_EN4",
+        "BRANCH_EN5",
+        null,
+        "DIAG_I2C_SCL",
+        "DIAG_I2C_SDA",
+        "CAB_3V3"
+      ],
+      "at": [
+        61,
+        52
+      ],
+      "sch": [
+        495.3,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "97a1fa7c-8935-4812-932f-094af52e4ba0",
+      "axis": null
+    },
+    {
+      "ref": "U4",
+      "val": "TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults",
+      "sym": "TCA9534PWR",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND",
+        "CAB_GND",
+        "BRANCH_EN6",
+        "TX_INHIBIT",
+        "BRANCH_FAULT_N1",
+        "BRANCH_FAULT_N2",
+        "CAB_GND",
+        "BRANCH_FAULT_N3",
+        "BRANCH_FAULT_N4",
+        "BRANCH_FAULT_N5",
+        "BRANCH_FAULT_N6",
+        null,
+        "DIAG_I2C_SCL",
+        "DIAG_I2C_SDA",
+        "CAB_3V3"
+      ],
+      "at": [
+        76,
+        52
+      ],
+      "sch": [
+        599.44,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "4b4b4b5e-8efb-4c5c-85d6-456869a10354",
+      "axis": null
+    },
+    {
+      "ref": "U5",
+      "val": "TPS3839G33DBZR 3.08V monitor",
+      "sym": "TPS3839G33DBZR",
+      "nets": [
+        "CAB_GND",
+        "CAB_PWR_OK",
+        "CAB_3V3"
+      ],
+      "at": [
+        91,
+        52
+      ],
+      "sch": [
+        704.85,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "3470e2a8-926f-4fd1-b8e8-b04a3582e1f5",
+      "axis": null
+    },
+    {
+      "ref": "U6",
+      "val": "SN74LVC1G08DBVR hardware TX request and supply gate",
+      "sym": "SN74LVC1G08DBVR",
+      "nets": [
+        "TX_REQUEST",
+        "CAB_PWR_OK",
+        "CAB_GND",
+        "GATED_TX",
+        "CAB_3V3"
+      ],
+      "at": [
+        102,
+        52
+      ],
+      "sch": [
+        810.26,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "cadaf54e-489c-460a-bf34-b9bae4289c13",
+      "axis": null
+    },
+    {
+      "ref": "U7",
+      "val": "SN74LVC1G32DBVR RX blank during transmit or request",
+      "sym": "SN74LVC1G32DBVR",
+      "nets": [
+        "RX_BLANK_REQUEST",
+        "TX_REQUEST",
+        "CAB_GND",
+        "RX_BLANK",
+        "CAB_3V3"
+      ],
+      "at": [
+        94,
+        60
+      ],
+      "sch": [
+        914.4,
+        679.45
+      ],
+      "ori": 0,
+      "uuid": "054dae37-69a3-4679-b4ee-7ff41d15c7b2",
+      "axis": null
+    },
+    {
+      "ref": "U8",
+      "val": "SN74LVC1G32DBVR force RX idle high",
+      "sym": "SN74LVC1G32DBVR",
+      "nets": [
+        "RX_BLANK",
+        "MUX_RX",
+        "CAB_GND",
+        "UART_RX",
+        "CAB_3V3"
+      ],
+      "at": [
+        104,
+        60
+      ],
+      "sch": [
+        74.93,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "7af36ecc-d715-48a9-93f9-2c2c5ed5bf96",
+      "axis": null
+    },
+    {
+      "ref": "R1",
+      "val": "4.7k address default low",
+      "sym": "R0603",
+      "nets": [
+        "DIAG_ADDR0",
+        "CAB_GND"
+      ],
+      "at": [
+        20,
+        46
+      ],
+      "sch": [
+        180.34,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "411e0b36-4543-42fa-9f95-e74413e0099b",
+      "axis": null
+    },
+    {
+      "ref": "R2",
+      "val": "4.7k address default low",
+      "sym": "R0603",
+      "nets": [
+        "DIAG_ADDR1",
+        "CAB_GND"
+      ],
+      "at": [
+        25,
+        46
+      ],
+      "sch": [
+        284.48,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "e3bc189d-84e7-47b0-9fcc-0708ffae9f9f",
+      "axis": null
+    },
+    {
+      "ref": "R3",
+      "val": "4.7k address default low",
+      "sym": "R0603",
+      "nets": [
+        "DIAG_ADDR2",
+        "CAB_GND"
+      ],
+      "at": [
+        30,
+        46
+      ],
+      "sch": [
+        389.89,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "72664eeb-7ea6-4933-ab6b-6cdff8c69449",
+      "axis": null
+    },
+    {
+      "ref": "R4",
+      "val": "4.7k local signal default",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "TX_INHIBIT"
+      ],
+      "at": [
+        86,
+        48
+      ],
+      "sch": [
+        495.3,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "cce36e4b-e0b9-4fb4-bbc3-37afaf8f45a6",
+      "axis": null
+    },
+    {
+      "ref": "R5",
+      "val": "4.7k local signal default",
+      "sym": "R0603",
+      "nets": [
+        "CAB_GND",
+        "TX_REQUEST"
+      ],
+      "at": [
+        90,
+        67
+      ],
+      "sch": [
+        599.44,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "325d6dc9-fb10-457d-a6a9-a031731a3788",
+      "axis": null
+    },
+    {
+      "ref": "R6",
+      "val": "4.7k local signal default",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "RX_BLANK_REQUEST"
+      ],
+      "at": [
+        95,
+        67
+      ],
+      "sch": [
+        704.85,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "17169db0-3797-4fc5-b472-2881e4f8cf52",
+      "axis": null
+    },
+    {
+      "ref": "R7",
+      "val": "4.7k local signal default",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "UART_TX"
+      ],
+      "at": [
+        100,
+        67
+      ],
+      "sch": [
+        810.26,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "11a17c86-43c7-471b-ae6c-1cae81ba9f61",
+      "axis": null
+    },
+    {
+      "ref": "R8",
+      "val": "4.7k local signal default",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "DIAG_I2C_SDA"
+      ],
+      "at": [
+        62,
+        62
+      ],
+      "sch": [
+        914.4,
+        741.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "e972a208-e55d-40f2-872d-0c7e3ca83c62",
+      "axis": null
+    },
+    {
+      "ref": "R9",
+      "val": "4.7k local signal default",
+      "sym": "R0603",
+      "nets": [
+        "CAB_3V3",
+        "DIAG_I2C_SCL"
+      ],
+      "at": [
+        67,
+        62
+      ],
+      "sch": [
+        74.93,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "4bda05aa-0b22-47a9-8f6c-2740cc237a7a",
+      "axis": null
+    },
+    {
+      "ref": "C1",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        27,
+        58
+      ],
+      "sch": [
+        180.34,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "37a2b648-ca0a-4bc5-a471-1c1721b94d11",
+      "axis": null
+    },
+    {
+      "ref": "C2",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        49,
+        54
+      ],
+      "sch": [
+        284.48,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "c5d7cf4d-65fa-4e50-8f6a-b8eac602b2cd",
+      "axis": null
+    },
+    {
+      "ref": "C3",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        60,
+        58
+      ],
+      "sch": [
+        389.89,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "85ac5374-1e5c-4ac7-a6a3-70062533bf8f",
+      "axis": null
+    },
+    {
+      "ref": "C4",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        76,
+        58
+      ],
+      "sch": [
+        495.3,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "63a6e156-60d5-4bab-a48c-ec5636c7d7f5",
+      "axis": null
+    },
+    {
+      "ref": "C5",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        89,
+        55
+      ],
+      "sch": [
+        599.44,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "2de83baa-a316-4589-8723-645262471e09",
+      "axis": null
+    },
+    {
+      "ref": "C6",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        102,
+        47
+      ],
+      "sch": [
+        704.85,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "21a3ba12-613d-4983-be84-fa226ba4fc99",
+      "axis": null
+    },
+    {
+      "ref": "C7",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        94,
+        56
+      ],
+      "sch": [
+        810.26,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "6f988829-c810-4a57-8e9e-4979915bb41d",
+      "axis": null
+    },
+    {
+      "ref": "C8",
+      "val": "100nF 16V X7R logic bypass",
+      "sym": "C0603",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        108,
+        61
+      ],
+      "sch": [
+        914.4,
+        803.91
+      ],
+      "ori": 0,
+      "uuid": "5957c36e-f7e4-4981-aa87-227fcdafad1a",
+      "axis": null
+    },
+    {
+      "ref": "C9",
+      "val": "22uF 10V X7R local 5V bulk candidate",
+      "sym": "C1206",
+      "nets": [
+        "PROTECTED_5V_IN",
+        "CAB_GND"
+      ],
+      "at": [
+        12,
+        60
+      ],
+      "sch": [
+        74.93,
+        866.14
+      ],
+      "ori": 0,
+      "uuid": "d04b5a5f-815a-4081-9f89-b6a0e74d62c5",
+      "axis": null
+    },
+    {
+      "ref": "C10",
+      "val": "10uF 10V X7R local 3V3 bulk candidate",
+      "sym": "C0805",
+      "nets": [
+        "CAB_3V3",
+        "CAB_GND"
+      ],
+      "at": [
+        52,
+        62
+      ],
+      "sch": [
+        180.34,
+        866.14
+      ],
+      "ori": 0,
+      "uuid": "63253994-782e-4761-8d36-8f766216686d",
+      "axis": null
+    },
+    {
+      "ref": "#FLG01",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "CAB_3V3"
+      ],
+      "at": null,
+      "sch": [
+        284.48,
+        866.14
+      ],
+      "ori": 0,
+      "uuid": "ab4bd02b-9c6f-4a61-8c8e-701238a31c6d",
+      "axis": null
+    },
+    {
+      "ref": "#FLG02",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "CAB_GND"
+      ],
+      "at": null,
+      "sch": [
+        389.89,
+        866.14
+      ],
+      "ori": 0,
+      "uuid": "27f70236-3394-4d0b-923f-acb29a767a17",
+      "axis": null
+    },
+    {
+      "ref": "#FLG03",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "PROTECTED_5V_IN"
+      ],
+      "at": null,
+      "sch": [
+        495.3,
+        866.14
+      ],
+      "ori": 0,
+      "uuid": "94ab760a-fc76-42a6-8d87-faccf41e01f1",
+      "axis": null
+    }
+  ],
+  "netCount": 77,
+  "nativeFootprints": 123,
+  "status": "PLACEMENT ONLY, UNROUTED, NO PHYSICAL RELEASE"
+}

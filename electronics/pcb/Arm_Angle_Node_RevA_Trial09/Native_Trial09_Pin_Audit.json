@@ -1,0 +1,35 @@
+{
+  "expectedPinCount": 89,
+  "xmlPinCount": 89,
+  "boardPinCount": 89,
+  "xmlMismatch": [],
+  "pcbMismatch": [],
+  "extraXmlPins": [],
+  "extraBoardPins": [],
+  "tracks": 222,
+  "vias": 17,
+  "layerCount": 2,
+  "zoneFill": [
+    {
+      "name": "Node return F.Cu",
+      "layer": "F.Cu",
+      "net": "/NODE_GND",
+      "filled": true
+    },
+    {
+      "name": "Node return B.Cu",
+      "layer": "B.Cu",
+      "net": "/NODE_GND",
+      "filled": true
+    }
+  ],
+  "totalTraceLengthMm": 496.81504014905363,
+  "powerNetTraceLengthMm": {
+    "/NODE_GND": 126.54583922423795,
+    "/NODE_3V3": 118.23110253737735,
+    "/NODE_5V_AFTER_DIODE": 30.31279293122579,
+    "/PROTECTED_5V_INPUT": 5.9399494936611665,
+    "/RS485_A": 27.529367188917274,
+    "/RS485_B": 24.480690314151893
+  }
+}

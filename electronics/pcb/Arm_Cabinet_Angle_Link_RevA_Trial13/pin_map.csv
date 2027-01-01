@@ -1,0 +1,389 @@
+Ref,Pin,Net,PinName,Value
+J100,1,CAB_3V3,PIN1,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,2,CAB_GND,PIN2,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,3,DIAG_I2C_SDA,PIN3,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,4,DIAG_I2C_SCL,PIN4,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,5,TX_REQUEST,PIN5,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,6,RX_BLANK_REQUEST,PIN6,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,7,UART_TX,PIN7,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J100,8,UART_RX,PIN8,LOCAL dedicated diagnostic interface 3V3 GND SDA SCL TX_REQ RX_BLANK TX RX
+J101,1,PROTECTED_5V_IN,PIN1,PROTECTED 5V 0.6A allocated node power input only
+J101,2,CAB_GND,PIN2,PROTECTED 5V 0.6A allocated node power input only
+J1,1,PROTECTED_5V_CH1,PIN1,AXIS 1 PRIVATE LINK +5V GND A B
+J1,2,CAB_GND,PIN2,AXIS 1 PRIVATE LINK +5V GND A B
+J1,3,CH1_A,PIN3,AXIS 1 PRIVATE LINK +5V GND A B
+J1,4,CH1_B,PIN4,AXIS 1 PRIVATE LINK +5V GND A B
+D1,1,CH1_A,A,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D1,2,CH1_B,B,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D1,3,CAB_GND,COMMON,"CDSOT23-SM712 TVS candidate, surge not qualified"
+R101,1,CH1_A,1,120R 1% 0.25W endpoint
+R101,2,CH1_B,2,120R 1% 0.25W endpoint
+U11,1,PROTECTED_5V_IN,IN,TPS2553DBVR-1 active-high latch-off branch switch
+U11,2,CAB_GND,GND,TPS2553DBVR-1 active-high latch-off branch switch
+U11,3,BRANCH_EN1,EN,TPS2553DBVR-1 active-high latch-off branch switch
+U11,4,BRANCH_FAULT_N1,FAULT_N,TPS2553DBVR-1 active-high latch-off branch switch
+U11,5,ILIM1,ILIM,TPS2553DBVR-1 active-high latch-off branch switch
+U11,6,PROTECTED_5V_CH1,OUT,TPS2553DBVR-1 active-high latch-off branch switch
+R201,1,ILIM1,1,210k 1% ILIM candidate 110-150mA
+R201,2,CAB_GND,2,210k 1% ILIM candidate 110-150mA
+R301,1,BRANCH_EN1,1,4.7k branch EN default low
+R301,2,CAB_GND,2,4.7k branch EN default low
+R401,1,CAB_3V3,1,4.7k branch FAULT pullup
+R401,2,BRANCH_FAULT_N1,2,4.7k branch FAULT pullup
+C101,1,PROTECTED_5V_IN,1,100nF 16V X7R switch input
+C101,2,CAB_GND,2,100nF 16V X7R switch input
+C201,1,PROTECTED_5V_CH1,1,1uF 16V X7R switch output
+C201,2,CAB_GND,2,1uF 16V X7R switch output
+R701,1,CH1_PHY_A,1,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R701,2,CH1_A,2,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R801,1,CH1_PHY_B,1,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+R801,2,CH1_B,2,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+U21,1,CH1_RX,R,THVD1400DR private 3V3 PHY
+U21,2,CH1_DE_RE,RE_N,THVD1400DR private 3V3 PHY
+U21,3,CH1_DE_RE,DE,THVD1400DR private 3V3 PHY
+U21,4,UART_TX,D,THVD1400DR private 3V3 PHY
+U21,5,CAB_GND,GND,THVD1400DR private 3V3 PHY
+U21,6,CH1_PHY_A,A,THVD1400DR private 3V3 PHY
+U21,7,CH1_PHY_B,B,THVD1400DR private 3V3 PHY
+U21,8,CAB_3V3,VCC,THVD1400DR private 3V3 PHY
+R501,1,CH1_DE_RE,1,4.7k DE_RE default low
+R501,2,CAB_GND,2,4.7k DE_RE default low
+R601,1,CAB_3V3,1,4.7k RX idle pullup
+R601,2,CH1_RX,2,4.7k RX idle pullup
+C301,1,CAB_3V3,1,100nF 16V X7R PHY bypass
+C301,2,CAB_GND,2,100nF 16V X7R PHY bypass
+J2,1,PROTECTED_5V_CH2,PIN1,AXIS 2 PRIVATE LINK +5V GND A B
+J2,2,CAB_GND,PIN2,AXIS 2 PRIVATE LINK +5V GND A B
+J2,3,CH2_A,PIN3,AXIS 2 PRIVATE LINK +5V GND A B
+J2,4,CH2_B,PIN4,AXIS 2 PRIVATE LINK +5V GND A B
+D2,1,CH2_A,A,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D2,2,CH2_B,B,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D2,3,CAB_GND,COMMON,"CDSOT23-SM712 TVS candidate, surge not qualified"
+R102,1,CH2_A,1,120R 1% 0.25W endpoint
+R102,2,CH2_B,2,120R 1% 0.25W endpoint
+U12,1,PROTECTED_5V_IN,IN,TPS2553DBVR-1 active-high latch-off branch switch
+U12,2,CAB_GND,GND,TPS2553DBVR-1 active-high latch-off branch switch
+U12,3,BRANCH_EN2,EN,TPS2553DBVR-1 active-high latch-off branch switch
+U12,4,BRANCH_FAULT_N2,FAULT_N,TPS2553DBVR-1 active-high latch-off branch switch
+U12,5,ILIM2,ILIM,TPS2553DBVR-1 active-high latch-off branch switch
+U12,6,PROTECTED_5V_CH2,OUT,TPS2553DBVR-1 active-high latch-off branch switch
+R202,1,ILIM2,1,210k 1% ILIM candidate 110-150mA
+R202,2,CAB_GND,2,210k 1% ILIM candidate 110-150mA
+R302,1,BRANCH_EN2,1,4.7k branch EN default low
+R302,2,CAB_GND,2,4.7k branch EN default low
+R402,1,CAB_3V3,1,4.7k branch FAULT pullup
+R402,2,BRANCH_FAULT_N2,2,4.7k branch FAULT pullup
+C102,1,PROTECTED_5V_IN,1,100nF 16V X7R switch input
+C102,2,CAB_GND,2,100nF 16V X7R switch input
+C202,1,PROTECTED_5V_CH2,1,1uF 16V X7R switch output
+C202,2,CAB_GND,2,1uF 16V X7R switch output
+R702,1,CH2_PHY_A,1,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R702,2,CH2_A,2,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R802,1,CH2_PHY_B,1,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+R802,2,CH2_B,2,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+U22,1,CH2_RX,R,THVD1400DR private 3V3 PHY
+U22,2,CH2_DE_RE,RE_N,THVD1400DR private 3V3 PHY
+U22,3,CH2_DE_RE,DE,THVD1400DR private 3V3 PHY
+U22,4,UART_TX,D,THVD1400DR private 3V3 PHY
+U22,5,CAB_GND,GND,THVD1400DR private 3V3 PHY
+U22,6,CH2_PHY_A,A,THVD1400DR private 3V3 PHY
+U22,7,CH2_PHY_B,B,THVD1400DR private 3V3 PHY
+U22,8,CAB_3V3,VCC,THVD1400DR private 3V3 PHY
+R502,1,CH2_DE_RE,1,4.7k DE_RE default low
+R502,2,CAB_GND,2,4.7k DE_RE default low
+R602,1,CAB_3V3,1,4.7k RX idle pullup
+R602,2,CH2_RX,2,4.7k RX idle pullup
+C302,1,CAB_3V3,1,100nF 16V X7R PHY bypass
+C302,2,CAB_GND,2,100nF 16V X7R PHY bypass
+J3,1,PROTECTED_5V_CH3,PIN1,AXIS 3 PRIVATE LINK +5V GND A B
+J3,2,CAB_GND,PIN2,AXIS 3 PRIVATE LINK +5V GND A B
+J3,3,CH3_A,PIN3,AXIS 3 PRIVATE LINK +5V GND A B
+J3,4,CH3_B,PIN4,AXIS 3 PRIVATE LINK +5V GND A B
+D3,1,CH3_A,A,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D3,2,CH3_B,B,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D3,3,CAB_GND,COMMON,"CDSOT23-SM712 TVS candidate, surge not qualified"
+R103,1,CH3_A,1,120R 1% 0.25W endpoint
+R103,2,CH3_B,2,120R 1% 0.25W endpoint
+U13,1,PROTECTED_5V_IN,IN,TPS2553DBVR-1 active-high latch-off branch switch
+U13,2,CAB_GND,GND,TPS2553DBVR-1 active-high latch-off branch switch
+U13,3,BRANCH_EN3,EN,TPS2553DBVR-1 active-high latch-off branch switch
+U13,4,BRANCH_FAULT_N3,FAULT_N,TPS2553DBVR-1 active-high latch-off branch switch
+U13,5,ILIM3,ILIM,TPS2553DBVR-1 active-high latch-off branch switch
+U13,6,PROTECTED_5V_CH3,OUT,TPS2553DBVR-1 active-high latch-off branch switch
+R203,1,ILIM3,1,210k 1% ILIM candidate 110-150mA
+R203,2,CAB_GND,2,210k 1% ILIM candidate 110-150mA
+R303,1,BRANCH_EN3,1,4.7k branch EN default low
+R303,2,CAB_GND,2,4.7k branch EN default low
+R403,1,CAB_3V3,1,4.7k branch FAULT pullup
+R403,2,BRANCH_FAULT_N3,2,4.7k branch FAULT pullup
+C103,1,PROTECTED_5V_IN,1,100nF 16V X7R switch input
+C103,2,CAB_GND,2,100nF 16V X7R switch input
+C203,1,PROTECTED_5V_CH3,1,1uF 16V X7R switch output
+C203,2,CAB_GND,2,1uF 16V X7R switch output
+R703,1,CH3_PHY_A,1,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R703,2,CH3_A,2,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R803,1,CH3_PHY_B,1,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+R803,2,CH3_B,2,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+U23,1,CH3_RX,R,THVD1400DR private 3V3 PHY
+U23,2,CH3_DE_RE,RE_N,THVD1400DR private 3V3 PHY
+U23,3,CH3_DE_RE,DE,THVD1400DR private 3V3 PHY
+U23,4,UART_TX,D,THVD1400DR private 3V3 PHY
+U23,5,CAB_GND,GND,THVD1400DR private 3V3 PHY
+U23,6,CH3_PHY_A,A,THVD1400DR private 3V3 PHY
+U23,7,CH3_PHY_B,B,THVD1400DR private 3V3 PHY
+U23,8,CAB_3V3,VCC,THVD1400DR private 3V3 PHY
+R503,1,CH3_DE_RE,1,4.7k DE_RE default low
+R503,2,CAB_GND,2,4.7k DE_RE default low
+R603,1,CAB_3V3,1,4.7k RX idle pullup
+R603,2,CH3_RX,2,4.7k RX idle pullup
+C303,1,CAB_3V3,1,100nF 16V X7R PHY bypass
+C303,2,CAB_GND,2,100nF 16V X7R PHY bypass
+J4,1,PROTECTED_5V_CH4,PIN1,AXIS 4 PRIVATE LINK +5V GND A B
+J4,2,CAB_GND,PIN2,AXIS 4 PRIVATE LINK +5V GND A B
+J4,3,CH4_A,PIN3,AXIS 4 PRIVATE LINK +5V GND A B
+J4,4,CH4_B,PIN4,AXIS 4 PRIVATE LINK +5V GND A B
+D4,1,CH4_A,A,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D4,2,CH4_B,B,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D4,3,CAB_GND,COMMON,"CDSOT23-SM712 TVS candidate, surge not qualified"
+R104,1,CH4_A,1,120R 1% 0.25W endpoint
+R104,2,CH4_B,2,120R 1% 0.25W endpoint
+U14,1,PROTECTED_5V_IN,IN,TPS2553DBVR-1 active-high latch-off branch switch
+U14,2,CAB_GND,GND,TPS2553DBVR-1 active-high latch-off branch switch
+U14,3,BRANCH_EN4,EN,TPS2553DBVR-1 active-high latch-off branch switch
+U14,4,BRANCH_FAULT_N4,FAULT_N,TPS2553DBVR-1 active-high latch-off branch switch
+U14,5,ILIM4,ILIM,TPS2553DBVR-1 active-high latch-off branch switch
+U14,6,PROTECTED_5V_CH4,OUT,TPS2553DBVR-1 active-high latch-off branch switch
+R204,1,ILIM4,1,210k 1% ILIM candidate 110-150mA
+R204,2,CAB_GND,2,210k 1% ILIM candidate 110-150mA
+R304,1,BRANCH_EN4,1,4.7k branch EN default low
+R304,2,CAB_GND,2,4.7k branch EN default low
+R404,1,CAB_3V3,1,4.7k branch FAULT pullup
+R404,2,BRANCH_FAULT_N4,2,4.7k branch FAULT pullup
+C104,1,PROTECTED_5V_IN,1,100nF 16V X7R switch input
+C104,2,CAB_GND,2,100nF 16V X7R switch input
+C204,1,PROTECTED_5V_CH4,1,1uF 16V X7R switch output
+C204,2,CAB_GND,2,1uF 16V X7R switch output
+R704,1,CH4_PHY_A,1,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R704,2,CH4_A,2,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R804,1,CH4_PHY_B,1,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+R804,2,CH4_B,2,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+U24,1,CH4_RX,R,THVD1400DR private 3V3 PHY
+U24,2,CH4_DE_RE,RE_N,THVD1400DR private 3V3 PHY
+U24,3,CH4_DE_RE,DE,THVD1400DR private 3V3 PHY
+U24,4,UART_TX,D,THVD1400DR private 3V3 PHY
+U24,5,CAB_GND,GND,THVD1400DR private 3V3 PHY
+U24,6,CH4_PHY_A,A,THVD1400DR private 3V3 PHY
+U24,7,CH4_PHY_B,B,THVD1400DR private 3V3 PHY
+U24,8,CAB_3V3,VCC,THVD1400DR private 3V3 PHY
+R504,1,CH4_DE_RE,1,4.7k DE_RE default low
+R504,2,CAB_GND,2,4.7k DE_RE default low
+R604,1,CAB_3V3,1,4.7k RX idle pullup
+R604,2,CH4_RX,2,4.7k RX idle pullup
+C304,1,CAB_3V3,1,100nF 16V X7R PHY bypass
+C304,2,CAB_GND,2,100nF 16V X7R PHY bypass
+J5,1,PROTECTED_5V_CH5,PIN1,AXIS 5 PRIVATE LINK +5V GND A B
+J5,2,CAB_GND,PIN2,AXIS 5 PRIVATE LINK +5V GND A B
+J5,3,CH5_A,PIN3,AXIS 5 PRIVATE LINK +5V GND A B
+J5,4,CH5_B,PIN4,AXIS 5 PRIVATE LINK +5V GND A B
+D5,1,CH5_A,A,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D5,2,CH5_B,B,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D5,3,CAB_GND,COMMON,"CDSOT23-SM712 TVS candidate, surge not qualified"
+R105,1,CH5_A,1,120R 1% 0.25W endpoint
+R105,2,CH5_B,2,120R 1% 0.25W endpoint
+U15,1,PROTECTED_5V_IN,IN,TPS2553DBVR-1 active-high latch-off branch switch
+U15,2,CAB_GND,GND,TPS2553DBVR-1 active-high latch-off branch switch
+U15,3,BRANCH_EN5,EN,TPS2553DBVR-1 active-high latch-off branch switch
+U15,4,BRANCH_FAULT_N5,FAULT_N,TPS2553DBVR-1 active-high latch-off branch switch
+U15,5,ILIM5,ILIM,TPS2553DBVR-1 active-high latch-off branch switch
+U15,6,PROTECTED_5V_CH5,OUT,TPS2553DBVR-1 active-high latch-off branch switch
+R205,1,ILIM5,1,210k 1% ILIM candidate 110-150mA
+R205,2,CAB_GND,2,210k 1% ILIM candidate 110-150mA
+R305,1,BRANCH_EN5,1,4.7k branch EN default low
+R305,2,CAB_GND,2,4.7k branch EN default low
+R405,1,CAB_3V3,1,4.7k branch FAULT pullup
+R405,2,BRANCH_FAULT_N5,2,4.7k branch FAULT pullup
+C105,1,PROTECTED_5V_IN,1,100nF 16V X7R switch input
+C105,2,CAB_GND,2,100nF 16V X7R switch input
+C205,1,PROTECTED_5V_CH5,1,1uF 16V X7R switch output
+C205,2,CAB_GND,2,1uF 16V X7R switch output
+R705,1,CH5_PHY_A,1,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R705,2,CH5_A,2,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R805,1,CH5_PHY_B,1,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+R805,2,CH5_B,2,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+U25,1,CH5_RX,R,THVD1400DR private 3V3 PHY
+U25,2,CH5_DE_RE,RE_N,THVD1400DR private 3V3 PHY
+U25,3,CH5_DE_RE,DE,THVD1400DR private 3V3 PHY
+U25,4,UART_TX,D,THVD1400DR private 3V3 PHY
+U25,5,CAB_GND,GND,THVD1400DR private 3V3 PHY
+U25,6,CH5_PHY_A,A,THVD1400DR private 3V3 PHY
+U25,7,CH5_PHY_B,B,THVD1400DR private 3V3 PHY
+U25,8,CAB_3V3,VCC,THVD1400DR private 3V3 PHY
+R505,1,CH5_DE_RE,1,4.7k DE_RE default low
+R505,2,CAB_GND,2,4.7k DE_RE default low
+R605,1,CAB_3V3,1,4.7k RX idle pullup
+R605,2,CH5_RX,2,4.7k RX idle pullup
+C305,1,CAB_3V3,1,100nF 16V X7R PHY bypass
+C305,2,CAB_GND,2,100nF 16V X7R PHY bypass
+J6,1,PROTECTED_5V_CH6,PIN1,AXIS 6 PRIVATE LINK +5V GND A B
+J6,2,CAB_GND,PIN2,AXIS 6 PRIVATE LINK +5V GND A B
+J6,3,CH6_A,PIN3,AXIS 6 PRIVATE LINK +5V GND A B
+J6,4,CH6_B,PIN4,AXIS 6 PRIVATE LINK +5V GND A B
+D6,1,CH6_A,A,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D6,2,CH6_B,B,"CDSOT23-SM712 TVS candidate, surge not qualified"
+D6,3,CAB_GND,COMMON,"CDSOT23-SM712 TVS candidate, surge not qualified"
+R106,1,CH6_A,1,120R 1% 0.25W endpoint
+R106,2,CH6_B,2,120R 1% 0.25W endpoint
+U16,1,PROTECTED_5V_IN,IN,TPS2553DBVR-1 active-high latch-off branch switch
+U16,2,CAB_GND,GND,TPS2553DBVR-1 active-high latch-off branch switch
+U16,3,BRANCH_EN6,EN,TPS2553DBVR-1 active-high latch-off branch switch
+U16,4,BRANCH_FAULT_N6,FAULT_N,TPS2553DBVR-1 active-high latch-off branch switch
+U16,5,ILIM6,ILIM,TPS2553DBVR-1 active-high latch-off branch switch
+U16,6,PROTECTED_5V_CH6,OUT,TPS2553DBVR-1 active-high latch-off branch switch
+R206,1,ILIM6,1,210k 1% ILIM candidate 110-150mA
+R206,2,CAB_GND,2,210k 1% ILIM candidate 110-150mA
+R306,1,BRANCH_EN6,1,4.7k branch EN default low
+R306,2,CAB_GND,2,4.7k branch EN default low
+R406,1,CAB_3V3,1,4.7k branch FAULT pullup
+R406,2,BRANCH_FAULT_N6,2,4.7k branch FAULT pullup
+C106,1,PROTECTED_5V_IN,1,100nF 16V X7R switch input
+C106,2,CAB_GND,2,100nF 16V X7R switch input
+C206,1,PROTECTED_5V_CH6,1,1uF 16V X7R switch output
+C206,2,CAB_GND,2,1uF 16V X7R switch output
+R706,1,CH6_PHY_A,1,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R706,2,CH6_A,2,CRCW060310R0JNEAHP 10R pulse-proof candidate A
+R806,1,CH6_PHY_B,1,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+R806,2,CH6_B,2,CRCW060310R0JNEAHP 10R pulse-proof candidate B
+U26,1,CH6_RX,R,THVD1400DR private 3V3 PHY
+U26,2,CH6_DE_RE,RE_N,THVD1400DR private 3V3 PHY
+U26,3,CH6_DE_RE,DE,THVD1400DR private 3V3 PHY
+U26,4,UART_TX,D,THVD1400DR private 3V3 PHY
+U26,5,CAB_GND,GND,THVD1400DR private 3V3 PHY
+U26,6,CH6_PHY_A,A,THVD1400DR private 3V3 PHY
+U26,7,CH6_PHY_B,B,THVD1400DR private 3V3 PHY
+U26,8,CAB_3V3,VCC,THVD1400DR private 3V3 PHY
+R506,1,CH6_DE_RE,1,4.7k DE_RE default low
+R506,2,CAB_GND,2,4.7k DE_RE default low
+R606,1,CAB_3V3,1,4.7k RX idle pullup
+R606,2,CH6_RX,2,4.7k RX idle pullup
+C306,1,CAB_3V3,1,100nF 16V X7R PHY bypass
+C306,2,CAB_GND,2,100nF 16V X7R PHY bypass
+U1,1,DIAG_ADDR0,A0,"74HC238PW,118 3V3 decoder"
+U1,2,DIAG_ADDR1,A1,"74HC238PW,118 3V3 decoder"
+U1,3,DIAG_ADDR2,A2,"74HC238PW,118 3V3 decoder"
+U1,4,TX_INHIBIT,E1_N,"74HC238PW,118 3V3 decoder"
+U1,5,CAB_GND,E2_N,"74HC238PW,118 3V3 decoder"
+U1,6,GATED_TX,E3,"74HC238PW,118 3V3 decoder"
+U1,7,NC,Y7,"74HC238PW,118 3V3 decoder"
+U1,8,CAB_GND,GND,"74HC238PW,118 3V3 decoder"
+U1,9,NC,Y6,"74HC238PW,118 3V3 decoder"
+U1,10,CH6_DE_RE,Y5,"74HC238PW,118 3V3 decoder"
+U1,11,CH5_DE_RE,Y4,"74HC238PW,118 3V3 decoder"
+U1,12,CH4_DE_RE,Y3,"74HC238PW,118 3V3 decoder"
+U1,13,CH3_DE_RE,Y2,"74HC238PW,118 3V3 decoder"
+U1,14,CH2_DE_RE,Y1,"74HC238PW,118 3V3 decoder"
+U1,15,CH1_DE_RE,Y0,"74HC238PW,118 3V3 decoder"
+U1,16,CAB_3V3,VCC,"74HC238PW,118 3V3 decoder"
+U2,1,CH4_RX,D3,SN74HC151DR 3V3 receiver multiplexer
+U2,2,CH3_RX,D2,SN74HC151DR 3V3 receiver multiplexer
+U2,3,CH2_RX,D1,SN74HC151DR 3V3 receiver multiplexer
+U2,4,CH1_RX,D0,SN74HC151DR 3V3 receiver multiplexer
+U2,5,MUX_RX,Y,SN74HC151DR 3V3 receiver multiplexer
+U2,6,NC,W_N,SN74HC151DR 3V3 receiver multiplexer
+U2,7,CAB_GND,G_N,SN74HC151DR 3V3 receiver multiplexer
+U2,8,CAB_GND,GND,SN74HC151DR 3V3 receiver multiplexer
+U2,9,DIAG_ADDR2,C,SN74HC151DR 3V3 receiver multiplexer
+U2,10,DIAG_ADDR1,B,SN74HC151DR 3V3 receiver multiplexer
+U2,11,DIAG_ADDR0,A,SN74HC151DR 3V3 receiver multiplexer
+U2,12,CAB_3V3,D7,SN74HC151DR 3V3 receiver multiplexer
+U2,13,CAB_3V3,D6,SN74HC151DR 3V3 receiver multiplexer
+U2,14,CH6_RX,D5,SN74HC151DR 3V3 receiver multiplexer
+U2,15,CH5_RX,D4,SN74HC151DR 3V3 receiver multiplexer
+U2,16,CAB_3V3,VCC,SN74HC151DR 3V3 receiver multiplexer
+U3,1,CAB_GND,A0,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,2,CAB_GND,A1,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,3,CAB_GND,A2,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,4,DIAG_ADDR0,P0,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,5,DIAG_ADDR1,P1,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,6,DIAG_ADDR2,P2,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,7,BRANCH_EN1,P3,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,8,CAB_GND,GND,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,9,BRANCH_EN2,P4,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,10,BRANCH_EN3,P5,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,11,BRANCH_EN4,P6,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,12,BRANCH_EN5,P7,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,13,NC,INT_N,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,14,DIAG_I2C_SCL,SCL,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,15,DIAG_I2C_SDA,SDA,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U3,16,CAB_3V3,VCC,TCA9534PWR dedicated DIAG I2C 0x20 address and branch1-5
+U4,1,CAB_3V3,A0,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,2,CAB_GND,A1,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,3,CAB_GND,A2,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,4,BRANCH_EN6,P0,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,5,TX_INHIBIT,P1,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,6,BRANCH_FAULT_N1,P2,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,7,BRANCH_FAULT_N2,P3,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,8,CAB_GND,GND,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,9,BRANCH_FAULT_N3,P4,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,10,BRANCH_FAULT_N4,P5,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,11,BRANCH_FAULT_N5,P6,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,12,BRANCH_FAULT_N6,P7,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,13,NC,INT_N,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,14,DIAG_I2C_SCL,SCL,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,15,DIAG_I2C_SDA,SDA,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U4,16,CAB_3V3,VCC,TCA9534PWR dedicated DIAG I2C 0x21 branch6 inhibit and faults
+U5,1,CAB_GND,GND,TPS3839G33DBZR 3.08V monitor
+U5,2,CAB_PWR_OK,RESET_N,TPS3839G33DBZR 3.08V monitor
+U5,3,CAB_3V3,VDD,TPS3839G33DBZR 3.08V monitor
+U6,1,TX_REQUEST,A,SN74LVC1G08DBVR hardware TX request and supply gate
+U6,2,CAB_PWR_OK,B,SN74LVC1G08DBVR hardware TX request and supply gate
+U6,3,CAB_GND,GND,SN74LVC1G08DBVR hardware TX request and supply gate
+U6,4,GATED_TX,Y,SN74LVC1G08DBVR hardware TX request and supply gate
+U6,5,CAB_3V3,VCC,SN74LVC1G08DBVR hardware TX request and supply gate
+U7,1,RX_BLANK_REQUEST,A,SN74LVC1G32DBVR RX blank during transmit or request
+U7,2,TX_REQUEST,B,SN74LVC1G32DBVR RX blank during transmit or request
+U7,3,CAB_GND,GND,SN74LVC1G32DBVR RX blank during transmit or request
+U7,4,RX_BLANK,Y,SN74LVC1G32DBVR RX blank during transmit or request
+U7,5,CAB_3V3,VCC,SN74LVC1G32DBVR RX blank during transmit or request
+U8,1,RX_BLANK,A,SN74LVC1G32DBVR force RX idle high
+U8,2,MUX_RX,B,SN74LVC1G32DBVR force RX idle high
+U8,3,CAB_GND,GND,SN74LVC1G32DBVR force RX idle high
+U8,4,UART_RX,Y,SN74LVC1G32DBVR force RX idle high
+U8,5,CAB_3V3,VCC,SN74LVC1G32DBVR force RX idle high
+R1,1,DIAG_ADDR0,1,4.7k address default low
+R1,2,CAB_GND,2,4.7k address default low
+R2,1,DIAG_ADDR1,1,4.7k address default low
+R2,2,CAB_GND,2,4.7k address default low
+R3,1,DIAG_ADDR2,1,4.7k address default low
+R3,2,CAB_GND,2,4.7k address default low
+R4,1,CAB_3V3,1,4.7k local signal default
+R4,2,TX_INHIBIT,2,4.7k local signal default
+R5,1,CAB_GND,1,4.7k local signal default
+R5,2,TX_REQUEST,2,4.7k local signal default
+R6,1,CAB_3V3,1,4.7k local signal default
+R6,2,RX_BLANK_REQUEST,2,4.7k local signal default
+R7,1,CAB_3V3,1,4.7k local signal default
+R7,2,UART_TX,2,4.7k local signal default
+R8,1,CAB_3V3,1,4.7k local signal default
+R8,2,DIAG_I2C_SDA,2,4.7k local signal default
+R9,1,CAB_3V3,1,4.7k local signal default
+R9,2,DIAG_I2C_SCL,2,4.7k local signal default
+C1,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C1,2,CAB_GND,2,100nF 16V X7R logic bypass
+C2,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C2,2,CAB_GND,2,100nF 16V X7R logic bypass
+C3,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C3,2,CAB_GND,2,100nF 16V X7R logic bypass
+C4,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C4,2,CAB_GND,2,100nF 16V X7R logic bypass
+C5,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C5,2,CAB_GND,2,100nF 16V X7R logic bypass
+C6,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C6,2,CAB_GND,2,100nF 16V X7R logic bypass
+C7,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C7,2,CAB_GND,2,100nF 16V X7R logic bypass
+C8,1,CAB_3V3,1,100nF 16V X7R logic bypass
+C8,2,CAB_GND,2,100nF 16V X7R logic bypass
+C9,1,PROTECTED_5V_IN,1,22uF 10V X7R local 5V bulk candidate
+C9,2,CAB_GND,2,22uF 10V X7R local 5V bulk candidate
+C10,1,CAB_3V3,1,10uF 10V X7R local 3V3 bulk candidate
+C10,2,CAB_GND,2,10uF 10V X7R local 3V3 bulk candidate

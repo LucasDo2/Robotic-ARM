@@ -1,0 +1,59 @@
+{
+  "method": "trace geometry graph with 35um copper, 2mOhm/via, 6x0.1A; no ground, supply/connector or transient, no physical claim",
+  "branches": [
+    {
+      "branch": "U11-1",
+      "pathResistanceOhm": 0.09828793465080085,
+      "sixLoadsDropVAt20C": 0.05739700307619479,
+      "pathCopperMm": 58.379375371454344,
+      "pathVias": 1,
+      "maxSharedLoadA": 0.6000000000000001
+    },
+    {
+      "branch": "U12-1",
+      "pathResistanceOhm": 0.11742358923822079,
+      "sixLoadsDropVAt20C": 0.06327425715395492,
+      "pathCopperMm": 77.84879137609671,
+      "pathVias": 1,
+      "maxSharedLoadA": 0.6000000000000001
+    },
+    {
+      "branch": "U13-1",
+      "pathResistanceOhm": 0.1765494261944016,
+      "sixLoadsDropVAt20C": 0.08713417639357011,
+      "pathCopperMm": 107.57194215322359,
+      "pathVias": 1,
+      "maxSharedLoadA": 0.6000000000000001
+    },
+    {
+      "branch": "U14-1",
+      "pathResistanceOhm": 0.2105418935205988,
+      "sixLoadsDropVAt20C": 0.096834764821766,
+      "pathCopperMm": 129.6647132118885,
+      "pathVias": 1,
+      "maxSharedLoadA": 0.6000000000000001
+    },
+    {
+      "branch": "U15-1",
+      "pathResistanceOhm": 0.24806688275372435,
+      "sixLoadsDropVAt20C": 0.10516383089607989,
+      "pathCopperMm": 146.62742915301502,
+      "pathVias": 1,
+      "maxSharedLoadA": 0.6000000000000001
+    },
+    {
+      "branch": "U16-1",
+      "pathResistanceOhm": 0.2951279060961444,
+      "sixLoadsDropVAt20C": 0.1098699332303219,
+      "pathCopperMm": 173.99315672546712,
+      "pathVias": 1,
+      "maxSharedLoadA": 0.6000000000000001
+    }
+  ],
+  "totalTreeResistanceOhm": 0.35037946000475284,
+  "worstDropV20C": 0.1098699332303219,
+  "worstDropV60CApprox": 0.1271414867341285,
+  "sharedMaximumSegmentCurrentA": 0.6000000000000001,
+  "traceOnlyTreeDissipationW": 0.051967396557188766,
+  "scope": "digital DC estimate only"
+}
