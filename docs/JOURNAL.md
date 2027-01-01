@@ -201,3 +201,6 @@ The 1,028-occurrence CAD view above is rendered directly from the independently 
 
 
 **Follow-up — J2 and cabinet integration (AI-assisted):** The updated offline arm reopens with 1,032 valid solids; all 78 repeated J2 near checks clear. The separate cabinet reopens 735 valid occurrences including three actual keying-board substrates, revised mating envelopes and two provisional cable sleeves; 203 repeated exact changed comparisons clear. Larger release-access reserves still conflict, so the nominal cabinet checkpoint is not an approved build. Owner time: not added (AI-assisted). Original Onshape assembly stays unchanged.
+
+
+**Follow-up — wrong-axis wiring acceptance (AI-assisted):** A separate [host-only six-axis identity matrix and mock](../firmware/axis-identity-host/VALIDATION.md) passes twelve test groups, including 5,760 synthetic permutations. Physical identity requires an independently observed joint location, matching motor, switches and angle node. No physical verification or motion; owner time not added.

@@ -63,3 +63,6 @@ The 12 remaining headers/38 positions are explicitly assigned **status, not fict
 
 
 **Trial59/60 provisional sleeve update:** the changed I²C route between carrier and field ZH4 candidates screens at 202.785 mm with 10 mm bend radius, and the GH field-pair path to the earlier *unassigned terminal breakout reserve* screens at 474.255 mm, also R10. OD4.5 mm geometry is only a sleeve reserve, not a wire length or connector/termination qualification. [Source and mating ledger](CONNECTOR_KEYING_REVISION.md); select B4B-ZR-3.4 variant on 1.51 mm substrate. Installed axis identity and actual endpoint verification remain required; continuity of an uninstalled loom does not prove correct joint identity.
+
+
+**Installed joint identity must be verified independently.** [Proposed six-axis acceptance matrix](../firmware/axis-identity-host/matrix.csv) and [host-only negative-swap checks](../firmware/axis-identity-host/VALIDATION.md) preserve design channel, driver/motor candidate, switch roles and angle-node IDs, but require independently observed physical sites before acceptance. A detached continuity check or correct node ID alone cannot detect coordinated joint interchange. Physical verification remains zero of six.
