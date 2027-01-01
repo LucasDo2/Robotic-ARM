@@ -94,3 +94,11 @@ Found the original 80-tooth output bevel missing from the previous local transfe
 ![Actual local native CAD of the joined matched 80T and 92T gears](images/Wrist_Matched_Bevel_Prototype.jpg)
 
 Created complementary spherical-involute bevel rims from a shared apex and retained the original bearing/tool mounting regions in three separate valid joined gears. A second independent STEP reimport found zero differences in the protected source and functional tooth regions, and all 50 exact installed neutral fit comparisons reported zero positive overlap. Both real neutral mesh conflicts in the previous prototype are absent. Positive pulley drive, bearing capture, tolerance, strength and motion remain open. See [engineering log section 21](ENGINEERING_LOG.md#21-matched-wrist-bevel-prototype-with-preserved-mounting-regions-2027-01-01-ai-assisted-digital-development). Owner time: not added (AI-assisted entry).
+
+## 1 January 2027 — AI-assisted indexed six-bearing gripper retainers
+
+![Actual CAD, upper view of the revised gripper plate and six owned bearings](images/Gripper_Indexed_Keepers_Top.jpg)
+
+![Actual CAD, reverse view showing four of the indexed keeper tabs](images/Gripper_Indexed_Keepers_Bottom.jpg)
+
+Designed six individual anti-rotation retainers using five actual fastening axes rather than drilling overlapping holes. The initial plate failed STEP reimport despite valid native geometry; a separate prismatic replacement option resolved the transfer fault by retaining 12.592 mm³ of internal relief material across 16 small locations. Reopened the complete 22-occurrence package as valid solids and repeated 90 exact nominal fit comparisons with no positive interference. The relief changes, fit limits and pending physical, motion and tool-access validation are in [engineering log section 22](ENGINEERING_LOG.md#22-six-bearing-gripper-indexed-retainers-and-solid-transfer-correction-2027-01-01-ai-assisted-digital-development). Owner time: not added (AI-assisted entry).
