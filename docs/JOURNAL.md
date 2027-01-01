@@ -150,3 +150,11 @@ Developed a separate [host-only A/B/index optical acquisition reference](../firm
 ![Actual local J6 optical reader bracket, reverse view](images/J6_Optical_Reader_Rear.jpg)
 
 A radial optical feedback candidate avoids occupying the wrist's axial output. The first exported location was incorrect and genuinely interfered with a retained motor, so it was rejected. The corrected separate prototype independently reopened as 12 valid named solids in the actual wrist coordinate system and passed 107 exact nominal comparisons against the integrated neutral arm and within the module. Positive attachment to the original carrier, optical contrast, electronics, index reachability, full motion and physical validation remain open. [Engineering log section 27](ENGINEERING_LOG.md#27-j6-radial-optical-feedback-mount-2027-01-01-ai-assisted-digital-development). Owner time: not added (AI-assisted entry).
+
+## 1 January 2027 — AI-assisted J5 magnetic target bridge
+
+![Actual CAD of the independently reopened J5 magnetic target bridge and sensor node](images/J5_Magnetic_Target_Front.jpg)
+
+![Actual CAD of the carrier-facing side of the J5 magnetic target bridge](images/J5_Magnetic_Target_Rear.jpg)
+
+The original wrist carrier's existing two opposite bore stations were chosen for a separate target bridge. The first twelve configurations interfered with retained gear hardware or the low-side projecting center; a 0.5 mm spacer at each selected land resolved the measured center conflict. All four corrected orientations passed 188 exact nominal comparisons. The selected 82-component local package independently reopened with 162 exact comparisons clear. An initial stationary route screening also found an outward 22 mm return corridor with 18 nominal variants clear, but actual stationary rail connection and positive retention remain in development. [Engineering log section 28](ENGINEERING_LOG.md#28-j5-magnetic-target-bridge-and-stationary-return-2027-01-01-ai-assisted-digital-development). Owner time: not added (AI-assisted entry).
