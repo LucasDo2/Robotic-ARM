@@ -1,0 +1,36 @@
+# Current cost-down board-to-board wiring index
+
+**AI-assisted digital design, 1 January 2027. Not a fabrication, commissioning, or powered-operation release.** This index reconciles the latest native KiCad pin maps, not the earlier integrated-motor system. The [historical 165-connection schedule](Wiring_schedule.csv) includes integrated motor P1, ALM and ENA reservations; those are **not** a verified installation schedule for the current separated DM320T/DM556T candidate drivers.
+
+The [active board-to-board schedule](Active_Board_To_Board_Wiring.csv) contains **60 conductors across 14 proposed harness IDs**. Each board connector/pin/net on both ends was checked against the respective native project pin-map CSV, including semantically different local ground/power net names. The check covered all 120 endpoint labels; it does not establish the physical harness, board power-up behavior, pin orientation, routing, or component availability. Identical connector references on different boards are not system-wide IDs.
+
+| Cable IDs | Candidate endpoints | Conductors | Design scope |
+|---|---|---:|---|
+| CMD-1…6 | Carrier J101…106 → command interface J101…106 | 24 | Six pairs of logic-level STEP/DIR with two returns each |
+| ANGLE-LOCAL | Carrier J304 → cabinet diagnostic J100 | 8 | Dedicated diagnostic I²C, transmit request, receiver blank, UART TX/RX, 3.3 V and ground |
+| ANGLE-1…6 | Cabinet diagnostic J1…6 → individual node J1 | 24 | Six independent protected 5 V/return/twisted A/B links |
+| FIELD-LOCAL | Carrier J302 → field input J302 | 4 | Separate local 3.3 V field-feedback I²C |
+| **Total** | | **60** | Not the entire machine wiring harness |
+
+## Revision-locked source maps
+
+- [Carrier Rev A Trial12](pcb/Arm_ESP_Carrier_RevA_Trial12/pin_map.csv), blob `4ed0d1e9bec8ad75f5dcf3365761fa35b0afb8ba`.
+- [Command Rev B Trial06](pcb/Arm_Command_Interface_RevB_Trial06/pin_map.csv), blob `8d43aca7218e71102e3f4af8e6c048dab6a9c1e4`.
+- [Cabinet angle link Rev A Trial13](pcb/Arm_Cabinet_Angle_Link_RevA_Trial13/pin_map.csv), blob `5cd0687be1cbb5bfd5287b766057d1d19acdef0a`.
+- [Angle node Rev A Trial09](pcb/Arm_Angle_Node_RevA_Trial09/pin_map.csv), blob `e8530854c9cb5742d361c9584d6bd6cd663083b0`.
+- [Field input Rev A Trial08](pcb/Arm_Field_Input_RevA_Trial08/pin_map.csv), blob `fdb00da092c9dfb253d7df837a76ed66cbc929b9`.
+
+The current controller candidate is ESP32-S3-DevKitC-1 v1.1 N16R8, not every similarly named variant. Commands use GPIO pairs 4/5, 6/7, 8/9, 10/11, 12/13 and 14/15 per the source map. Treat these as logical command channels, not demonstrated J5/J6 output directions. The wrist differential has two independent inputs. The field I²C (GPIO16/17) and diagnostic I²C (GPIO39/41) are physically separate. On the diagnostic connector, the remaining signals are GPIO47 TX request, GPIO42 RX blank, GPIO40 UART TX and GPIO48 UART RX. The local node's UPDI connector is reserved for programming/sense, not field power.
+
+## Outstanding connections and release gates
+
+The following remain explicit separate design tasks rather than falsely filling in a final loom:
+
+- **Driver-side command leads:** six J201…206 each expose 5V_OPTO, PUL sink and DIR sink; common-anode split, driver terminal polarity and timing need exact selected-driver manual and unpowered continuity validation. ENA and alarm handling are not carried by the present command board. No assumption of integrated P1 connector.
+- **Motor power and phase leads:** source-specific terminals, wire ampacity, branch protection, connector retention, strain relief, thermal margin and motor shaft/drive loading must be established for each selected driver/motor. No raw motion bus on logic boards.
+- **Field switches:** eighteen home/min/max positions remain conceptual and depend on actual native mounting, stops and motion ranges. Use the field board's own 24 V domain; do not connect it to 3.3 V or 5 V headers. No safety rating inferred from NC diagnostics.
+- **Power and retention:** command J301 regulated 3.3 V/5 V, carrier J301 regulated 3.3 V only, cabinet J101 protected 5 V, and field J301 protected 24 V are different interfaces. Do not use USB and external 3.3 V concurrently. Independent energy isolation, stop chain, gravity-axis retained-load protection, brake proof, feedback, overcurrent, fusing, grounded enclosure and wiring remain separate engineering gates. The logic permit is not the independent stop function.
+- **Cable mechanics:** all six angular feedback links are individual point-to-point A/B pairs, not one parallel multidrop bus. The current reference cable has 6.4 mm OD, 48 mm moving bend radius, 25.6 mm stationary radius (as recorded in the [node engineering note](pcb/Arm_Angle_Node_RevA_Trial09/ENGINEERING_NOTE.md)); use these as design-screen values only. Actual cable assignment, length, termination, shielding, connector pin numbering/orientation, motion clearance, abrasion, torsion, unplug access and strain relief need full integrated CAD and supplier/physical checks.
+- **Misconnection controls:** board labels J101/J302/J1 etc are reused across independent boards. Use distinct harness IDs and mechanically incompatible connections wherever domain voltage or pin assignment differs; do not infer compatibility from matching connector pitch or reference. Verify keying, pin 1 at both ends and mating orientation against the delivered parts before any energization.
+
+No hardware was built, purchased, or energized, and no physical continuity test has been performed. The 60 matched design connections are a documented partial wiring plan and complement—not replace—the native schematic sources, budget review, physical tests, and remaining engineering work.
