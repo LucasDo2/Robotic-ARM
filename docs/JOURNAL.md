@@ -195,3 +195,6 @@ The separate local neutral assembly independently reopened with 977 valid named 
 ![Actual Trial120 neutral CAD model; offline](images/Arm_Integrated_Neutral_Trial120.jpg)
 
 The 1,028-occurrence CAD view above is rendered directly from the independently reopened offline STEP. It is not a photograph or final Onshape export. One inherited face did not tessellate for rendering; the exact underlying solid passed validity checks.
+
+
+**Follow-up — connector-keying and retention checks (AI-assisted):** Three editable native KiCad candidates independently pass ERC, DRC, connectivity, and parity; 851 baseline pin assignments match. [Archive and calculations](../electronics/CONNECTOR_KEYING_REVISION.md) preserve the actual digital evidence. Revised field return stitching and original copper isolation corridor; physical fit and wiring qualification remain open. J3 has 40 clear rib-fork candidates; J4 fork variants and direct wrist gear fastening have unresolved mechanical retention issues and need alternative designs. Original Onshape unchanged. Owner time: not added (AI-assisted).
