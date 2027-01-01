@@ -1,0 +1,10 @@
+{
+  "3V3TraceTotalLengthByWidthMm": {
+    "0.25": 6.823319969754467,
+    "0.4": 51.418226340366765
+  },
+  "screenCopperThicknessUm": 35,
+  "screenCopperResistivityOhmM": 1.72e-08,
+  "conservativeEntireTreeResistanceOhm": 0.07658366133013939,
+  "note": "Entire tree resistance as conservative upper bound for any route; not supply qualification, verify actual target transient peak, connector drop, board copper, and thermal."
+}

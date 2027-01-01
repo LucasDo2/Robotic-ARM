@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Arm_ESP_Carrier_RevA.kicad_sch</source>
+    <date>2026-12-31T17:56:54</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Robotic ARM - ESP32-S3 DevKit carrier</title>
+        <company/>
+        <rev>A trial 02</rev>
+        <date/>
+        <source>Arm_ESP_Carrier_RevA.kicad_sch</source>
+        <comment number="1" value="External regulated 3V3 ONLY; no simultaneous USB or 5V; diagnostic inputs not safety-rated."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10uF 10V X7R</value>
+      <footprint>Capacitor_SMD:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="C_0805" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a7fbd43-c5c9-4580-8c63-a2a9e61a6bff</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f07e474d-2723-4369-8c0c-ccf89f35fc63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>ESP32-S3 DevKitC-1 V1.1 J1 socket</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="DevKit_J1" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb246b8d-e039-45eb-9085-4bf037da81e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>ESP32-S3 DevKitC-1 V1.1 J3 socket</value>
+      <footprint>Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinSocket_2.54mm:PinSocket_1x22_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="DevKit_J3" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>181144e8-6c49-4ae3-afca-7949b3f3b54f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>AXIS 1 to command board MCU input</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eb0bf046-177c-4668-8089-592840383cdf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>AXIS 2 to command board MCU input</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6f8f6fac-f2d7-4001-b3cb-5d9cd5b3165c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J103">
+      <value>AXIS 3 to command board MCU input</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cde5866a-5370-4f4a-b56b-f3248a234191</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J104">
+      <value>AXIS 4 to command board MCU input</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5903f4bc-f6f0-4698-955e-cbca4417faa8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J105">
+      <value>AXIS 5 to command board MCU input</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c9c8a9b-d317-4f59-b979-c6278feb80ba</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J106">
+      <value>AXIS 6 to command board MCU input</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f1433ffd-9b96-4e51-9404-ca1db2f7109e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J301">
+      <value>External regulated 3V3 only</value>
+      <footprint>Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_3" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3b00efb6-1e32-4f58-b3f4-a47fd555a4ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J302">
+      <value>Field feedback I2C 3V3 only</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>18ca2f32-e65a-41c5-bed7-0ee1049a8df7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J303">
+      <value>Conditioned diagnostic inputs only</value>
+      <footprint>Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmCarrier" part="JST_XH_6" description=""/>
+      <property name="Sheetname" value="Arm_ESP_Carrier_RevA"/>
+      <property name="Sheetfile" value="Arm_ESP_Carrier_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2a6fa0a0-748e-4d07-ab19-bb2c021a723c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ArmCarrier" part="C_0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCarrier" part="C_0805">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_0805</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCarrier" part="DevKit_J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DevKit_J1</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="3V3" type="passive"/>
+        <pin num="2" name="3V3" type="passive"/>
+        <pin num="3" name="RST" type="passive"/>
+        <pin num="4" name="GPIO4" type="passive"/>
+        <pin num="5" name="GPIO5" type="passive"/>
+        <pin num="6" name="GPIO6" type="passive"/>
+        <pin num="7" name="GPIO7" type="passive"/>
+        <pin num="8" name="GPIO15" type="passive"/>
+        <pin num="9" name="GPIO16" type="passive"/>
+        <pin num="10" name="GPIO17" type="passive"/>
+        <pin num="11" name="GPIO18" type="passive"/>
+        <pin num="12" name="GPIO8" type="passive"/>
+        <pin num="13" name="GPIO3" type="passive"/>
+        <pin num="14" name="GPIO46" type="passive"/>
+        <pin num="15" name="GPIO9" type="passive"/>
+        <pin num="16" name="GPIO10" type="passive"/>
+        <pin num="17" name="GPIO11" type="passive"/>
+        <pin num="18" name="GPIO12" type="passive"/>
+        <pin num="19" name="GPIO13" type="passive"/>
+        <pin num="20" name="GPIO14" type="passive"/>
+        <pin num="21" name="5V" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCarrier" part="DevKit_J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">DevKit_J3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="TX" type="passive"/>
+        <pin num="3" name="RX" type="passive"/>
+        <pin num="4" name="GPIO1" type="passive"/>
+        <pin num="5" name="GPIO2" type="passive"/>
+        <pin num="6" name="GPIO42" type="passive"/>
+        <pin num="7" name="GPIO41" type="passive"/>
+        <pin num="8" name="GPIO40" type="passive"/>
+        <pin num="9" name="GPIO39" type="passive"/>
+        <pin num="10" name="GPIO38" type="passive"/>
+        <pin num="11" name="GPIO37" type="passive"/>
+        <pin num="12" name="GPIO36" type="passive"/>
+        <pin num="13" name="GPIO35" type="passive"/>
+        <pin num="14" name="GPIO0" type="passive"/>
+        <pin num="15" name="GPIO45" type="passive"/>
+        <pin num="16" name="GPIO48" type="passive"/>
+        <pin num="17" name="GPIO47" type="passive"/>
+        <pin num="18" name="GPIO21" type="passive"/>
+        <pin num="19" name="GPIO20" type="passive"/>
+        <pin num="20" name="GPIO19" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+        <pin num="22" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCarrier" part="JST_XH_3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCarrier" part="JST_XH_4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmCarrier" part="JST_XH_6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_6</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+        <pin num="5" name="PIN5" type="passive"/>
+        <pin num="6" name="PIN6" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ArmCarrier">
+      <uri>${KIPRJMOD}/ArmCarrier.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/3V3_EXTERNAL_ONLY" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="3V3_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="3V3_2" pintype="passive"/>
+      <node ref="J301" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J302" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="2" name="/DIAG_GPIO1" class="Default">
+      <node ref="J3" pin="4" pinfunction="GPIO1_4" pintype="passive"/>
+      <node ref="J303" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/DIAG_GPIO2" class="Default">
+      <node ref="J3" pin="5" pinfunction="GPIO2_5" pintype="passive"/>
+      <node ref="J303" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+    </net>
+    <net code="4" name="/DIAG_GPIO18" class="Default">
+      <node ref="J1" pin="11" pinfunction="GPIO18_11" pintype="passive"/>
+      <node ref="J303" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="5" name="/DIAG_GPIO21" class="Default">
+      <node ref="J3" pin="18" pinfunction="GPIO21_18" pintype="passive"/>
+      <node ref="J303" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+    </net>
+    <net code="6" name="/FIELD_SCL" class="Default">
+      <node ref="J1" pin="10" pinfunction="GPIO17_10" pintype="passive"/>
+      <node ref="J302" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+    </net>
+    <net code="7" name="/FIELD_SDA" class="Default">
+      <node ref="J1" pin="9" pinfunction="GPIO16_9" pintype="passive"/>
+      <node ref="J302" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="8" name="/GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J1" pin="22" pinfunction="GND_22" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J101" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J102" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J103" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J103" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J104" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J104" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J105" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J105" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J106" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J106" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J3" pin="21" pinfunction="GND_21" pintype="passive"/>
+      <node ref="J3" pin="22" pinfunction="GND_22" pintype="passive"/>
+      <node ref="J301" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J301" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="J302" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="J303" pin="5" pinfunction="PIN5_5" pintype="passive"/>
+      <node ref="J303" pin="6" pinfunction="PIN6_6" pintype="passive"/>
+    </net>
+    <net code="9" name="/J1_DIR_CMD" class="Default">
+      <node ref="J1" pin="5" pinfunction="GPIO5_5" pintype="passive"/>
+      <node ref="J101" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="10" name="/J1_STEP_CMD" class="Default">
+      <node ref="J1" pin="4" pinfunction="GPIO4_4" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/J2_DIR_CMD" class="Default">
+      <node ref="J1" pin="7" pinfunction="GPIO7_7" pintype="passive"/>
+      <node ref="J102" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="12" name="/J2_STEP_CMD" class="Default">
+      <node ref="J1" pin="6" pinfunction="GPIO6_6" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="13" name="/J3_DIR_CMD" class="Default">
+      <node ref="J1" pin="15" pinfunction="GPIO9_15" pintype="passive"/>
+      <node ref="J103" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="14" name="/J3_STEP_CMD" class="Default">
+      <node ref="J1" pin="12" pinfunction="GPIO8_12" pintype="passive"/>
+      <node ref="J103" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="/J4_DIR_CMD" class="Default">
+      <node ref="J1" pin="17" pinfunction="GPIO11_17" pintype="passive"/>
+      <node ref="J104" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="16" name="/J4_STEP_CMD" class="Default">
+      <node ref="J1" pin="16" pinfunction="GPIO10_16" pintype="passive"/>
+      <node ref="J104" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="/J5_DIR_CMD" class="Default">
+      <node ref="J1" pin="19" pinfunction="GPIO13_19" pintype="passive"/>
+      <node ref="J105" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="18" name="/J5_STEP_CMD" class="Default">
+      <node ref="J1" pin="18" pinfunction="GPIO12_18" pintype="passive"/>
+      <node ref="J105" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="/J6_DIR_CMD" class="Default">
+      <node ref="J1" pin="8" pinfunction="GPIO15_8" pintype="passive"/>
+      <node ref="J106" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+    </net>
+    <net code="20" name="/J6_STEP_CMD" class="Default">
+      <node ref="J1" pin="20" pinfunction="GPIO14_20" pintype="passive"/>
+      <node ref="J106" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="unconnected-(J1-5V-Pad21)" class="Default">
+      <node ref="J1" pin="21" pinfunction="5V_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="22" name="unconnected-(J1-GPIO3-Pad13)" class="Default">
+      <node ref="J1" pin="13" pinfunction="GPIO3_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="23" name="unconnected-(J1-GPIO46-Pad14)" class="Default">
+      <node ref="J1" pin="14" pinfunction="GPIO46_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="24" name="unconnected-(J1-RST-Pad3)" class="Default">
+      <node ref="J1" pin="3" pinfunction="RST_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(J3-GPIO0-Pad14)" class="Default">
+      <node ref="J3" pin="14" pinfunction="GPIO0_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(J3-GPIO19-Pad20)" class="Default">
+      <node ref="J3" pin="20" pinfunction="GPIO19_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(J3-GPIO20-Pad19)" class="Default">
+      <node ref="J3" pin="19" pinfunction="GPIO20_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(J3-GPIO35-Pad13)" class="Default">
+      <node ref="J3" pin="13" pinfunction="GPIO35_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(J3-GPIO36-Pad12)" class="Default">
+      <node ref="J3" pin="12" pinfunction="GPIO36_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(J3-GPIO37-Pad11)" class="Default">
+      <node ref="J3" pin="11" pinfunction="GPIO37_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(J3-GPIO38-Pad10)" class="Default">
+      <node ref="J3" pin="10" pinfunction="GPIO38_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(J3-GPIO39-Pad9)" class="Default">
+      <node ref="J3" pin="9" pinfunction="GPIO39_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(J3-GPIO40-Pad8)" class="Default">
+      <node ref="J3" pin="8" pinfunction="GPIO40_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="34" name="unconnected-(J3-GPIO41-Pad7)" class="Default">
+      <node ref="J3" pin="7" pinfunction="GPIO41_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="35" name="unconnected-(J3-GPIO42-Pad6)" class="Default">
+      <node ref="J3" pin="6" pinfunction="GPIO42_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="36" name="unconnected-(J3-GPIO45-Pad15)" class="Default">
+      <node ref="J3" pin="15" pinfunction="GPIO45_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(J3-GPIO47-Pad17)" class="Default">
+      <node ref="J3" pin="17" pinfunction="GPIO47_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(J3-GPIO48-Pad16)" class="Default">
+      <node ref="J3" pin="16" pinfunction="GPIO48_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(J3-RX-Pad3)" class="Default">
+      <node ref="J3" pin="3" pinfunction="RX_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J3-TX-Pad2)" class="Default">
+      <node ref="J3" pin="2" pinfunction="TX_2" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

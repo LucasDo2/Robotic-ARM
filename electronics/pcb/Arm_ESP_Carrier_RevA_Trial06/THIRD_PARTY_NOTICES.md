@@ -1,0 +1,3 @@
+# Third-party notices
+
+Pinned KiCad library footprints are attributed to the KiCad library contributors under Creative Commons Attribution-ShareAlike 4.0 International with the KiCad library exception. See https://www.kicad.org/libraries/license/ and https://gitlab.com/kicad/libraries/kicad-footprints . One capacitor footprint description and matching embedded board instance had an unverified spreadsheet URL removed from this review copy; actual pads and geometry remain unchanged. Espressif board dimensions and pin names were taken from its official DevKitC-1 v1.1 documentation linked in the engineering note; no vendor CAD or proprietary model is redistributed. Supplier references do not imply endorsement.

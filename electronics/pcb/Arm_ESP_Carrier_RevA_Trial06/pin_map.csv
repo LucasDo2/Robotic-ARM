@@ -1,0 +1,86 @@
+Ref,Pin,Net,PinName,Value
+J1,1,3V3_EXTERNAL_ONLY,3V3,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,2,3V3_EXTERNAL_ONLY,3V3,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,3,NC,RST,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,4,J1_STEP_CMD,GPIO4,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,5,J1_DIR_CMD,GPIO5,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,6,J2_STEP_CMD,GPIO6,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,7,J2_DIR_CMD,GPIO7,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,8,J6_DIR_CMD,GPIO15,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,9,FIELD_SDA,GPIO16,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,10,FIELD_SCL,GPIO17,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,11,DIAG_GPIO18,GPIO18,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,12,J3_STEP_CMD,GPIO8,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,13,NC,GPIO3,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,14,NC,GPIO46,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,15,J3_DIR_CMD,GPIO9,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,16,J4_STEP_CMD,GPIO10,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,17,J4_DIR_CMD,GPIO11,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,18,J5_STEP_CMD,GPIO12,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,19,J5_DIR_CMD,GPIO13,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,20,J6_STEP_CMD,GPIO14,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,21,NC,5V,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J1,22,GND,GND,ESP32-S3 DevKitC-1 V1.1 J1 socket
+J3,1,GND,GND,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,2,NC,TX,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,3,NC,RX,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,4,DIAG_GPIO1,GPIO1,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,5,DIAG_GPIO2,GPIO2,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,6,NC,GPIO42,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,7,NC,GPIO41,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,8,NC,GPIO40,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,9,NC,GPIO39,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,10,NC,GPIO38,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,11,NC,GPIO37,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,12,NC,GPIO36,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,13,NC,GPIO35,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,14,NC,GPIO0,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,15,NC,GPIO45,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,16,NC,GPIO48,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,17,NC,GPIO47,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,18,DIAG_GPIO21,GPIO21,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,19,NC,GPIO20,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,20,NC,GPIO19,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,21,GND,GND,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J3,22,GND,GND,ESP32-S3 DevKitC-1 V1.1 J3 socket
+J101,1,J1_STEP_CMD,PIN1,AXIS 1 to command board MCU input
+J101,2,GND,PIN2,AXIS 1 to command board MCU input
+J101,3,J1_DIR_CMD,PIN3,AXIS 1 to command board MCU input
+J101,4,GND,PIN4,AXIS 1 to command board MCU input
+J102,1,J2_STEP_CMD,PIN1,AXIS 2 to command board MCU input
+J102,2,GND,PIN2,AXIS 2 to command board MCU input
+J102,3,J2_DIR_CMD,PIN3,AXIS 2 to command board MCU input
+J102,4,GND,PIN4,AXIS 2 to command board MCU input
+J103,1,J3_STEP_CMD,PIN1,AXIS 3 to command board MCU input
+J103,2,GND,PIN2,AXIS 3 to command board MCU input
+J103,3,J3_DIR_CMD,PIN3,AXIS 3 to command board MCU input
+J103,4,GND,PIN4,AXIS 3 to command board MCU input
+J104,1,J4_STEP_CMD,PIN1,AXIS 4 to command board MCU input
+J104,2,GND,PIN2,AXIS 4 to command board MCU input
+J104,3,J4_DIR_CMD,PIN3,AXIS 4 to command board MCU input
+J104,4,GND,PIN4,AXIS 4 to command board MCU input
+J105,1,J5_STEP_CMD,PIN1,AXIS 5 to command board MCU input
+J105,2,GND,PIN2,AXIS 5 to command board MCU input
+J105,3,J5_DIR_CMD,PIN3,AXIS 5 to command board MCU input
+J105,4,GND,PIN4,AXIS 5 to command board MCU input
+J106,1,J6_STEP_CMD,PIN1,AXIS 6 to command board MCU input
+J106,2,GND,PIN2,AXIS 6 to command board MCU input
+J106,3,J6_DIR_CMD,PIN3,AXIS 6 to command board MCU input
+J106,4,GND,PIN4,AXIS 6 to command board MCU input
+J301,1,3V3_EXTERNAL_ONLY,PIN1,External regulated 3V3 only
+J301,2,GND,PIN2,External regulated 3V3 only
+J301,3,GND,PIN3,External regulated 3V3 only
+J302,1,3V3_EXTERNAL_ONLY,PIN1,Field feedback I2C 3V3 only
+J302,2,GND,PIN2,Field feedback I2C 3V3 only
+J302,3,FIELD_SDA,PIN3,Field feedback I2C 3V3 only
+J302,4,FIELD_SCL,PIN4,Field feedback I2C 3V3 only
+J303,1,DIAG_GPIO1,PIN1,Conditioned diagnostic inputs only
+J303,2,DIAG_GPIO2,PIN2,Conditioned diagnostic inputs only
+J303,3,DIAG_GPIO18,PIN3,Conditioned diagnostic inputs only
+J303,4,DIAG_GPIO21,PIN4,Conditioned diagnostic inputs only
+J303,5,GND,PIN5,Conditioned diagnostic inputs only
+J303,6,GND,PIN6,Conditioned diagnostic inputs only
+C1,1,3V3_EXTERNAL_ONLY,1,10uF 10V X7R
+C1,2,GND,2,10uF 10V X7R
+C2,1,3V3_EXTERNAL_ONLY,1,100nF 16V X7R
+C2,2,GND,2,100nF 16V X7R
