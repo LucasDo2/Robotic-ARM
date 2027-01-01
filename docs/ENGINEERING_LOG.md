@@ -75,3 +75,18 @@ Independent manufacturer and datasheet review found that the existing SM712 TVS 
 - [Cabinet Trial13 source](../electronics/pcb/Arm_Cabinet_Angle_Link_RevA_Trial13/): 119 electrical components, 388 matching pins and 8,192 static logic cases, 368 prior pad geometries preserved, 12 deliberate PHY net splits and 24 new pads. Selected 37 wider 5V segments after rejecting conflicting copper widths. At modeled six 100mA loads, worst forward trace-only drop is 109.87mV at 20°C versus 129.18mV before widening. No energized result.
 
 The local enclosure packaging checkpoint reopens with 734 valid solids; the twelve new body envelopes and actual routed substrate have zero interference among 38 tested changed candidate pairs. A 448.8mm fixed cable-envelope candidate was screened for physical and plug withdrawal clearances; actual cable, individual pin fanouts, service/retention and vendor enclosure geometry remain open. The final arm's official Onshape export is still pending; no current offline mechanical STEP is published here as the final design. All three updated KiCad public-review copies independently passed native ERC, DRC, connectivity and schematic parity checks. The revised component subtotal of $87.55 is from earlier procurement snapshots, excluding fabrication and the remaining project costs. No user build hours or physical test results are inferred for this entry.
+
+### Native board views and preliminary purchase comparison
+
+These are native KiCad exports from the reviewed sources, showing copper, silkscreen and board outline; the bottom views are mirrored for service-side orientation. They are design evidence rather than Gerbers or a manufacturing release.
+
+![Trial09 angle node top](../electronics/pcb/Arm_Angle_Node_RevA_Trial09/Arm_Angle_Node_RevA_Top_Trial09.svg)
+[Angle node underside](../electronics/pcb/Arm_Angle_Node_RevA_Trial09/Arm_Angle_Node_RevA_Bottom_Trial09.svg)
+
+![Trial12 ESP carrier top](../electronics/pcb/Arm_ESP_Carrier_RevA_Trial12/Arm_ESP_Carrier_RevA_Top_Trial12.svg)
+[Carrier underside](../electronics/pcb/Arm_ESP_Carrier_RevA_Trial12/Arm_ESP_Carrier_RevA_Bottom_Trial12.svg)
+
+![Trial13 cabinet diagnostic PCB top](../electronics/pcb/Arm_Cabinet_Angle_Link_RevA_Trial13/Arm_Cabinet_Angle_Link_RevA_Top_Trial13.svg)
+[Cabinet underside](../electronics/pcb/Arm_Cabinet_Angle_Link_RevA_Trial13/Arm_Cabinet_Angle_Link_RevA_Bottom_Trial13.svg)
+
+Independent pricing research: the $87.55 component subtotal was recalculated across 36 rows. The published [PCBWay prototype offer](https://www.pcbway.com/pcb_prototype/2_Layer_pcb/100x100mm.html) and [JLCPCB prototype offer](https://jlcpcb.com/ads/pcb-prototype) cover node-size boards but not the 112 × 76 mm cabinet. [OSH Park two-layer service](https://docs.oshpark.com/services/two-layer/) area pricing gives approximately $84.96 for six node and three cabinet boards; not a delivered quote. PCBWay's separate [150 × 100 mm example](https://www.pcbway.com/pcb_prototype/2_Layer_pcb/150x100mm.html) is $41 and is a benchmark only, not the actual Trial13 quote. Retain 1 oz copper. The low-cost [Monoprice 3 ft Cat5e candidate](https://www.monoprice.com/product/index?p_id=2132) has four stranded 24 AWG pairs, jacket compatible with the stationary reserve, but nominal insulated-wire diameter tolerance extends below the JST crimp minimum; reject it for production until actual compatibility and pull/strain relief, termination and I²C waveform are qualified. Stationary only, never a moving-joint cable. No ordering or qualification took place. This leaves the complete $315 gross target unresolved; existing owned bearings, shafts, belts, gears and pulleys remain replacement-cost entries, with net cash calculated separately.
