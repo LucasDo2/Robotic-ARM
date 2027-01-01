@@ -66,3 +66,6 @@ The 12 remaining headers/38 positions are explicitly assigned **status, not fict
 
 
 **Installed joint identity must be verified independently.** [Proposed six-axis acceptance matrix](../firmware/axis-identity-host/matrix.csv) and [host-only negative-swap checks](../firmware/axis-identity-host/VALIDATION.md) preserve design channel, driver/motor candidate, switch roles and angle-node IDs, but require independently observed physical sites before acceptance. A detached continuity check or correct node ID alone cannot detect coordinated joint interchange. Physical verification remains zero of six.
+
+
+**Protected source concept — January 1:** [12 provisional low-voltage source endpoint assignments](Power_Source_Candidate.csv) and [current/rail rationale](POWER_SOURCE_CANDIDATE.md) use the existing cabinet's HDR field and logic envelopes plus a candidate 5-to-3.3 V converter. Remaining 26 permit/diagnostic/service reservations retain explicit unassigned status; all supply protection, exact remote terminals, physical wiring and commissioning are still unqualified. No claim of complete harness or released power circuit.
