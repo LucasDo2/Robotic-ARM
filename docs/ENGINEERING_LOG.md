@@ -370,3 +370,19 @@ The Trial107 check was exported locally as a separate named neutral STEP checkpo
 The actual native CAD visualization was generated from that independently reopened model, all 977 named occurrences meshed with 1,071,640 triangles. One inherited source face (original body 21) was missing in the visual triangulation, although its exact solid was valid. The preview omits the separate stationary electronics cabinet from this mechanical checkpoint and shows actual new J5/J6 and other feedback packaging, not a fabricated or energized arm. Positive mounting/retention, wiring, full joint travel, structural/material strength, and physical qualification remain open.
 
 ![Actual 977-component neutral mechanical CAD checkpoint](images/Arm_Integrated_Neutral_Trial109.jpg)
+
+### Base output-pin upper closure and removable tool approach — Trial111
+
+Six matched candidate layouts were modeled in their actual native original-source context with their corresponding corrected base disc sets. Each layout includes six stepped pins, six lower and six upper floating sleeve envelopes, and six upper washer/nut pairs (30 individually valid parts), plus pre-platform thin-wall tool approach checks. The main pin radius is 3.00 mm, sleeve bore radius 3.05 mm (0.05 mm nominal radial float), and the upper pin transition was moved 0.10 mm below the measured throat transition to Z71.28912 mm. The upper neck ends at Z73.95912 mm, with a nominal R1.50 mm M3 stem to Z78.78912 mm. The R3.5 mm washer at the counterbore ledge and nominal AF5.5 mm hex nut supply the removable top capture concept. This is fastener envelope geometry, **not modeled actual threads, material strength or a torque specification**. Upper tool service is conditional before platform installation.
+
+| Paired sleeve radius / actual window radius (mm) | Neck radius (mm) | Exact nearby-part and service comparisons | Positive / unresolved |
+|---|---|---:|---:|
+| 5.00 / 6.75 (current neutral checkpoint) | 2.35 | 196 | 0 / 0 |
+| 5.00 / 6.75 | 2.40 | 196 | 0 / 0 |
+| 4.75 / 6.50 (balanced optional alternative) | 2.35 | 196 | 0 / 0 |
+| 4.75 / 6.50 | 2.40 | 196 | 0 / 0 |
+| 4.50 / 6.25 | 2.35 | 194 | 0 / 0 |
+| 4.50 / 6.25 | 2.40 | 194 | 0 / 0 |
+| **Total** | | **1,172** | **0 / 0** |
+
+The nominal upper-neck radial allowance inside the measured R2.4765 mm throat is 0.1265 mm at R2.35 or 0.0765 mm at R2.40 before manufacturing variation. Both necks passed the static clearance screen. The lower main pins start at Z47.844 mm, nominally 0.20 mm above the original blind floor; **this does not yet prove positive lower axial capture or true source socket engagement**. Measure actual socket floor thickness, underside accessibility, thread engagement, service order, torque and load transfer, fatigue, thermal and tolerance constraints before deciding. All six 30-component variants are saved separately, including the balanced narrower matched set; none has replaced the 977-part reference pending actual lower closure, motion and structural review. The original CAD remains unchanged.
