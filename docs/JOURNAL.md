@@ -142,3 +142,11 @@ Merged the independently screened shoulder, elbow, J4, matched-wrist and indexed
 ## 1 January 2027 — AI-assisted optical feedback host reference
 
 Developed a separate [host-only A/B/index optical acquisition reference](../firmware/optical-encoder-host-reference/) for a proposed 48-cycle, 192-count incremental reader. Independent host execution passed all 12 tests, including 20,000 simulated reversal/hold samples and explicit loss, malformed transition, index, startup, stale and rollover cases. Position is withheld until the simulated independently qualified reference event; optical health is explicitly versioned separately from the existing AS5600 magnetic protocol. This reference is not deployed firmware, not motor authority, and its assumed conditioned index timing and actual reader electronics still require validation. Owner time: not added (AI-assisted entry).
+
+## 1 January 2027 — AI-assisted J6 optical reader mount
+
+![Actual local J6 optical band and carrier](images/J6_Optical_Reader_Front.jpg)
+
+![Actual local J6 optical reader bracket, reverse view](images/J6_Optical_Reader_Rear.jpg)
+
+A radial optical feedback candidate avoids occupying the wrist's axial output. The first exported location was incorrect and genuinely interfered with a retained motor, so it was rejected. The corrected separate prototype independently reopened as 12 valid named solids in the actual wrist coordinate system and passed 107 exact nominal comparisons against the integrated neutral arm and within the module. Positive attachment to the original carrier, optical contrast, electronics, index reachability, full motion and physical validation remain open. [Engineering log section 27](ENGINEERING_LOG.md#27-j6-radial-optical-feedback-mount-2027-01-01-ai-assisted-digital-development). Owner time: not added (AI-assisted entry).
