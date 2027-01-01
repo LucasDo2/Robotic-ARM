@@ -1,0 +1,26 @@
+avr-g++.exe (GCC) 7.3.0
+Copyright (C) 2017 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Build 0 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1656	      0	     50	   1706	    6aa	check.elf
+Build 1 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1776	      0	     50	   1826	    722	check.elf
+Build 2 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1776	      0	     50	   1826	    722	check.elf
+Build 3 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1776	      0	     50	   1826	    722	check.elf
+Build 4 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1776	      0	     50	   1826	    722	check.elf
+Build 5 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1776	      0	     50	   1826	    722	check.elf
+Build 6 (0 = silent, 1..6 = opt-in joint)
+   text	   data	    bss	    dec	    hex	filename
+   1776	      0	     50	   1826	    722	check.elf

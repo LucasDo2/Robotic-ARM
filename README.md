@@ -49,6 +49,10 @@ The latest editable electronics candidates use independent six-channel angle fee
 
 The [updated diagnostic prototype component and mating-hardware BOM](electronics/pcb/Arm_Cabinet_Angle_Link_RevA_Trial13/Combined_Trial13_Trial09_Carrier_Additions_BOM.csv) is **$87.55** from the prior supplier price snapshots, including six nodes, one cabinet diagnostic board, added carrier connector, and candidate magnets. It excludes bare-board fabrication, the remainder of the carrier and arm, wiring, enclosure, assembly, shipping and taxes; it is not a $315 complete-arm solution or a current vendor quote. No purchase or hardware release was made.
 
+## Diagnostic firmware prototype
+
+The [editable diagnostic angle node](firmware/angle-telemetry-prototype/attiny1604/) and [portable host protocol candidate](firmware/angle-telemetry-prototype/host_protocol/) are development sources, not actuator firmware. All seven exact-device AVR configurations compile/link; mock and independent Python protocol tests pass. Transmission is disabled by default. The C++17 host test suite and hardware timing/behavior remain unverified. See [engineering log section 16](docs/ENGINEERING_LOG.md#16-calibrated-diagnostic-telemetry-candidate-and-exact-mechanical-fit-screen-2026-12-31-ai-assisted-digital-development) for test scope and open mechanical clearance work.
+
 ## Validation status
 
 Original visible assembly: 91 STEP product records, 394 assembly usage relationships, and 541 solids in the independent import. Seven imported leaf occurrences were flagged; translator findings require investigation.

@@ -1,0 +1,8 @@
+PASS silent, 3825 corruptions, truncation, resealed invalid fields, gap, errors, busy/late
+WIRE A5010206341201000000BC0A13EA04
+WIRE A5010206341201000000BC0A03DB16
+WIRE A5010206341202000000BC0A0359CE
+WIRE A50102063412EFCDAB89BC0A031724
+PASS golden frame, repeated poll, magnet combinations, range, rollover, reset
+PASS I2C stall at all six stages, retry, bus error, lines held, timer wrap
+PASS power interruption, stalled DRE and TXC, guard and hold
