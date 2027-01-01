@@ -318,3 +318,21 @@ Independent bearing review confirms a possible FR6-2RS family, but the [AST manu
 | Distal drive 46 | Original phase | None identified in exact static audit | 14 | 0 / 0 |
 
 Each disc additionally has eleven corresponding roller comparisons clear (44 separate comparisons, 56 final near-neighbor comparisons total). In the exterior-only impacted discs, the finest independent mesh relative volume difference is under 0.000096 mm³, with complete triangulation and retained aperture checks. Neither the phase alternatives nor the remaining six reference-disc bearing interfaces are automatically accepted based on these four results. Stage-local input/profile and relative aperture/pin checks will be separate from actual nonperiodic shoulder, elbow, wrist and downstream travel. The original remains intact.
+
+### All twelve conditional static reducer candidates — Trial105C
+
+Eight formerly unresolved source reconstructions were rerun with a native solid set-difference proof. All eight reconstructed blanks are valid and source-minus-blank contains no outside solids, with exactly seven resulting original interior voids each. The earlier source/common default volume discrepancies on those eight range from 13.3652 to 20.8441 mm³; they are preserved as integration uncertainty, not used to suppress interference. Four independently passing Trial105B candidates retain their original evidence. The six phase-corrected profiles preserve all 42 original void-containment comparisons, and the ten localized bearing relief cuts preserve all 60 output-window separation comparisons. Both signs of the base phase pilot had nearly identical triangulated relative volume; the chosen all-stage correction is consistently the −18° exterior transform about each verified world eccentric center, not a rotation of the entire disc or its interior apertures. Finest phase mesh volume difference is ≤0.00009591 mm³, with full face coverage. The default and adaptive absolute integrals still disagree, so mass/material release remains open.
+
+| Stage | Source pair (phase-corrected / reference) | Flange-seat relief bearing IDs (respectively) | Final full-neighbor comparisons | Separate roller comparisons | Positive / unresolved |
+|---|---|---|---:|---:|---:|
+| Base | 184 / 171 | 85 / 61 | 29 | 22 | 0 / 0 |
+| Shoulder output | 240 / 270 | 281 / 218 | 29 | 22 | 0 / 0 |
+| Shoulder input | 344 / 343 | 293 / 335 | 51 | 22 | 0 / 0 |
+| Elbow input | 407 / 487 | 476 / 434 | 29 | 22 | 0 / 0 |
+| Elbow output | 415 / 489 | 406 / 411 | 29 | 22 | 0 / 0 |
+| Distal drive | 10 / 46 | No positive flange overlap identified | 27 | 22 | 0 / 0 |
+| **Total** | **12** | **10 localized seat corrections** | **194** | **132** | **0 / 0** |
+
+The unmodified originals had 42 positive roller intersections and ten positive flange-seat intersections in these source-disc screens. The ten proposed pocket reliefs use +0.05 mm radial and axial allowances to the localized actual flange overlap. Relative mesh material removal is approximately 16.25–16.30 mm³ per affected disc. These are individual static checks against retained source geometry; the twelve candidate BREP solids have been saved separately and require independent reopen/combined assembly comparisons. Native ligament and sampled stage-local profile/roller and pin/window relative-orbit tests are now running for the base. Real downstream travel, ratio/coupling, bearing fit, retention, fatigue, tolerance, motor and physical qualification remain distinct. No disc is approved for manufacture. The original Onshape model and source exports are intact.
+
+![Individual neutral reducer validation comparison](images/All_Stage_Cycloidal_Static_Audit.svg)
