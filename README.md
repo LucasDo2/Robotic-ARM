@@ -6,9 +6,9 @@ A modular six-degree-of-freedom robotic arm designed by [Lucas Do](https://githu
 
 [Original B1 Onshape CAD (historical; access may be restricted)](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255) | [Original project journal](https://forge.hackclub.com/projects/1393) | [Engineering log](docs/ENGINEERING_LOG.md)
 
-![Actual 977-component neutral mechanical CAD checkpoint](docs/images/Arm_Integrated_Neutral_Trial109.jpg)
+![Actual 1,028-occurrence offline neutral CAD checkpoint](docs/images/Arm_Integrated_Neutral_Trial120.jpg)
 
-*Actual independently reopened Trial109 neutral CAD rendering, not a physical build. All 977 named solids reimported valid and 463 new/replaced interference comparisons repeated clear. [Earlier actual stationary electronics enclosure visualization](docs/images/Integrated_Trial08_cover.png) remains available; full motion, cable routing, positive retention and material/strength verification remain open. Final official Onshape export is still pending.*
+*Actual independently reopened Trial120 neutral CAD rendering, not a physical build. All 1,028 named single solids reimported valid; 269 unique repeated near-pairs and 24 fixture comparisons clear. Five other reducer stages passed 2,210 sampled ideal local comparisons. [Earlier 977-occurrence view](docs/images/Arm_Integrated_Neutral_Trial109.jpg) and [stationary electronics enclosure visualization](docs/images/Integrated_Trial08_cover.png) remain available. Coupled motion, cable routing, retention, strength and physical validation remain open. No incorporation into original Onshape; eventual verified export must use a separate assembly copy.*
 
 ## Mechanical architecture
 

@@ -190,3 +190,8 @@ The separate local neutral assembly independently reopened with 977 valid named 
 
 
 **Follow-up — five reducer motion screens and supply review (AI-assisted):** Each remaining stage passed 13 sampled ideal local input angles, 2,210 exact clearance comparisons total. Verified actual roller solids and prospective sleeve envelopes separately. Full coupled movement, carrier retention and load tests remain open. A separate power review caught the identical mating connectors on 5 V and 24 V inlets; these must be physically distinguished before release. Integrated-motor alternatives were compared but not selected. Owner time: not added (AI-assisted).
+
+
+![Actual Trial120 neutral CAD model; offline](images/Arm_Integrated_Neutral_Trial120.jpg)
+
+The 1,028-occurrence CAD view above is rendered directly from the independently reopened offline STEP. It is not a photograph or final Onshape export. One inherited face did not tessellate for rendering; the exact underlying solid passed validity checks.
