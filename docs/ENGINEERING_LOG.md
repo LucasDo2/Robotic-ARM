@@ -280,3 +280,20 @@ Constructed an exterior blank using the original planar outer wire and its measu
 ![Exact neutral upper disc and roller intersection comparison](images/J1_Cycloidal_Phase_Intersections.svg)
 
 Independent source metadata identifies 355 control points and ten radial control-point maxima in three representative shoulder/elbow cubic perimeter splines; the preliminary inventory identifies twelve disc solids and 66 roller candidates arranged in six groups of eleven, including two modules each for shoulder and elbow. This supports a possible nominal 100:1 for each two-stage chain if each fixed-ring module provides 10:1, rather than interpreting the shoulder's single module label alone. It does not confirm interstage connections, total reduction, output sign, force transfer or motion. The original elbow README figure of approximately 80:1 remains to be reconciled. The gravity sensitivity in section 29 therefore remains conditional, not a motor or payload rating.
+
+### Six-stage native disc audit
+
+Trial103 independently checked twelve actual source cycloidal discs against their own eleven real peripheral rollers, selected by exact geometric volume and axial/radial station. This is 132 native solid comparisons, 42 positive and 90 clear, zero unresolved. One original disc per stage exhibits the same seven-roller interference signature, with maximum ~67.1432 mm³ and per-disc pair-intersection sum ~264.3686 mm³. The following source indices refer to the zero-based repaired local assembly occurrence inventory, not Onshape tab indices.
+
+| Stage | Clear reference disc | Interfering disc | Positive roller pairs |
+|---|---:|---:|---:|
+| Base | 171 | 184 | 7/11 |
+| Shoulder output | 270 | 240 | 7/11 |
+| Shoulder input | 343 | 344 | 7/11 |
+| Elbow input | 487 | 407 | 7/11 |
+| Elbow output | 489 | 415 | 7/11 |
+| Distal drive module | 46 | 10 | 7/11 |
+
+The independent numerical spline study found paired perimeter controls matching after centering on each actual eccentric bore, despite opposite 1.5 mm offsets (3 mm center separation). A common exterior-phase mechanism is thus consistent with the exact intersection signature in every copied module. The proposed repair rotates only the outer profile about each actual central aperture axis and retains the six output apertures and stepped central bore. The base pilot cleared all roller intersections but retained a bearing conflict; actual bearing seating and numerical volume reconciliation are explicitly open. The six-disc native correction screen is being prepared; none is accepted for manufacture or movement at this checkpoint. The owner's original CAD remains unchanged.
+
+This also corroborates that both shoulder and elbow contain two 11-pin cycloidal stages each; nominal 10:1 × 10:1 = 100:1 in a correctly coupled fixed-ring chain is a geometric hypothesis, not a measured total ratio or load rating. Interstage ownership, coupling and motion must be independently verified.
