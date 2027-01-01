@@ -1,0 +1,18 @@
+harness_id,axis_channel,from,from_terminal,to,to_terminal,nominal_domain,status
+ENA-1,J1,DM320T candidate,ENA,K_INH provisional isolated contact,1 NC,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R1,J1,K_INH provisional isolated contact,1 COM,X0 opto-return distribution candidate,1,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-2A,J2,Protected command opto split candidate,5V_OPTO,DM556T V4.0 candidate,ENA+,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-2B,J2,DM556T V4.0 candidate,ENA-,K_INH provisional isolated contact,2 NC,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R2,J2,K_INH provisional isolated contact,2 COM,X0 opto-return distribution candidate,2,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-3,J3,DM320T candidate,ENA,K_INH provisional isolated contact,3 NC,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R3,J3,K_INH provisional isolated contact,3 COM,X0 opto-return distribution candidate,3,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-4,J4,DM320T candidate,ENA,K_INH provisional isolated contact,4 NC,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R4,J4,K_INH provisional isolated contact,4 COM,X0 opto-return distribution candidate,4,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-5,J5,DM320T candidate,ENA,K_INH provisional isolated contact,5 NC,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R5,J5,K_INH provisional isolated contact,5 COM,X0 opto-return distribution candidate,5,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-6,J6,DM320T candidate,ENA,K_INH provisional isolated contact,6 NC,protected 5V opto,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R6,J6,K_INH provisional isolated contact,6 COM,X0 opto-return distribution candidate,6,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ENA-R0,shared,X0 opto-return distribution candidate,common,Protected 5V opto supply,return,opto return,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ALM-2A,J2,Protected diagnostic supply candidate,+24V,DM556T V4.0 candidate,ALM+,protected 24V diagnostic,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ALM-2B,J2,DM556T V4.0 candidate,ALM-,Isolated diagnostic receiver candidate,DI_J2_HEALTH,protected 24V diagnostic,DESIGN_RESERVATION_NOT_IMPLEMENTED
+ALM-2C,J2,Isolated diagnostic receiver candidate,input common,Protected diagnostic supply candidate,return,diagnostic return,DESIGN_RESERVATION_NOT_IMPLEMENTED

@@ -1,0 +1,15 @@
+# Functional driver inhibit and diagnostic review
+
+**AI-assisted design reservation — 2027-01-01. Not a wiring, fabrication, safety or powered-operation release.** The current command PCB only provides 5V_OPTO, PUL_SINK, DIR_SINK per channel. Separate interface reservations avoid pretending that ENA/ALM already exist on the current PCB.
+
+| Candidate drive | Documented interface | Limits |
+|---|---|---|
+| DM320T, five channels | OPTO/ENA, open enable input defaults enabled, no external alarm terminal documented | Published NPN wording is inconsistent; exact delivered revision and input polarity must be independently verified. |
+| DM556T V4.0, shoulder input candidate | ENA+/ENA−, differential inhibit, open input defaults enabled; ALM+/ALM− output | 5 V selector must match the planned interface. Use the more conservative 200 ms enable-to-direction interval; actual revision and timing still need verification. |
+| Older DM556T | No verified ALM terminals in older manual | Do not assume V4.0 behavior from the model name alone. |
+
+Manufacturer references: [DM320T manual](https://files.omc-stepperonline.com/DM320T_user_manual.pdf), [DM556T V4.0 manual](https://files.omc-stepperonline.com/DM556T_V4.0.pdf), [older DM556T manual](https://files.omc-stepperonline.com/DM556T_29370c79.pdf). Both current cited documents specify a maximum rated logic signal current of 16 mA; six additional ENA inputs represent up to 96 mA, and all eighteen PUL/DIR/ENA input reservations up to 288 mA including previously counted inputs, before other loads. This is a theoretical supply-screen value, not measured current.
+
+The [17-row reservation CSV](Driver_Inhibit_Alarm_Reservations.csv) defines possible conductor endpoints only. K_INH is a future individually isolated functional inhibit interface, X0 is a possible opto-return distribution point, and DI_J2_HEALTH is a future separately isolated diagnostic receiver. None is an existing verified PCB component or final harness terminal. Do not repurpose the eighteen field-monitor switch channels or assign GPIO from these placeholders. On the V4.0 candidate the two alarm terminals have nominal low impedance healthy, high impedance under protection, with a manufacturer stated maximum 30 V/100 mA and sinking/sourcing options; do not assume a dry contact or particular internal transistor. Unpowered, disconnected or misconfigured drive states require actual characterization. The five DM320T internal faults remain electrically unobserved.
+
+**An open or broken enable line may enable the drive; this is not fail-safe.** Functional inhibit is not the independent emergency-stop circuit, safe torque off, brake or gravity-holding mechanism. No safety credit is assigned. Do not energize, fabricate or connect based on this planning document. Independent monitored energy interruption, appropriately selected load retention, protective devices, rated conductors, restart prevention, grounding, diagnostic receiver current limits, actual revision and continuity, and guarded physical qualification remain required. No purchasing or powered operation occurred.

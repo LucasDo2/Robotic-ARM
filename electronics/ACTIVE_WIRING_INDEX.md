@@ -38,3 +38,7 @@ No hardware was built, purchased, or energized, and no physical continuity test 
 ## Additional external driver and motor candidate schedule (1 January 2027)
 
 The [external driver and motor review](EXTERNAL_DRIVER_HARNESS_CANDIDATE.md) documents 54 additional prospective conductors in the [candidate CSV](External_Driver_Motor_Wiring_Candidate.csv), separately from the 60 native-board matches. The selected-driver revisions, actual winding/phase orientation, protection branches, ENA/ALM, cable design, independent stop and gravity load retention remain unresolved; no physical continuity or commissioning claim.
+
+## Functional inhibit and shoulder alarm reservations (1 January 2027)
+
+[Provisional functional inhibit/alarm CSV](Driver_Inhibit_Alarm_Reservations.csv): 14 additional functional inhibit/return conductors and 3 candidate shoulder diagnostic conductors. These are **not native-board matches**, and not a wiring release. Total design inventory: 60 native board-to-board matches + 54 prior prospective external conductors + 17 new reservations = **131 partial rows**; the local PUL/DIR/ENA split, proposed interface actuation, independent energy isolation and actual physical harness remain incomplete. See the [engineering note](DRIVER_INHIBIT_ALARM_REVIEW.md) for revision uncertainty, electrical behavior and mandatory safety separation.
