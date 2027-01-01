@@ -1,12 +1,28 @@
-# Main Assemblies
+# Main assemblies and CAD handoff
 
-## ROBOTIC-ARM
-[Opening Onsahpe](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255)
-## Gripper Assembly
-[Opening Onshape](https://cad.onshape.com/documents/a86cb5fa9f9a914cba4be07b/w/6f21affb75483d590b3ad79b/e/36931e7c5ed8db217d768056)
-## Cycloidal Design
-[Opening Onshape](https://cad.onshape.com/documents/f209675af4e9246ad40b8160/w/efae7330470eb2f960439c08/e/42ecedd95cf39eb01e18f137)
+## Original design — historical source links
 
-## Downloadable source and integration
+These links are the owner's original design workspaces and may require authorized Onshape access. They are not the verified updated design.
+
+- [Original B1 Robotic ARM](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255)
+- [Original gripper assembly](https://cad.onshape.com/documents/a86cb5fa9f9a914cba4be07b/w/6f21affb75483d590b3ad79b/e/36931e7c5ed8db217d768056)
+- [Original cycloidal design](https://cad.onshape.com/documents/f209675af4e9246ad40b8160/w/efae7330470eb2f960439c08/e/42ecedd95cf39eb01e18f137)
+
+## Updated assembly — pending verified transfer
+
+| Deliverable | Status |
+|---|---|
+| Named, version-specific updated Onshape assembly | Pending local integration and Onshape import/verification |
+| Portable updated CAD archive from that exact Onshape version | Pending official export and independent reimport |
+| Export manifest (format, units, source version, assembly and part counts, SHA-256, test scope) | Pending actual export bytes; no placeholders represented as results |
+
+The original design remains preserved. The intended delivery sequence is locally verified high-fidelity CAD → updated Onshape assembly → official export from a named verified version → portable GitHub download. Successful upload alone is not proof of translated geometry. A neutral STEP import provides editable solids but does not reproduce the original parametric feature tree ([Onshape import guidance](https://cad.onshape.com/help/Content/Document/importing_files.htm)). The neutral model is not verified physical hardware. The original native Onshape source links are separate from the portable export; restricted-access links will be labeled as such. No sharing change is implied.
+
+## Historical downloadable source and integration evidence
+
 - [Original baseline STEP archive](baseline/README.md)
-- [Editable integration trial CAD and verification reports](integration/README.md)
+- [Historical editable integration trial CAD and verification reports](integration/README.md)
+- [Current local engineering journal and illustrations](../docs/JOURNAL.md)
+- [Detailed digital checks and limitations](../docs/ENGINEERING_LOG.md)
+
+The historical Trial80 raw local development STEP was 119,878,466 bytes, which exceeds the normal Git file limit of 100 MiB. This is not the final Onshape export. Measure the verified official export/archive before publication. If its actual file size is too large for normal Git, a tagged downloadable GitHub Release asset (each file under 2 GiB) with an in-repository manifest is the intended portable option ([GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github), [release asset limits](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)). Native KiCad, firmware, and documentation remain stored in Git. Publication and clean download/reimport must be verified before the updated CAD links are filled in.

@@ -13,7 +13,7 @@ A modular six-degree-of-freedom robotic arm designed by [Lucas Do](https://githu
 ## Mechanical architecture
 
 - Rotating base: 15T/30T HTD belt stage and modular cycloidal reduction, original design approximately 20:1.
-- Shoulder: original modular reduction design approximately 100:1; NEMA23-size integrated closed-loop motor candidate, registered spacer and D-shaft coupling.
+- Shoulder: original modular reduction design approximately 100:1; current cost-down NEMA23 motor/external-driver candidate, registered spacer and D-shaft coupling; exact total reduction and load qualification remain open.
 - Elbow: original approximately 80:1 reduction; physical joint ratio and calibration remain to be verified.
 - Wrist: independent bevel transmissions, retaining the original mechanical architecture.
 - Gripper: spring-loaded compliant rollers with a separate N20 gearmotor.
@@ -25,6 +25,7 @@ The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys a
 | Area | Files |
 |---|---|
 | Original mechanical baseline | [CAD source index](CAD/README.md), [downloadable B1 STEP archive](CAD/baseline/Robotic_ARM_B1_Original_Visible.step.zip) |
+| Updated Onshape CAD and portable export | [Pending verification and handoff status](CAD/README.md#updated-assembly--pending-verified-transfer); the final archive is not published yet. |
 | Historical pre-budget mechanical integration | [full pre-budget Trial15 neutral assembly (STEP ZIP)](CAD/integration/Robotic_ARM_B1_Integrated_Prototype_Trial15.step.zip), [CAD integration reports](CAD/integration/) |
 | Hardware procurement | [Baseline mechanical BOM](hardware/BOM_original_inventory.csv), [procurement quantities and cut list](hardware/BOM_Procurement_Candidates.csv), [fastener audit](hardware/FASTENER_AUDIT.md) |
 | Electrical design | [Candidate electronics BOM](electronics/BOM_candidates.csv), [cost-down BOM screen](electronics/BUDGET_COST_DOWN.md), [current 60 board-to-board design connections](electronics/ACTIVE_WIRING_INDEX.md), [historical 165-connection schedule](electronics/Wiring_schedule.csv), [engineering rationale](electronics/Rationale.md) |
@@ -61,7 +62,11 @@ The updated Onshape export is still pending; the following are local digital mil
 - [Six-bearing gripper retention](docs/ENGINEERING_LOG.md#22-six-bearing-gripper-indexed-retainers-and-solid-transfer-correction-2027-01-01-ai-assisted-digital-development): 22 named valid reimported solids, 90 exact nominal interference comparisons clear; the revised plate explicitly changes internal relief material.
 - [J3 elbow sensor mounting](docs/ENGINEERING_LOG.md#23-j3-stationary-encoder-bridge-with-cross-bolted-tenons-2027-01-01-ai-assisted-digital-development): 101 independently reopened valid named occurrences, 241 exact nominal fit comparisons clear. Split collar, positive bridge fasteners and sensor package are represented, with static tool envelopes checked separately; physical collar capture, stiffness, wiring and full travel remain open.
 
-See [project journal with actual CAD images](docs/JOURNAL.md). The [current low-voltage board-to-board wiring index](electronics/ACTIVE_WIRING_INDEX.md) matches 60 planned conductors across 14 cable IDs to the five current native pin maps. It is a partial design schedule, not a full released wiring harness; do not combine it with obsolete integrated-motor wiring.
+- [Merged neutral local model](docs/ENGINEERING_LOG.md#26-integrated-neutral-arm-development-snapshot-2027-01-01-ai-assisted-digital-development): 883 unique valid reimported solids, 1,021 targeted exact neutral comparisons clear (old-old pairs not retested).
+- [J6 optical feedback candidate](docs/ENGINEERING_LOG.md#27-j6-radial-optical-feedback-mount-2027-01-01-ai-assisted-digital-development): 12 valid reimported solids and 107 exact neutral comparisons clear; actual reference and parent retention remain unqualified.
+- [J5 magnetic target bridge](docs/ENGINEERING_LOG.md#28-j5-magnetic-target-bridge-and-stationary-return-2027-01-01-ai-assisted-digital-development): 82 valid reopened solids and 162 exact nominal fit comparisons clear; stationary rail retention and actual travel/field remain open.
+
+See [project journal with actual CAD images](docs/JOURNAL.md). The [current wiring index](electronics/ACTIVE_WIRING_INDEX.md) records 60 native board-to-board matched conductors, 54 additional prospective driver/motor conductors and 17 concept-only inhibit/alarm reservations (131 partial rows). It is not a complete or commissioned wiring harness; do not combine it with obsolete integrated-motor wiring.
 
 ## Validation status
 
