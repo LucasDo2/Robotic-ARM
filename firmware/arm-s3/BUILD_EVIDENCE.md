@@ -19,7 +19,7 @@ Actual target build source bytes matched public Git blobs exactly:
 | main/controller.cpp | f381978c0881a8e5b208022fde16fa35ecb95330 |
 | main/controller.hpp | 6859dd499445d7ac69924d3f52b5f0b65b198b35 |
 
-The tests directory is not compiled by this target; host checks are a separate evidence stream. The local historical test copy lacks one heartbeat assertion present in the current public tests. Do not infer current host test results from the target compile.
+The tests directory is not compiled by this target; host checks are a separate evidence stream. The local historical test copy lacks one heartbeat assertion present in the current public tests. The exact current public test was therefore independently rebuilt in a cloud scratch environment; see below.
 
 ## Observed output
 
@@ -34,3 +34,15 @@ PlatformIO Core 6.2.0; espressif32@6.10.0; Arduino framework 3.20017.241212+sha.
 | firmware.map | 9,540,503 | e833271f38649d9298d5a017206dfa297579e767b90a49c86f11b96f0c6e8498 |
 
 These artifacts are local build evidence; editable source is published. No flash image is offered as an operational controller. Actual hardware choice, safe outputs, qualified stops and gravity retention, peripheral pin mapping, wiring, timing, coupled motion and bench testing are unresolved.
+
+
+## Independent current public host test retest
+
+The public test file Git blob `21732f9a9db98440e8e6b7d042f634bfcc70b711`, SHA-256 `c8a0057686c305e260e0406e592cd9ead765ac04df157590392db065cc24345b`, includes the heartbeat assertion before negative jog. Controller source and header match the Git blobs in the table above. Independent GCC Debian 14.2.0-19 builds ran in cloud scratch, not on the arm:
+
+```sh
+g++ -std=c++17 -Wall -Wextra -Wpedantic -Imain main/controller.cpp tests/test.cpp -o mock_tests
+./mock_tests
+```
+
+Repeated with `-O2 -DNDEBUG` and with `-g -O1 -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all` (ASan/UBSan, leak detection unavailable under the execution sandbox). All three exit zero with **PASS: 6 groups, 529 checks**; no compiler warnings or sanitizer findings reported. Configuration, home, motion simulation, interlocks, watchdog and rollers were exercised; no actual hardware or safety-rated behavior was tested.
