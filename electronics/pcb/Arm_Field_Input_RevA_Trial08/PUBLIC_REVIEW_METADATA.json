@@ -1,0 +1,243 @@
+{
+  "note": "Original native reports retained. Only local XML source path removed from existing source; public README/attribution added. Board geometry, pins and native results unchanged. Router log not published because it contains host paths.",
+  "files": [
+    {
+      "path": "ArmField.kicad_sym",
+      "size": 15244,
+      "sha": "1ccf1edd7c29b01de1fe966f287f73be82d837c0",
+      "originalSha256": "1fc3026d373548753da18ce3cf8476fdd63b29f47f9f7701e0388c9be0fb5390",
+      "reviewSha256": "1fc3026d373548753da18ce3cf8476fdd63b29f47f9f7701e0388c9be0fb5390",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Field_Input_RevA.kicad_dru",
+      "size": 193,
+      "sha": "9426d88799b7801e01340099702677fe3e6522af",
+      "originalSha256": "20014ad21bdfe7977e72bc0ef88cae42294b22b75266f158a7cba5330adc5cf2",
+      "reviewSha256": "20014ad21bdfe7977e72bc0ef88cae42294b22b75266f158a7cba5330adc5cf2",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Field_Input_RevA.kicad_pcb",
+      "size": 1259244,
+      "sha": "46d099b82cd33e2749baa9f767b33b4f87acba53",
+      "originalSha256": "1554ff15487bddff062ded8c1136b9b88b7f35e740dd9dd213620033c02ec98f",
+      "reviewSha256": "1554ff15487bddff062ded8c1136b9b88b7f35e740dd9dd213620033c02ec98f",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Field_Input_RevA.kicad_pro",
+      "size": 9744,
+      "sha": "7bc01da9291c0211e7fcf6513c12435b6c2c6a03",
+      "originalSha256": "2ec308102ca523f3c8555043162e3730ead29b1c38df8b4522305d452060f9f8",
+      "reviewSha256": "2ec308102ca523f3c8555043162e3730ead29b1c38df8b4522305d452060f9f8",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Field_Input_RevA.kicad_sch",
+      "size": 214462,
+      "sha": "9d8b147aa2a25f0d352033b1b686a76375105ecb",
+      "originalSha256": "841c49ba665a02f53098e315c45a46b53c555d83a0f75d57643ecf83b8c446f7",
+      "reviewSha256": "841c49ba665a02f53098e315c45a46b53c555d83a0f75d57643ecf83b8c446f7",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Field_Input_RevA_Substrate_Trial08.step",
+      "size": 61091,
+      "sha": "4f7dae39956824569c3f2734e9ae417ea894cf12",
+      "originalSha256": "191b7ba3b5df76064dde97b9f1109c6bf04307253b7c857697aa4e068b39c7ab",
+      "reviewSha256": "191b7ba3b5df76064dde97b9f1109c6bf04307253b7c857697aa4e068b39c7ab",
+      "metadataEdited": false
+    },
+    {
+      "path": "Arm_Field_Input_RevA_Top_Trial08.svg",
+      "size": 542272,
+      "sha": "f6a8a3e7f5b91a9dcd7feae0ec16a1a82397c307",
+      "originalSha256": "c7dbcf47e4d31c653706898358b8843fc9affb603d5a7cbd29a57536c8a46657",
+      "reviewSha256": "c7dbcf47e4d31c653706898358b8843fc9affb603d5a7cbd29a57536c8a46657",
+      "metadataEdited": false
+    },
+    {
+      "path": "Domain_Separation_Audit_Trial08.json",
+      "size": 1622,
+      "sha": "1417b7c04bf517c2a9e8b487dd308360e566b2bd",
+      "originalSha256": "9cff5c76cd82040d30b843529babfeaab51775d65c560383ea1639219216daad",
+      "reviewSha256": "9cff5c76cd82040d30b843529babfeaab51775d65c560383ea1639219216daad",
+      "metadataEdited": false
+    },
+    {
+      "path": "DRC_Routed_Trial08.json",
+      "size": 1113,
+      "sha": "aa6356cb635324e3ac16e40edbefdd7b4346831c",
+      "originalSha256": "5122761401349107acab276cc2801b24e537583b78f3b4d3c18941025d92b9e7",
+      "reviewSha256": "5122761401349107acab276cc2801b24e537583b78f3b4d3c18941025d92b9e7",
+      "metadataEdited": false
+    },
+    {
+      "path": "ENGINEERING_NOTE.md",
+      "size": 7082,
+      "sha": "8d9446f0ad038a82a94c912fcddfb8a224091d6c",
+      "originalSha256": "c327d3e8b82081ed984d9e78f9f82b0a24a94c7a229ff6de10a727f99e450888",
+      "reviewSha256": "c327d3e8b82081ed984d9e78f9f82b0a24a94c7a229ff6de10a727f99e450888",
+      "metadataEdited": false
+    },
+    {
+      "path": "ERC_Trial08.json",
+      "size": 1029,
+      "sha": "e32af1eeac69eda14007293b7cef8709003f5adb",
+      "originalSha256": "7a9166d2c00121cf05e93778b8f28762297be3b27948a63066a7199ccbfa5d7d",
+      "reviewSha256": "7a9166d2c00121cf05e93778b8f28762297be3b27948a63066a7199ccbfa5d7d",
+      "metadataEdited": false
+    },
+    {
+      "path": "fp-lib-table",
+      "size": 915,
+      "sha": "e1a2ef0dcd88a2017cf608fd729cf8f43c144f15",
+      "originalSha256": "6417a84ae2c65179e9117a2b3839c275daeb7a6f76165f758ca253952db8d997",
+      "reviewSha256": "6417a84ae2c65179e9117a2b3839c275daeb7a6f76165f758ca253952db8d997",
+      "metadataEdited": false
+    },
+    {
+      "path": "Native_Trial06.xml",
+      "size": 135692,
+      "sha": "d37fe4e880b207561dd94ee91b0fc4213d8860cb",
+      "originalSha256": "d31ca6f674189e6b8b2a12b93d2f5f7453ef82706047e2440cd017e9367e5d02",
+      "reviewSha256": "49c4a65b8ac95fc5023caa0658a09f4ffc356d6ddf062c9a165222f8c1686250",
+      "metadataEdited": true
+    },
+    {
+      "path": "Native_Trial08_Pin_Audit.json",
+      "size": 1122,
+      "sha": "f3e8afb2ca04e732a00a2750ed26ca98483d0c2f",
+      "originalSha256": "58c9b62b724d3177c1b2b705c0d0d10f55d1792066c2003549edec737ed7e88b",
+      "reviewSha256": "58c9b62b724d3177c1b2b705c0d0d10f55d1792066c2003549edec737ed7e88b",
+      "metadataEdited": false
+    },
+    {
+      "path": "pin_map.csv",
+      "size": 19037,
+      "sha": "fdb00da092c9dfb253d7df837a76ed66cbc929b9",
+      "originalSha256": "7bfdf93cdcbd87fddda4db5dc3553cc76ce8dc9b97537ca93183b9595b29955d",
+      "reviewSha256": "7bfdf93cdcbd87fddda4db5dc3553cc76ce8dc9b97537ca93183b9595b29955d",
+      "metadataEdited": false
+    },
+    {
+      "path": "placement_manifest.json",
+      "size": 50214,
+      "sha": "a30c600dc0055a339bccd198358d0aba494b3ca9",
+      "originalSha256": "488c6d0d83a4376027595f3283a7cf5b9872af8d85c7fa8266fe4c1e2082948d",
+      "reviewSha256": "488c6d0d83a4376027595f3283a7cf5b9872af8d85c7fa8266fe4c1e2082948d",
+      "metadataEdited": false
+    },
+    {
+      "path": "sym-lib-table",
+      "size": 152,
+      "sha": "e1ff67e5ba43c37993faeaf9bc77fc6524c9d9c2",
+      "originalSha256": "48c3c5f79140dbee4dc14b53d063ecf24af1180555edb03af2b1f3e6be561fb9",
+      "reviewSha256": "48c3c5f79140dbee4dc14b53d063ecf24af1180555edb03af2b1f3e6be561fb9",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+      "size": 2040,
+      "sha": "05126fc3766c5468858ca98b34a7c94137d9f29d",
+      "originalSha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857",
+      "reviewSha256": "d45eebd5cb9faace255d4ec95a0f9484efde898359507b02e2ba9bbb3ef6d857",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Connector_JST.pretty/JST_VH_B2P-VH_1x02_P3.96mm_Vertical.kicad_mod",
+      "size": 3765,
+      "sha": "5aff777f0db6e25c8c37b6e8c35cacf9ad4ed965",
+      "originalSha256": "3434a8aa158c885ef63e3efcc2d28587d7fac7c6bb712364bcb83f838d69c6ab",
+      "reviewSha256": "3434a8aa158c885ef63e3efcc2d28587d7fac7c6bb712364bcb83f838d69c6ab",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Connector_JST.pretty/JST_VH_B4P-VH_1x04_P3.96mm_Vertical.kicad_mod",
+      "size": 4053,
+      "sha": "e2b28d370f3bc39b6a0e0da40a7685b56e167ad9",
+      "originalSha256": "bee224fe9f1ec87a1f1d59940bcc08821eb6882ebb2497930546b4054bfe28e9",
+      "reviewSha256": "bee224fe9f1ec87a1f1d59940bcc08821eb6882ebb2497930546b4054bfe28e9",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Connector_JST.pretty/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.kicad_mod",
+      "size": 3865,
+      "sha": "ae7b0eb7497e2c2ef9c52f57ee4455a97eb37827",
+      "originalSha256": "4589a858b38de8a948196f3bbfceca9d026829b55f2ac6f77335609be3dec2b0",
+      "reviewSha256": "4589a858b38de8a948196f3bbfceca9d026829b55f2ac6f77335609be3dec2b0",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Diode_SMD.pretty/D_SMB.kicad_mod",
+      "size": 4816,
+      "sha": "1e263982ae1f6c0bc417a1316b18d4e168a580c9",
+      "originalSha256": "9c05e7c89fdbe091e34239523a372eea056ffe3ad12d5526f5b49eaa25428579",
+      "reviewSha256": "9c05e7c89fdbe091e34239523a372eea056ffe3ad12d5526f5b49eaa25428579",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Diode_SMD.pretty/D_SOD-123.kicad_mod",
+      "size": 4859,
+      "sha": "bebe372f8fe375a5feb1a4b2f6c5a586df9965e6",
+      "originalSha256": "1594c737edf4922415ffb3768701c033c5cd3288f99bb0e2a6d273f83d843a35",
+      "reviewSha256": "1594c737edf4922415ffb3768701c033c5cd3288f99bb0e2a6d273f83d843a35",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/MountingHole.pretty/MountingHole_3.2mm_M3.kicad_mod",
+      "size": 1364,
+      "sha": "f92dead4e6e8ddf0fcff1c5b3b333c6792af8115",
+      "originalSha256": "3853c52bba27d3e3e3e18db44a20dfb296eb9e6cd16ebf26fe4a96a2ee8add3b",
+      "reviewSha256": "3853c52bba27d3e3e3e18db44a20dfb296eb9e6cd16ebf26fe4a96a2ee8add3b",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_SO.pretty/SOIC-16_4.55x10.3mm_P1.27mm.kicad_mod",
+      "size": 5956,
+      "sha": "7145f6aa6a7379712c882934b8978a29b458e676",
+      "originalSha256": "bccb77dfae835aae58849373597146decf58d777e9fb891a741b09cf7cf3fe4f",
+      "reviewSha256": "bccb77dfae835aae58849373597146decf58d777e9fb891a741b09cf7cf3fe4f",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Package_SO.pretty/SOIC-28W_7.5x17.9mm_P1.27mm.kicad_mod",
+      "size": 7533,
+      "sha": "7b5eb434959a2b3f00dc3e3b7b95e68e859702ef",
+      "originalSha256": "637785fece7e0dc6a647fd5e1d532530048a0635d587861766263a4a885eb84a",
+      "reviewSha256": "637785fece7e0dc6a647fd5e1d532530048a0635d587861766263a4a885eb84a",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+      "size": 2055,
+      "sha": "e7b7750a67281897b9e4b3c121fb33e709737aca",
+      "originalSha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b",
+      "reviewSha256": "03fc7902b2661df01b4d828fdb6eab9eddf974e7130ed2b98892607387a50c4b",
+      "metadataEdited": false
+    },
+    {
+      "path": "pinned_footprints/Resistor_SMD.pretty/R_1206_3216Metric.kicad_mod",
+      "size": 2055,
+      "sha": "f3ef2df680abcbf14c67b8e4115b7b29d2fbe322",
+      "originalSha256": "f45a0f7c60b15463e1126a75a9ff484349ecd1861de62f1cbff41574e03b7643",
+      "reviewSha256": "f45a0f7c60b15463e1126a75a9ff484349ecd1861de62f1cbff41574e03b7643",
+      "metadataEdited": false
+    },
+    {
+      "path": "README.md",
+      "size": 1671,
+      "sha": "7402f2a70bd92aef63f6f75a5732e967d73529d6",
+      "reviewSha256": "dbc10133de0e9cfe441dd3342280d5e6af11b9533f1abec2d96999fa78a21e5f",
+      "newReviewFile": true
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 518,
+      "sha": "ff51fdb41fbd16583a663a800af282034cadbb58",
+      "reviewSha256": "9f9b589a5fb12b6d123bae052b86b7cbe02ad6ce5d4fd0f4ab71df82df91e7e4",
+      "newReviewFile": true
+    }
+  ]
+}

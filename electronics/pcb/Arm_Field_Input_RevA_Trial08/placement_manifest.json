@@ -1,0 +1,2551 @@
+{
+  "outlineMm": [
+    112,
+    100
+  ],
+  "parts": [
+    {
+      "ref": "J101",
+      "val": "AXIS 1 NC SWITCHES 24V FIELD",
+      "sym": "JST_VH_4",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_AXIS1_HOME",
+        "FIELD_AXIS1_MIN",
+        "FIELD_AXIS1_MAX"
+      ],
+      "at": [
+        10,
+        18
+      ],
+      "sch": [
+        69.85,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "8d36ea50-d171-4e45-9e18-34a2adf8ff3c",
+      "axis": 1
+    },
+    {
+      "ref": "J102",
+      "val": "AXIS 2 NC SWITCHES 24V FIELD",
+      "sym": "JST_VH_4",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_AXIS2_HOME",
+        "FIELD_AXIS2_MIN",
+        "FIELD_AXIS2_MAX"
+      ],
+      "at": [
+        10,
+        31
+      ],
+      "sch": [
+        180.34,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "eaea9bdc-aa22-48f7-ad67-fca3128686c7",
+      "axis": 2
+    },
+    {
+      "ref": "J103",
+      "val": "AXIS 3 NC SWITCHES 24V FIELD",
+      "sym": "JST_VH_4",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_AXIS3_HOME",
+        "FIELD_AXIS3_MIN",
+        "FIELD_AXIS3_MAX"
+      ],
+      "at": [
+        10,
+        46
+      ],
+      "sch": [
+        289.56,
+        59.69
+      ],
+      "ori": 0,
+      "uuid": "556f4349-2f2c-4c55-980a-128c047f60e3",
+      "axis": 3
+    },
+    {
+      "ref": "J104",
+      "val": "AXIS 4 NC SWITCHES 24V FIELD",
+      "sym": "JST_VH_4",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_AXIS4_HOME",
+        "FIELD_AXIS4_MIN",
+        "FIELD_AXIS4_MAX"
+      ],
+      "at": [
+        10,
+        61
+      ],
+      "sch": [
+        69.85,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "307316f6-5351-497f-a494-716802a8fe2b",
+      "axis": 4
+    },
+    {
+      "ref": "J105",
+      "val": "AXIS 5 NC SWITCHES 24V FIELD",
+      "sym": "JST_VH_4",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_AXIS5_HOME",
+        "FIELD_AXIS5_MIN",
+        "FIELD_AXIS5_MAX"
+      ],
+      "at": [
+        10,
+        76
+      ],
+      "sch": [
+        180.34,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "2b417659-1092-47e5-84f7-b70ea16abec4",
+      "axis": 5
+    },
+    {
+      "ref": "J106",
+      "val": "AXIS 6 NC SWITCHES 24V FIELD",
+      "sym": "JST_VH_4",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_AXIS6_HOME",
+        "FIELD_AXIS6_MIN",
+        "FIELD_AXIS6_MAX"
+      ],
+      "at": [
+        10,
+        91
+      ],
+      "sch": [
+        289.56,
+        119.38
+      ],
+      "ori": 0,
+      "uuid": "a3d4da40-ffdf-4882-b35c-1378132c16ef",
+      "axis": 6
+    },
+    {
+      "ref": "J301",
+      "val": "PROTECTED FIELD 24V ONLY",
+      "sym": "JST_VH_2",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_0V"
+      ],
+      "at": [
+        10,
+        6
+      ],
+      "sch": [
+        69.85,
+        190.5
+      ],
+      "ori": 0,
+      "uuid": "1210e955-8d96-405b-8f21-3281bb5e349a",
+      "axis": null
+    },
+    {
+      "ref": "D100",
+      "val": "SZ1SMB28CAT3G 28V bidirectional TVS candidate",
+      "sym": "SMBJ28CA",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "FIELD_0V"
+      ],
+      "at": [
+        26,
+        3.2
+      ],
+      "sch": [
+        229.87,
+        190.5
+      ],
+      "ori": 0,
+      "uuid": "d2132a93-c494-421a-ae86-68644a7ed7e4",
+      "axis": null
+    },
+    {
+      "ref": "U10",
+      "val": "TLP293-4 GB quad optocoupler",
+      "sym": "TLP293_4_GB",
+      "nets": [
+        "LED_AXIS1_HOME",
+        "FIELD_0V",
+        "LED_AXIS1_MIN",
+        "FIELD_0V",
+        "LED_AXIS1_MAX",
+        "FIELD_0V",
+        "LED_AXIS2_HOME",
+        "FIELD_0V",
+        "LOGIC_GND",
+        "LOGIC_AXIS2_HOME",
+        "LOGIC_GND",
+        "LOGIC_AXIS1_MAX",
+        "LOGIC_GND",
+        "LOGIC_AXIS1_MIN",
+        "LOGIC_GND",
+        "LOGIC_AXIS1_HOME"
+      ],
+      "at": [
+        52,
+        12
+      ],
+      "sch": [
+        134.62,
+        250.19
+      ],
+      "ori": 0,
+      "uuid": "924287cc-7a4b-4f45-86d0-795fb82222e2",
+      "axis": null
+    },
+    {
+      "ref": "R101",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS1_HOME",
+        "MID_AXIS1_HOME"
+      ],
+      "at": [
+        27,
+        7.555
+      ],
+      "sch": [
+        154.94,
+        500.38
+      ],
+      "ori": 0,
+      "uuid": "1710538a-3991-4ece-8db3-c4298311fc29",
+      "axis": null
+    },
+    {
+      "ref": "R201",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS1_HOME",
+        "LED_AXIS1_HOME"
+      ],
+      "at": [
+        34,
+        7.555
+      ],
+      "sch": [
+        154.94,
+        519.4300000000001
+      ],
+      "ori": 0,
+      "uuid": "b20687f5-281c-416d-9c78-7511aaad13cf",
+      "axis": null
+    },
+    {
+      "ref": "D1",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS1_HOME",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        7.555
+      ],
+      "sch": [
+        154.94,
+        539.75
+      ],
+      "ori": 0,
+      "uuid": "a8b14471-9fa9-4ac8-979e-61cea3a77da2",
+      "axis": null
+    },
+    {
+      "ref": "R301",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS1_HOME"
+      ],
+      "at": [
+        62,
+        7.555
+      ],
+      "sch": [
+        154.94,
+        560.07
+      ],
+      "ori": 0,
+      "uuid": "d2b8dade-d869-4bae-8903-41dfa1bd8fb8",
+      "axis": null
+    },
+    {
+      "ref": "C1",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS1_HOME",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        7.555
+      ],
+      "sch": [
+        154.94,
+        580.39
+      ],
+      "ori": 0,
+      "uuid": "1cbae9df-a344-472d-8223-18c2cc285c52",
+      "axis": null
+    },
+    {
+      "ref": "R102",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS1_MIN",
+        "MID_AXIS1_MIN"
+      ],
+      "at": [
+        27,
+        10.094999999999999
+      ],
+      "sch": [
+        250.19,
+        500.38
+      ],
+      "ori": 0,
+      "uuid": "a8ba4a37-6be8-4541-a516-417b547dd9c1",
+      "axis": null
+    },
+    {
+      "ref": "R202",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS1_MIN",
+        "LED_AXIS1_MIN"
+      ],
+      "at": [
+        34,
+        10.094999999999999
+      ],
+      "sch": [
+        250.19,
+        519.4300000000001
+      ],
+      "ori": 0,
+      "uuid": "bda06c93-14a9-4603-9634-21186f6736f4",
+      "axis": null
+    },
+    {
+      "ref": "D2",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS1_MIN",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        10.094999999999999
+      ],
+      "sch": [
+        250.19,
+        539.75
+      ],
+      "ori": 0,
+      "uuid": "94950b5c-8d5e-4813-8056-a560b606c19e",
+      "axis": null
+    },
+    {
+      "ref": "R302",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS1_MIN"
+      ],
+      "at": [
+        62,
+        10.094999999999999
+      ],
+      "sch": [
+        250.19,
+        560.07
+      ],
+      "ori": 0,
+      "uuid": "079acced-6ee1-4521-922c-02ef973c69c3",
+      "axis": null
+    },
+    {
+      "ref": "C2",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS1_MIN",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        10.094999999999999
+      ],
+      "sch": [
+        250.19,
+        580.39
+      ],
+      "ori": 0,
+      "uuid": "d8edba5a-1a06-4ff8-96ea-47557dbb5b20",
+      "axis": null
+    },
+    {
+      "ref": "R103",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS1_MAX",
+        "MID_AXIS1_MAX"
+      ],
+      "at": [
+        27,
+        12.635
+      ],
+      "sch": [
+        345.44,
+        500.38
+      ],
+      "ori": 0,
+      "uuid": "8ab6d417-cf2d-4260-a4a0-d00e5131172a",
+      "axis": null
+    },
+    {
+      "ref": "R203",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS1_MAX",
+        "LED_AXIS1_MAX"
+      ],
+      "at": [
+        34,
+        12.635
+      ],
+      "sch": [
+        345.44,
+        519.4300000000001
+      ],
+      "ori": 0,
+      "uuid": "e8d8c4bb-6962-45cb-aa5d-1329178452d7",
+      "axis": null
+    },
+    {
+      "ref": "D3",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS1_MAX",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        12.635
+      ],
+      "sch": [
+        345.44,
+        539.75
+      ],
+      "ori": 0,
+      "uuid": "b554dbf0-f4e7-4789-b01c-ba3a0c555fe1",
+      "axis": null
+    },
+    {
+      "ref": "R303",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS1_MAX"
+      ],
+      "at": [
+        62,
+        12.635
+      ],
+      "sch": [
+        345.44,
+        560.07
+      ],
+      "ori": 0,
+      "uuid": "1f5c4b2a-d405-4694-8c99-d301969c6e13",
+      "axis": null
+    },
+    {
+      "ref": "C3",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS1_MAX",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        12.635
+      ],
+      "sch": [
+        345.44,
+        580.39
+      ],
+      "ori": 0,
+      "uuid": "7ac2e758-e286-4a86-896d-82d036c03a0d",
+      "axis": null
+    },
+    {
+      "ref": "R104",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS2_HOME",
+        "MID_AXIS2_HOME"
+      ],
+      "at": [
+        27,
+        15.175
+      ],
+      "sch": [
+        439.42,
+        500.38
+      ],
+      "ori": 0,
+      "uuid": "bfc75f7d-2092-4520-8d95-ae7a706efc4c",
+      "axis": null
+    },
+    {
+      "ref": "R204",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS2_HOME",
+        "LED_AXIS2_HOME"
+      ],
+      "at": [
+        34,
+        15.175
+      ],
+      "sch": [
+        439.42,
+        519.4300000000001
+      ],
+      "ori": 0,
+      "uuid": "207eccdb-7836-4261-a8fa-0b785aece3bc",
+      "axis": null
+    },
+    {
+      "ref": "D4",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS2_HOME",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        15.175
+      ],
+      "sch": [
+        439.42,
+        539.75
+      ],
+      "ori": 0,
+      "uuid": "28940803-3779-426b-9f85-390bfc64adf2",
+      "axis": null
+    },
+    {
+      "ref": "R304",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS2_HOME"
+      ],
+      "at": [
+        62,
+        15.175
+      ],
+      "sch": [
+        439.42,
+        560.07
+      ],
+      "ori": 0,
+      "uuid": "7befdf3c-5ef8-433a-b512-41a08f69a97b",
+      "axis": null
+    },
+    {
+      "ref": "C4",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS2_HOME",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        15.175
+      ],
+      "sch": [
+        439.42,
+        580.39
+      ],
+      "ori": 0,
+      "uuid": "2116b098-e50b-47ed-90e2-2d66697c529b",
+      "axis": null
+    },
+    {
+      "ref": "U11",
+      "val": "TLP293-4 GB quad optocoupler",
+      "sym": "TLP293_4_GB",
+      "nets": [
+        "LED_AXIS2_MIN",
+        "FIELD_0V",
+        "LED_AXIS2_MAX",
+        "FIELD_0V",
+        "LED_AXIS3_HOME",
+        "FIELD_0V",
+        "LED_AXIS3_MIN",
+        "FIELD_0V",
+        "LOGIC_GND",
+        "LOGIC_AXIS3_MIN",
+        "LOGIC_GND",
+        "LOGIC_AXIS3_HOME",
+        "LOGIC_GND",
+        "LOGIC_AXIS2_MAX",
+        "LOGIC_GND",
+        "LOGIC_AXIS2_MIN"
+      ],
+      "at": [
+        52,
+        31
+      ],
+      "sch": [
+        284.48,
+        250.19
+      ],
+      "ori": 0,
+      "uuid": "3d7f7574-6f47-4424-a13a-359c9bc74001",
+      "axis": null
+    },
+    {
+      "ref": "R105",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS2_MIN",
+        "MID_AXIS2_MIN"
+      ],
+      "at": [
+        27,
+        26.555
+      ],
+      "sch": [
+        534.67,
+        500.38
+      ],
+      "ori": 0,
+      "uuid": "32f865a2-cd01-4e2d-8ab1-732593fcb2b5",
+      "axis": null
+    },
+    {
+      "ref": "R205",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS2_MIN",
+        "LED_AXIS2_MIN"
+      ],
+      "at": [
+        34,
+        26.555
+      ],
+      "sch": [
+        534.67,
+        519.4300000000001
+      ],
+      "ori": 0,
+      "uuid": "fdbde3d9-bd64-4a88-9507-c21d8ac798da",
+      "axis": null
+    },
+    {
+      "ref": "D5",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS2_MIN",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        26.555
+      ],
+      "sch": [
+        534.67,
+        539.75
+      ],
+      "ori": 0,
+      "uuid": "0c4d1213-f086-4b2e-9cba-919bb6a15bdf",
+      "axis": null
+    },
+    {
+      "ref": "R305",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS2_MIN"
+      ],
+      "at": [
+        62,
+        26.555
+      ],
+      "sch": [
+        534.67,
+        560.07
+      ],
+      "ori": 0,
+      "uuid": "f00368d5-bbed-4bb2-905a-1bd9c6e4e201",
+      "axis": null
+    },
+    {
+      "ref": "C5",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS2_MIN",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        26.555
+      ],
+      "sch": [
+        534.67,
+        580.39
+      ],
+      "ori": 0,
+      "uuid": "45944ea9-58c5-4102-b30c-ddafb15d28b4",
+      "axis": null
+    },
+    {
+      "ref": "R106",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS2_MAX",
+        "MID_AXIS2_MAX"
+      ],
+      "at": [
+        27,
+        29.095
+      ],
+      "sch": [
+        629.92,
+        500.38
+      ],
+      "ori": 0,
+      "uuid": "52c8eaaa-c878-4a47-9fa8-7762c2eace3c",
+      "axis": null
+    },
+    {
+      "ref": "R206",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS2_MAX",
+        "LED_AXIS2_MAX"
+      ],
+      "at": [
+        34,
+        29.095
+      ],
+      "sch": [
+        629.92,
+        519.4300000000001
+      ],
+      "ori": 0,
+      "uuid": "fa62d288-0561-4154-b3cc-70c9ea991b56",
+      "axis": null
+    },
+    {
+      "ref": "D6",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS2_MAX",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        29.095
+      ],
+      "sch": [
+        629.92,
+        539.75
+      ],
+      "ori": 0,
+      "uuid": "f94b6c22-2990-47e6-bdb2-145c452eb0d0",
+      "axis": null
+    },
+    {
+      "ref": "R306",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS2_MAX"
+      ],
+      "at": [
+        62,
+        29.095
+      ],
+      "sch": [
+        629.92,
+        560.07
+      ],
+      "ori": 0,
+      "uuid": "0adb0731-d8d4-43cf-a1f4-178bbd0bcd30",
+      "axis": null
+    },
+    {
+      "ref": "C6",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS2_MAX",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        29.095
+      ],
+      "sch": [
+        629.92,
+        580.39
+      ],
+      "ori": 0,
+      "uuid": "2904c6ab-ae33-4e1d-8b69-5d422413f0fb",
+      "axis": null
+    },
+    {
+      "ref": "R107",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS3_HOME",
+        "MID_AXIS3_HOME"
+      ],
+      "at": [
+        27,
+        31.634999999999998
+      ],
+      "sch": [
+        59.69,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "96698227-890e-4080-b498-e7196cab9a65",
+      "axis": null
+    },
+    {
+      "ref": "R207",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS3_HOME",
+        "LED_AXIS3_HOME"
+      ],
+      "at": [
+        34,
+        31.634999999999998
+      ],
+      "sch": [
+        59.69,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "81e6c91e-b620-47eb-af52-b96611282478",
+      "axis": null
+    },
+    {
+      "ref": "D7",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS3_HOME",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        31.634999999999998
+      ],
+      "sch": [
+        59.69,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "53766003-aa39-405f-80b9-e06be334ecdd",
+      "axis": null
+    },
+    {
+      "ref": "R307",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS3_HOME"
+      ],
+      "at": [
+        62,
+        31.634999999999998
+      ],
+      "sch": [
+        59.69,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "4dc7185b-7030-4c32-9e16-c4101b8df22f",
+      "axis": null
+    },
+    {
+      "ref": "C7",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS3_HOME",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        31.634999999999998
+      ],
+      "sch": [
+        59.69,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "2fe54c97-8eff-4b42-a139-d04a52b07af6",
+      "axis": null
+    },
+    {
+      "ref": "R108",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS3_MIN",
+        "MID_AXIS3_MIN"
+      ],
+      "at": [
+        27,
+        34.175
+      ],
+      "sch": [
+        154.94,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "30f0dbc9-2eb8-49a1-890a-c3d18fdde94d",
+      "axis": null
+    },
+    {
+      "ref": "R208",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS3_MIN",
+        "LED_AXIS3_MIN"
+      ],
+      "at": [
+        34,
+        34.175
+      ],
+      "sch": [
+        154.94,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "8e6be43a-e945-449c-8ab3-a2e3d39e1ecc",
+      "axis": null
+    },
+    {
+      "ref": "D8",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS3_MIN",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        34.175
+      ],
+      "sch": [
+        154.94,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "267b1692-13de-4ca2-9ee6-668ec65f9232",
+      "axis": null
+    },
+    {
+      "ref": "R308",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS3_MIN"
+      ],
+      "at": [
+        62,
+        34.175
+      ],
+      "sch": [
+        154.94,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "7095ae6c-22d8-4bd2-a8f7-a89786e2bf62",
+      "axis": null
+    },
+    {
+      "ref": "C8",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS3_MIN",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        34.175
+      ],
+      "sch": [
+        154.94,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "c57d9737-a001-4152-9989-2beccc5745c0",
+      "axis": null
+    },
+    {
+      "ref": "U12",
+      "val": "TLP293-4 GB quad optocoupler",
+      "sym": "TLP293_4_GB",
+      "nets": [
+        "LED_AXIS3_MAX",
+        "FIELD_0V",
+        "LED_AXIS4_HOME",
+        "FIELD_0V",
+        "LED_AXIS4_MIN",
+        "FIELD_0V",
+        "LED_AXIS4_MAX",
+        "FIELD_0V",
+        "LOGIC_GND",
+        "LOGIC_AXIS4_MAX",
+        "LOGIC_GND",
+        "LOGIC_AXIS4_MIN",
+        "LOGIC_GND",
+        "LOGIC_AXIS4_HOME",
+        "LOGIC_GND",
+        "LOGIC_AXIS3_MAX"
+      ],
+      "at": [
+        52,
+        50
+      ],
+      "sch": [
+        435.61,
+        250.19
+      ],
+      "ori": 0,
+      "uuid": "8dc29172-ce97-41fe-b6e8-375a19c73edf",
+      "axis": null
+    },
+    {
+      "ref": "R109",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS3_MAX",
+        "MID_AXIS3_MAX"
+      ],
+      "at": [
+        27,
+        45.555
+      ],
+      "sch": [
+        250.19,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "a1e86cda-6775-4383-ad7f-0d0211bad216",
+      "axis": null
+    },
+    {
+      "ref": "R209",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS3_MAX",
+        "LED_AXIS3_MAX"
+      ],
+      "at": [
+        34,
+        45.555
+      ],
+      "sch": [
+        250.19,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "57820c5b-30d7-42ad-8068-4d7920b0e13e",
+      "axis": null
+    },
+    {
+      "ref": "D9",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS3_MAX",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        45.555
+      ],
+      "sch": [
+        250.19,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "0568d932-ea61-4b95-b384-22452cd1aae1",
+      "axis": null
+    },
+    {
+      "ref": "R309",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS3_MAX"
+      ],
+      "at": [
+        62,
+        45.555
+      ],
+      "sch": [
+        250.19,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "0e56834d-4a3a-45ca-b0cd-1e39b72b1e7c",
+      "axis": null
+    },
+    {
+      "ref": "C9",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS3_MAX",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        45.555
+      ],
+      "sch": [
+        250.19,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "72652911-7609-46d9-8b62-6e16cb3cb94d",
+      "axis": null
+    },
+    {
+      "ref": "R110",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS4_HOME",
+        "MID_AXIS4_HOME"
+      ],
+      "at": [
+        27,
+        48.095
+      ],
+      "sch": [
+        345.44,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "7868d66d-198b-4b19-a5f9-449517512ced",
+      "axis": null
+    },
+    {
+      "ref": "R210",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS4_HOME",
+        "LED_AXIS4_HOME"
+      ],
+      "at": [
+        34,
+        48.095
+      ],
+      "sch": [
+        345.44,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "2847035e-9c04-4434-883b-c0e56418e786",
+      "axis": null
+    },
+    {
+      "ref": "D10",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS4_HOME",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        48.095
+      ],
+      "sch": [
+        345.44,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "11660867-c4b4-4da2-b422-d83551c11f36",
+      "axis": null
+    },
+    {
+      "ref": "R310",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS4_HOME"
+      ],
+      "at": [
+        62,
+        48.095
+      ],
+      "sch": [
+        345.44,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "10f78e44-29ca-41a9-84e3-73b003738a69",
+      "axis": null
+    },
+    {
+      "ref": "C10",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS4_HOME",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        48.095
+      ],
+      "sch": [
+        345.44,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "5db0fb26-5fc7-49a5-85d8-63e2007909ec",
+      "axis": null
+    },
+    {
+      "ref": "R111",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS4_MIN",
+        "MID_AXIS4_MIN"
+      ],
+      "at": [
+        27,
+        50.635
+      ],
+      "sch": [
+        439.42,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "840cfcca-a475-4e35-a647-a9490491c7ce",
+      "axis": null
+    },
+    {
+      "ref": "R211",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS4_MIN",
+        "LED_AXIS4_MIN"
+      ],
+      "at": [
+        34,
+        50.635
+      ],
+      "sch": [
+        439.42,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "240859ef-83b1-42a7-b0c8-194e4228e66e",
+      "axis": null
+    },
+    {
+      "ref": "D11",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS4_MIN",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        50.635
+      ],
+      "sch": [
+        439.42,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "d137a647-5e78-454e-9f34-0f8cce127c4e",
+      "axis": null
+    },
+    {
+      "ref": "R311",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS4_MIN"
+      ],
+      "at": [
+        62,
+        50.635
+      ],
+      "sch": [
+        439.42,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "1c5ad106-c7aa-4855-b6ae-200e1e380e20",
+      "axis": null
+    },
+    {
+      "ref": "C11",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS4_MIN",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        50.635
+      ],
+      "sch": [
+        439.42,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "916bfe5f-832f-4d9b-a4bd-ac23c451bcc2",
+      "axis": null
+    },
+    {
+      "ref": "R112",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS4_MAX",
+        "MID_AXIS4_MAX"
+      ],
+      "at": [
+        27,
+        53.175
+      ],
+      "sch": [
+        534.67,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "8478020c-dd63-4701-af85-18ba4b2e27b0",
+      "axis": null
+    },
+    {
+      "ref": "R212",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS4_MAX",
+        "LED_AXIS4_MAX"
+      ],
+      "at": [
+        34,
+        53.175
+      ],
+      "sch": [
+        534.67,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "27733d79-dbad-408d-a712-76953571e28c",
+      "axis": null
+    },
+    {
+      "ref": "D12",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS4_MAX",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        53.175
+      ],
+      "sch": [
+        534.67,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "e75a4390-5296-4763-b2fc-bd90faf0b577",
+      "axis": null
+    },
+    {
+      "ref": "R312",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS4_MAX"
+      ],
+      "at": [
+        62,
+        53.175
+      ],
+      "sch": [
+        534.67,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "1fecfce0-b221-446b-8375-7a613ccb3aa6",
+      "axis": null
+    },
+    {
+      "ref": "C12",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS4_MAX",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        53.175
+      ],
+      "sch": [
+        534.67,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "02513ac8-2427-4f6e-9a2a-00a528a9919f",
+      "axis": null
+    },
+    {
+      "ref": "U13",
+      "val": "TLP293-4 GB quad optocoupler",
+      "sym": "TLP293_4_GB",
+      "nets": [
+        "LED_AXIS5_HOME",
+        "FIELD_0V",
+        "LED_AXIS5_MIN",
+        "FIELD_0V",
+        "LED_AXIS5_MAX",
+        "FIELD_0V",
+        "LED_AXIS6_HOME",
+        "FIELD_0V",
+        "LOGIC_GND",
+        "LOGIC_AXIS6_HOME",
+        "LOGIC_GND",
+        "LOGIC_AXIS5_MAX",
+        "LOGIC_GND",
+        "LOGIC_AXIS5_MIN",
+        "LOGIC_GND",
+        "LOGIC_AXIS5_HOME"
+      ],
+      "at": [
+        52,
+        69
+      ],
+      "sch": [
+        585.47,
+        250.19
+      ],
+      "ori": 0,
+      "uuid": "9dd8366c-50da-4b44-9a9d-b0242994c167",
+      "axis": null
+    },
+    {
+      "ref": "R113",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS5_HOME",
+        "MID_AXIS5_HOME"
+      ],
+      "at": [
+        27,
+        64.555
+      ],
+      "sch": [
+        629.92,
+        614.6800000000001
+      ],
+      "ori": 0,
+      "uuid": "d2b7f185-831d-45b8-a582-ab89fdb430e6",
+      "axis": null
+    },
+    {
+      "ref": "R213",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS5_HOME",
+        "LED_AXIS5_HOME"
+      ],
+      "at": [
+        34,
+        64.555
+      ],
+      "sch": [
+        629.92,
+        635.0
+      ],
+      "ori": 0,
+      "uuid": "efc08add-2b3c-4c7f-9fc5-189d356010b9",
+      "axis": null
+    },
+    {
+      "ref": "D13",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS5_HOME",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        64.555
+      ],
+      "sch": [
+        629.92,
+        655.32
+      ],
+      "ori": 0,
+      "uuid": "85461f20-1c7f-4aa8-b5ca-29b3df5e6851",
+      "axis": null
+    },
+    {
+      "ref": "R313",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS5_HOME"
+      ],
+      "at": [
+        62,
+        64.555
+      ],
+      "sch": [
+        629.92,
+        674.37
+      ],
+      "ori": 0,
+      "uuid": "69bf945b-0e95-45b4-a899-cc85e286e372",
+      "axis": null
+    },
+    {
+      "ref": "C13",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS5_HOME",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        64.555
+      ],
+      "sch": [
+        629.92,
+        694.69
+      ],
+      "ori": 0,
+      "uuid": "83c2432a-55d2-4030-86d9-6be0a23184b9",
+      "axis": null
+    },
+    {
+      "ref": "R114",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS5_MIN",
+        "MID_AXIS5_MIN"
+      ],
+      "at": [
+        27,
+        67.09500000000001
+      ],
+      "sch": [
+        59.69,
+        730.25
+      ],
+      "ori": 0,
+      "uuid": "8c1deb85-6fc8-416a-ae2f-e88124347003",
+      "axis": null
+    },
+    {
+      "ref": "R214",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS5_MIN",
+        "LED_AXIS5_MIN"
+      ],
+      "at": [
+        34,
+        67.09500000000001
+      ],
+      "sch": [
+        59.69,
+        750.57
+      ],
+      "ori": 0,
+      "uuid": "bc69663a-393b-4cb2-918c-e4bc5a6f701d",
+      "axis": null
+    },
+    {
+      "ref": "D14",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS5_MIN",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        67.09500000000001
+      ],
+      "sch": [
+        59.69,
+        769.62
+      ],
+      "ori": 0,
+      "uuid": "a5a33b0d-84bd-41cc-9ac0-58b6ede72399",
+      "axis": null
+    },
+    {
+      "ref": "R314",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS5_MIN"
+      ],
+      "at": [
+        62,
+        67.09500000000001
+      ],
+      "sch": [
+        59.69,
+        789.94
+      ],
+      "ori": 0,
+      "uuid": "36412f44-044b-4e7a-a8d1-5e67dcff4d25",
+      "axis": null
+    },
+    {
+      "ref": "C14",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS5_MIN",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        67.09500000000001
+      ],
+      "sch": [
+        59.69,
+        810.26
+      ],
+      "ori": 0,
+      "uuid": "71b281e7-657e-4cbe-9f2c-8aa95545909d",
+      "axis": null
+    },
+    {
+      "ref": "R115",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS5_MAX",
+        "MID_AXIS5_MAX"
+      ],
+      "at": [
+        27,
+        69.635
+      ],
+      "sch": [
+        154.94,
+        730.25
+      ],
+      "ori": 0,
+      "uuid": "dfe24cb2-08c4-44d6-8f53-f599c100ad89",
+      "axis": null
+    },
+    {
+      "ref": "R215",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS5_MAX",
+        "LED_AXIS5_MAX"
+      ],
+      "at": [
+        34,
+        69.635
+      ],
+      "sch": [
+        154.94,
+        750.57
+      ],
+      "ori": 0,
+      "uuid": "9cca06de-1906-42e3-b427-f618f58f6bfb",
+      "axis": null
+    },
+    {
+      "ref": "D15",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS5_MAX",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        69.635
+      ],
+      "sch": [
+        154.94,
+        769.62
+      ],
+      "ori": 0,
+      "uuid": "c690aed5-b891-432c-9c89-e054bf7d873d",
+      "axis": null
+    },
+    {
+      "ref": "R315",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS5_MAX"
+      ],
+      "at": [
+        62,
+        69.635
+      ],
+      "sch": [
+        154.94,
+        789.94
+      ],
+      "ori": 0,
+      "uuid": "9ee1150a-8ef7-480d-88cc-c6cd617034cb",
+      "axis": null
+    },
+    {
+      "ref": "C15",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS5_MAX",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        69.635
+      ],
+      "sch": [
+        154.94,
+        810.26
+      ],
+      "ori": 0,
+      "uuid": "2e9c4a1e-cfab-40a3-af56-9169d1d5652e",
+      "axis": null
+    },
+    {
+      "ref": "R116",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS6_HOME",
+        "MID_AXIS6_HOME"
+      ],
+      "at": [
+        27,
+        72.17500000000001
+      ],
+      "sch": [
+        250.19,
+        730.25
+      ],
+      "ori": 0,
+      "uuid": "4ab57ffe-08e2-4821-8b35-a53e4a8e146a",
+      "axis": null
+    },
+    {
+      "ref": "R216",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS6_HOME",
+        "LED_AXIS6_HOME"
+      ],
+      "at": [
+        34,
+        72.17500000000001
+      ],
+      "sch": [
+        250.19,
+        750.57
+      ],
+      "ori": 0,
+      "uuid": "ed5bd727-0e39-4982-abff-d714b4613278",
+      "axis": null
+    },
+    {
+      "ref": "D16",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS6_HOME",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        72.17500000000001
+      ],
+      "sch": [
+        250.19,
+        769.62
+      ],
+      "ori": 0,
+      "uuid": "6d77bf57-ced2-46c2-99ef-d96ff6b0f41c",
+      "axis": null
+    },
+    {
+      "ref": "R316",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS6_HOME"
+      ],
+      "at": [
+        62,
+        72.17500000000001
+      ],
+      "sch": [
+        250.19,
+        789.94
+      ],
+      "ori": 0,
+      "uuid": "7d9b3d8a-fead-4332-b2ce-9d8fe72e658b",
+      "axis": null
+    },
+    {
+      "ref": "C16",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS6_HOME",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        72.17500000000001
+      ],
+      "sch": [
+        250.19,
+        810.26
+      ],
+      "ori": 0,
+      "uuid": "c60935cc-8661-4eca-8e33-7b0b7cb3f06d",
+      "axis": null
+    },
+    {
+      "ref": "U14",
+      "val": "TLP293-4 GB quad optocoupler",
+      "sym": "TLP293_4_GB",
+      "nets": [
+        "LED_AXIS6_MIN",
+        "FIELD_0V",
+        "LED_AXIS6_MAX",
+        "FIELD_0V",
+        "LED_FIELD_RAIL_PRESENT_RAW",
+        "FIELD_0V",
+        null,
+        "FIELD_0V",
+        "LOGIC_GND",
+        null,
+        "LOGIC_GND",
+        "LOGIC_FIELD_RAIL_PRESENT_RAW",
+        "LOGIC_GND",
+        "LOGIC_AXIS6_MAX",
+        "LOGIC_GND",
+        "LOGIC_AXIS6_MIN"
+      ],
+      "at": [
+        52,
+        88
+      ],
+      "sch": [
+        134.62,
+        439.42
+      ],
+      "ori": 0,
+      "uuid": "f60fd3ca-840b-4708-8ad4-5182e77571b4",
+      "axis": null
+    },
+    {
+      "ref": "R117",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS6_MIN",
+        "MID_AXIS6_MIN"
+      ],
+      "at": [
+        27,
+        83.555
+      ],
+      "sch": [
+        345.44,
+        730.25
+      ],
+      "ori": 0,
+      "uuid": "dcd58854-5d50-4df5-b0b3-33b4d7dead74",
+      "axis": null
+    },
+    {
+      "ref": "R217",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS6_MIN",
+        "LED_AXIS6_MIN"
+      ],
+      "at": [
+        34,
+        83.555
+      ],
+      "sch": [
+        345.44,
+        750.57
+      ],
+      "ori": 0,
+      "uuid": "add3408e-4ebb-45b6-a957-fb475e0af5da",
+      "axis": null
+    },
+    {
+      "ref": "D17",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS6_MIN",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        83.555
+      ],
+      "sch": [
+        345.44,
+        769.62
+      ],
+      "ori": 0,
+      "uuid": "d5da6cb4-1f0e-4f4f-bacb-b0774c8dffaa",
+      "axis": null
+    },
+    {
+      "ref": "R317",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS6_MIN"
+      ],
+      "at": [
+        62,
+        83.555
+      ],
+      "sch": [
+        345.44,
+        789.94
+      ],
+      "ori": 0,
+      "uuid": "f2810e48-a730-41d6-85ac-8c7b7767ae63",
+      "axis": null
+    },
+    {
+      "ref": "C17",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS6_MIN",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        83.555
+      ],
+      "sch": [
+        345.44,
+        810.26
+      ],
+      "ori": 0,
+      "uuid": "05b4f967-39a9-4945-9a50-cbb3d1d2d5cc",
+      "axis": null
+    },
+    {
+      "ref": "R118",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_AXIS6_MAX",
+        "MID_AXIS6_MAX"
+      ],
+      "at": [
+        27,
+        86.09500000000001
+      ],
+      "sch": [
+        439.42,
+        730.25
+      ],
+      "ori": 0,
+      "uuid": "3d8cc112-c49f-4c20-ab54-835d681f0424",
+      "axis": null
+    },
+    {
+      "ref": "R218",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_AXIS6_MAX",
+        "LED_AXIS6_MAX"
+      ],
+      "at": [
+        34,
+        86.09500000000001
+      ],
+      "sch": [
+        439.42,
+        750.57
+      ],
+      "ori": 0,
+      "uuid": "f505c2bf-2e35-4624-8b62-36855e199132",
+      "axis": null
+    },
+    {
+      "ref": "D18",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_AXIS6_MAX",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        86.09500000000001
+      ],
+      "sch": [
+        439.42,
+        769.62
+      ],
+      "ori": 0,
+      "uuid": "b4c9d9d7-46b9-4e06-a31b-2dce3e4afe72",
+      "axis": null
+    },
+    {
+      "ref": "R318",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_AXIS6_MAX"
+      ],
+      "at": [
+        62,
+        86.09500000000001
+      ],
+      "sch": [
+        439.42,
+        789.94
+      ],
+      "ori": 0,
+      "uuid": "b1082c3c-988c-49b0-a4f7-1103a8cff05d",
+      "axis": null
+    },
+    {
+      "ref": "C18",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_AXIS6_MAX",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        86.09500000000001
+      ],
+      "sch": [
+        439.42,
+        810.26
+      ],
+      "ori": 0,
+      "uuid": "1c793c2d-e709-4986-b66f-67aebe42697b",
+      "axis": null
+    },
+    {
+      "ref": "R119",
+      "val": "3.3k 1% 0.25W (series 1)",
+      "sym": "R_1206",
+      "nets": [
+        "FIELD_24V_PROTECTED",
+        "MID_FIELD_RAIL_PRESENT_RAW"
+      ],
+      "at": [
+        27,
+        88.635
+      ],
+      "sch": [
+        534.67,
+        730.25
+      ],
+      "ori": 0,
+      "uuid": "a61d576b-5c49-4075-a8b9-8dfac2cdadf4",
+      "axis": null
+    },
+    {
+      "ref": "R219",
+      "val": "3.3k 1% 0.25W (series 2)",
+      "sym": "R_1206",
+      "nets": [
+        "MID_FIELD_RAIL_PRESENT_RAW",
+        "LED_FIELD_RAIL_PRESENT_RAW"
+      ],
+      "at": [
+        34,
+        88.635
+      ],
+      "sch": [
+        534.67,
+        750.57
+      ],
+      "ori": 0,
+      "uuid": "8c271f48-1538-4ae0-9dd2-5dad42d8975d",
+      "axis": null
+    },
+    {
+      "ref": "D19",
+      "val": "1N4148W-7-F LED reverse protection",
+      "sym": "1N4148W",
+      "nets": [
+        "LED_FIELD_RAIL_PRESENT_RAW",
+        "FIELD_0V"
+      ],
+      "at": [
+        41,
+        88.635
+      ],
+      "sch": [
+        534.67,
+        769.62
+      ],
+      "ori": 0,
+      "uuid": "997f39e8-c018-4ead-82f0-1c1d16aa5f5b",
+      "axis": null
+    },
+    {
+      "ref": "R319",
+      "val": "8.2k 1% logic pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_FIELD_RAIL_PRESENT_RAW"
+      ],
+      "at": [
+        62,
+        88.635
+      ],
+      "sch": [
+        534.67,
+        789.94
+      ],
+      "ori": 0,
+      "uuid": "129b779a-fbcb-4172-a021-0b4b9187855a",
+      "axis": null
+    },
+    {
+      "ref": "C19",
+      "val": "10nF 50V X7R logic filter",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_FIELD_RAIL_PRESENT_RAW",
+        "LOGIC_GND"
+      ],
+      "at": [
+        68,
+        88.635
+      ],
+      "sch": [
+        534.67,
+        810.26
+      ],
+      "ori": 0,
+      "uuid": "1c756180-c7a0-447e-8b12-9f018329f979",
+      "axis": null
+    },
+    {
+      "ref": "U1",
+      "val": "MCP23017-E/SO local field expander",
+      "sym": "MCP23017_E_SO",
+      "nets": [
+        "LOGIC_AXIS3_HOME",
+        "LOGIC_AXIS3_MIN",
+        "LOGIC_AXIS3_MAX",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "LOGIC_3V3",
+        "LOGIC_GND",
+        null,
+        "FIELD_SCL",
+        "FIELD_SDA",
+        null,
+        "LOGIC_GND",
+        "LOGIC_GND",
+        "LOGIC_GND",
+        "RESET_1",
+        null,
+        null,
+        "LOGIC_AXIS1_HOME",
+        "LOGIC_AXIS1_MIN",
+        "LOGIC_AXIS1_MAX",
+        "LOGIC_AXIS2_HOME",
+        "LOGIC_AXIS2_MIN",
+        "LOGIC_AXIS2_MAX",
+        null,
+        null
+      ],
+      "at": [
+        84,
+        25
+      ],
+      "sch": [
+        420.37,
+        129.54
+      ],
+      "ori": 0,
+      "uuid": "b8dcc6b6-1933-4474-8565-fbe2326856b2",
+      "axis": null
+    },
+    {
+      "ref": "R401",
+      "val": "10k reset pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "RESET_1"
+      ],
+      "at": [
+        93,
+        25
+      ],
+      "sch": [
+        420.37,
+        193.04
+      ],
+      "ori": 0,
+      "uuid": "95cb9e8d-1bfc-476e-ae0d-9d73d5783018",
+      "axis": null
+    },
+    {
+      "ref": "C101",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_GND"
+      ],
+      "at": [
+        93,
+        30
+      ],
+      "sch": [
+        420.37,
+        209.55
+      ],
+      "ori": 0,
+      "uuid": "608a95f2-9ed6-4c0d-adb7-816377e99656",
+      "axis": null
+    },
+    {
+      "ref": "U2",
+      "val": "MCP23017-E/SO local field expander",
+      "sym": "MCP23017_E_SO",
+      "nets": [
+        "LOGIC_AXIS6_HOME",
+        "LOGIC_AXIS6_MIN",
+        "LOGIC_AXIS6_MAX",
+        "LOGIC_FIELD_RAIL_PRESENT_RAW",
+        null,
+        null,
+        null,
+        null,
+        "LOGIC_3V3",
+        "LOGIC_GND",
+        null,
+        "FIELD_SCL",
+        "FIELD_SDA",
+        null,
+        "LOGIC_3V3",
+        "LOGIC_GND",
+        "LOGIC_GND",
+        "RESET_2",
+        null,
+        null,
+        "LOGIC_AXIS4_HOME",
+        "LOGIC_AXIS4_MIN",
+        "LOGIC_AXIS4_MAX",
+        "LOGIC_AXIS5_HOME",
+        "LOGIC_AXIS5_MIN",
+        "LOGIC_AXIS5_MAX",
+        null,
+        null
+      ],
+      "at": [
+        84,
+        73
+      ],
+      "sch": [
+        590.55,
+        129.54
+      ],
+      "ori": 0,
+      "uuid": "c639edbf-dd44-4cf6-a1a8-ca2d95f44bbf",
+      "axis": null
+    },
+    {
+      "ref": "R402",
+      "val": "10k reset pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "RESET_2"
+      ],
+      "at": [
+        93,
+        73
+      ],
+      "sch": [
+        590.55,
+        193.04
+      ],
+      "ori": 0,
+      "uuid": "6e36dbc9-c103-434c-9bc2-3e6dd61212dc",
+      "axis": null
+    },
+    {
+      "ref": "C102",
+      "val": "100nF 16V X7R",
+      "sym": "C_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_GND"
+      ],
+      "at": [
+        93,
+        78
+      ],
+      "sch": [
+        590.55,
+        209.55
+      ],
+      "ori": 0,
+      "uuid": "262101b6-e787-4900-b8a9-942b6b417a20",
+      "axis": null
+    },
+    {
+      "ref": "J302",
+      "val": "LOCAL 3V3 I2C ONLY",
+      "sym": "JST_XH_4",
+      "nets": [
+        "LOGIC_3V3",
+        "LOGIC_GND",
+        "FIELD_SDA",
+        "FIELD_SCL"
+      ],
+      "at": [
+        94,
+        8
+      ],
+      "sch": [
+        529.59,
+        364.49
+      ],
+      "ori": 0,
+      "uuid": "5477fd2d-53a1-4d17-a0a1-28f140b7e157",
+      "axis": null
+    },
+    {
+      "ref": "R411",
+      "val": "4.7k I2C SDA pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "FIELD_SDA"
+      ],
+      "at": [
+        98,
+        45
+      ],
+      "sch": [
+        529.59,
+        389.89
+      ],
+      "ori": 0,
+      "uuid": "42baa967-5530-4909-8ebe-092ce6b147a7",
+      "axis": null
+    },
+    {
+      "ref": "R412",
+      "val": "4.7k I2C SCL pullup",
+      "sym": "R_0603",
+      "nets": [
+        "LOGIC_3V3",
+        "FIELD_SCL"
+      ],
+      "at": [
+        98,
+        49
+      ],
+      "sch": [
+        529.59,
+        410.21
+      ],
+      "ori": 0,
+      "uuid": "dd3b4e84-dc00-48e0-ad5c-d4f4e8755635",
+      "axis": null
+    },
+    {
+      "ref": "#FLG01",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "FIELD_0V"
+      ],
+      "at": null,
+      "sch": [
+        684.53,
+        190.5
+      ],
+      "ori": 0,
+      "uuid": "62ea009f-56c3-4a4c-af21-7605b24b510d",
+      "axis": null
+    },
+    {
+      "ref": "#FLG02",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "FIELD_24V_PROTECTED"
+      ],
+      "at": null,
+      "sch": [
+        720.09,
+        190.5
+      ],
+      "ori": 0,
+      "uuid": "52eded6f-be51-4466-a259-4ec6a15dd2a7",
+      "axis": null
+    },
+    {
+      "ref": "#FLG03",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "LOGIC_GND"
+      ],
+      "at": null,
+      "sch": [
+        754.38,
+        190.5
+      ],
+      "ori": 0,
+      "uuid": "bcb0192e-0bcc-4352-8b35-368e281756c0",
+      "axis": null
+    },
+    {
+      "ref": "#FLG04",
+      "val": "PWR_FLAG",
+      "sym": "PWR_FLAG",
+      "nets": [
+        "LOGIC_3V3"
+      ],
+      "at": null,
+      "sch": [
+        789.94,
+        190.5
+      ],
+      "ori": 0,
+      "uuid": "9a74016f-6ebf-4fe1-a87b-62d5fc02223d",
+      "axis": null
+    }
+  ],
+  "netCount": 83,
+  "nativeFootprints": 121,
+  "status": "PLACEMENT ONLY, UNROUTED, NO PHYSICAL RELEASE"
+}

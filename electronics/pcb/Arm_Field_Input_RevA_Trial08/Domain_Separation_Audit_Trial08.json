@@ -1,0 +1,77 @@
+{
+  "domainCopperBoundingExtremaMm": {
+    "FIELD": [
+      0.6,
+      49.8
+    ],
+    "LOGIC": [
+      54.2,
+      111.4
+    ]
+  },
+  "violations": [],
+  "zonesAndRuleAreas": [
+    {
+      "name": "LOGIC_GND domain return F.Cu",
+      "layer": "F.Cu",
+      "rule": false,
+      "fieldLogicXboundsMm": [
+        54.2,
+        111.4
+      ],
+      "filled": true
+    },
+    {
+      "name": "FIELD_0V domain return F.Cu",
+      "layer": "F.Cu",
+      "rule": false,
+      "fieldLogicXboundsMm": [
+        0.6,
+        49.8
+      ],
+      "filled": true
+    },
+    {
+      "name": "Field logic no copper corridor",
+      "layer": "F.Cu",
+      "rule": true,
+      "fieldLogicXboundsMm": [
+        50.0,
+        54.0
+      ],
+      "filled": false
+    },
+    {
+      "name": "LOGIC_GND domain return B.Cu",
+      "layer": "B.Cu",
+      "rule": false,
+      "fieldLogicXboundsMm": [
+        54.2,
+        111.4
+      ],
+      "filled": true
+    },
+    {
+      "name": "Field logic no copper corridor",
+      "layer": "B.Cu",
+      "rule": true,
+      "fieldLogicXboundsMm": [
+        50.0,
+        54.0
+      ],
+      "filled": false
+    },
+    {
+      "name": "FIELD_0V domain return B.Cu",
+      "layer": "B.Cu",
+      "rule": false,
+      "fieldLogicXboundsMm": [
+        0.6,
+        49.8
+      ],
+      "filled": true
+    }
+  ],
+  "conservativeGapMm": 4.400000000000006,
+  "note": "Bounding check pads, tracks, vias and zone outlines. Native DRC also verifies rule-area constraints; no system-level galvanic isolation or safety certification."
+}

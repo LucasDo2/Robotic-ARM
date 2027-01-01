@@ -1,0 +1,3503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Arm_Field_Input_RevA.kicad_sch</source>
+    <date>2026-12-31T18:21:59</date>
+    <tool>Eeschema 10.0.9</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Robotic ARM - NC field feedback interface</title>
+        <company/>
+        <rev>A trial 06</rev>
+        <date/>
+        <source>Arm_Field_Input_RevA.kicad_sch</source>
+        <comment number="1" value="Separate 24V field and 3V3 logic domains; not safety rated."/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1cbae9df-a344-472d-8223-18c2cc285c52</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d8edba5a-1a06-4ff8-96ea-47557dbb5b20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7ac2e758-e286-4a86-896d-82d036c03a0d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2116b098-e50b-47ed-90e2-2d66697c529b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45944ea9-58c5-4102-b30c-ddafb15d28b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2904c6ab-ae33-4e1d-8b69-5d422413f0fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fe54c97-8eff-4b42-a139-d04a52b07af6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c57d9737-a001-4152-9989-2beccc5745c0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>72652911-7609-46d9-8b62-6e16cb3cb94d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5db0fb26-5fc7-49a5-85d8-63e2007909ec</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>916bfe5f-832f-4d9b-a4bd-ac23c451bcc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02513ac8-2427-4f6e-9a2a-00a528a9919f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83c2432a-55d2-4030-86d9-6be0a23184b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>71b281e7-657e-4cbe-9f2c-8aa95545909d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2e9c4a1e-cfab-40a3-af56-9169d1d5652e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c60935cc-8661-4eca-8e33-7b0b7cb3f06d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05b4f967-39a9-4945-9a50-cbb3d1d2d5cc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c793c2d-e709-4986-b66f-67aebe42697b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>10nF 50V X7R logic filter</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c756180-c7a0-447e-8b12-9f018329f979</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C101">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>608a95f2-9ed6-4c0d-adb7-816377e99656</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C102">
+      <value>100nF 16V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="C_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>262101b6-e787-4900-b8a9-942b6b417a20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D1">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8b14471-9fa9-4ac8-979e-61cea3a77da2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D2">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>94950b5c-8d5e-4813-8056-a560b606c19e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D3">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b554dbf0-f4e7-4789-b01c-ba3a0c555fe1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D4">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>28940803-3779-426b-9f85-390bfc64adf2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D5">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0c4d1213-f086-4b2e-9cba-919bb6a15bdf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D6">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f94b6c22-2990-47e6-bdb2-145c452eb0d0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D7">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>53766003-aa39-405f-80b9-e06be334ecdd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D8">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>267b1692-13de-4ca2-9ee6-668ec65f9232</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D9">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0568d932-ea61-4b95-b384-22452cd1aae1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D10">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>11660867-c4b4-4da2-b422-d83551c11f36</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D11">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d137a647-5e78-454e-9f34-0f8cce127c4e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D12">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e75a4390-5296-4763-b2fc-bd90faf0b577</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D13">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>85461f20-1c7f-4aa8-b5ca-29b3df5e6851</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D14">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a5a33b0d-84bd-41cc-9ac0-58b6ede72399</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D15">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c690aed5-b891-432c-9c89-e054bf7d873d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D16">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6d77bf57-ced2-46c2-99ef-d96ff6b0f41c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D17">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d5da6cb4-1f0e-4f4f-bacb-b0774c8dffaa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D18">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b4c9d9d7-46b9-4e06-a31b-2dce3e4afe72</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D19">
+      <value>1N4148W-7-F LED reverse protection</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="1N4148W" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>997f39e8-c018-4ead-82f0-1c1d16aa5f5b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D100">
+      <value>SZ1SMB28CAT3G 28V bidirectional TVS candidate</value>
+      <footprint>Diode_SMD:D_SMB</footprint>
+      <fields>
+        <field name="Footprint">Diode_SMD:D_SMB</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="SMBJ28CA" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2132a93-c494-421a-ae86-68644a7ed7e4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J101">
+      <value>AXIS 1 NC SWITCHES 24V FIELD</value>
+      <footprint>Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8d36ea50-d171-4e45-9e18-34a2adf8ff3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J102">
+      <value>AXIS 2 NC SWITCHES 24V FIELD</value>
+      <footprint>Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eaea9bdc-aa22-48f7-ad67-fca3128686c7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J103">
+      <value>AXIS 3 NC SWITCHES 24V FIELD</value>
+      <footprint>Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>556f4349-2f2c-4c55-980a-128c047f60e3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J104">
+      <value>AXIS 4 NC SWITCHES 24V FIELD</value>
+      <footprint>Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>307316f6-5351-497f-a494-716802a8fe2b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J105">
+      <value>AXIS 5 NC SWITCHES 24V FIELD</value>
+      <footprint>Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2b417659-1092-47e5-84f7-b70ea16abec4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J106">
+      <value>AXIS 6 NC SWITCHES 24V FIELD</value>
+      <footprint>Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B4P-VH_1x04_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a3d4da40-ffdf-4882-b35c-1378132c16ef</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J301">
+      <value>PROTECTED FIELD 24V ONLY</value>
+      <footprint>Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_VH_2" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1210e955-8d96-405b-8f21-3281bb5e349a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J302">
+      <value>LOCAL 3V3 I2C ONLY</value>
+      <footprint>Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="JST_XH_4" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5477fd2d-53a1-4d17-a0a1-28f140b7e157</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R101">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1710538a-3991-4ece-8db3-c4298311fc29</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R102">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a8ba4a37-6be8-4541-a516-417b547dd9c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R103">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ab6d417-cf2d-4260-a4a0-d00e5131172a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R104">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bfc75f7d-2092-4520-8d95-ae7a706efc4c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R105">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>32f865a2-cd01-4e2d-8ab1-732593fcb2b5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R106">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>52c8eaaa-c878-4a47-9fa8-7762c2eace3c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R107">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>96698227-890e-4080-b498-e7196cab9a65</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R108">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>30f0dbc9-2eb8-49a1-890a-c3d18fdde94d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R109">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a1e86cda-6775-4383-ad7f-0d0211bad216</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R110">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7868d66d-198b-4b19-a5f9-449517512ced</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R111">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>840cfcca-a475-4e35-a647-a9490491c7ce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R112">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8478020c-dd63-4701-af85-18ba4b2e27b0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R113">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2b7f185-831d-45b8-a582-ab89fdb430e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R114">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c1deb85-6fc8-416a-ae2f-e88124347003</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R115">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dfe24cb2-08c4-44d6-8f53-f599c100ad89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R116">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ab57ffe-08e2-4821-8b35-a53e4a8e146a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R117">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dcd58854-5d50-4df5-b0b3-33b4d7dead74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R118">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d8cc112-c49f-4c20-ab54-835d681f0424</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R119">
+      <value>3.3k 1% 0.25W (series 1)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a61d576b-5c49-4075-a8b9-8dfac2cdadf4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R201">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b20687f5-281c-416d-9c78-7511aaad13cf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R202">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bda06c93-14a9-4603-9634-21186f6736f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R203">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e8d8c4bb-6962-45cb-aa5d-1329178452d7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R204">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>207eccdb-7836-4261-a8fa-0b785aece3bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R205">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fdbde3d9-bd64-4a88-9507-c21d8ac798da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R206">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fa62d288-0561-4154-b3cc-70c9ea991b56</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R207">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81e6c91e-b620-47eb-af52-b96611282478</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R208">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8e6be43a-e945-449c-8ab3-a2e3d39e1ecc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R209">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>57820c5b-30d7-42ad-8068-4d7920b0e13e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R210">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2847035e-9c04-4434-883b-c0e56418e786</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R211">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>240859ef-83b1-42a7-b0c8-194e4228e66e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R212">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>27733d79-dbad-408d-a712-76953571e28c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R213">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>efc08add-2b3c-4c7f-9fc5-189d356010b9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R214">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc69663a-393b-4cb2-918c-e4bc5a6f701d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R215">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9cca06de-1906-42e3-b427-f618f58f6bfb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R216">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed5bd727-0e39-4982-abff-d714b4613278</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R217">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>add3408e-4ebb-45b6-a957-fb475e0af5da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R218">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f505c2bf-2e35-4624-8b62-36855e199132</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R219">
+      <value>3.3k 1% 0.25W (series 2)</value>
+      <footprint>Resistor_SMD:R_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_1206" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8c271f48-1538-4ae0-9dd2-5dad42d8975d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R301">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d2b8dade-d869-4bae-8903-41dfa1bd8fb8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R302">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>079acced-6ee1-4521-922c-02ef973c69c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R303">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f5c4b2a-d405-4694-8c99-d301969c6e13</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R304">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7befdf3c-5ef8-433a-b512-41a08f69a97b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R305">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f00368d5-bbed-4bb2-905a-1bd9c6e4e201</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R306">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0adb0731-d8d4-43cf-a1f4-178bbd0bcd30</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R307">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4dc7185b-7030-4c32-9e16-c4101b8df22f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R308">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7095ae6c-22d8-4bd2-a8f7-a89786e2bf62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R309">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0e56834d-4a3a-45ca-b0cd-1e39b72b1e7c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R310">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>10f78e44-29ca-41a9-84e3-73b003738a69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R311">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c5ad106-c7aa-4855-b6ae-200e1e380e20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R312">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1fecfce0-b221-446b-8375-7a613ccb3aa6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R313">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>69bf945b-0e95-45b4-a899-cc85e286e372</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R314">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>36412f44-044b-4e7a-a8d1-5e67dcff4d25</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R315">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ee1150a-8ef7-480d-88cc-c6cd617034cb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R316">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7d9b3d8a-fead-4332-b2ce-9d8fe72e658b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R317">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f2810e48-a730-41d6-85ac-8c7b7767ae63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R318">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1082c3c-988c-49b0-a4f7-1103a8cff05d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R319">
+      <value>8.2k 1% logic pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>129b779a-fbcb-4172-a021-0b4b9187855a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R401">
+      <value>10k reset pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>95cb9e8d-1bfc-476e-ae0d-9d73d5783018</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R402">
+      <value>10k reset pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6e36dbc9-c103-434c-9bc2-3e6dd61212dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R411">
+      <value>4.7k I2C SDA pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>42baa967-5530-4909-8ebe-092ce6b147a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R412">
+      <value>4.7k I2C SCL pullup</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="R_0603" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dd3b4e84-dc00-48e0-ad5c-d4f4e8755635</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>MCP23017-E/SO local field expander</value>
+      <footprint>Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="MCP23017_E_SO" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8dcc6b6-1933-4474-8565-fbe2326856b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>MCP23017-E/SO local field expander</value>
+      <footprint>Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="MCP23017_E_SO" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c639edbf-dd44-4cf6-a1a8-ca2d95f44bbf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U10">
+      <value>TLP293-4 GB quad optocoupler</value>
+      <footprint>Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="TLP293_4_GB" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>924287cc-7a4b-4f45-86d0-795fb82222e2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U11">
+      <value>TLP293-4 GB quad optocoupler</value>
+      <footprint>Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="TLP293_4_GB" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3d7f7574-6f47-4424-a13a-359c9bc74001</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U12">
+      <value>TLP293-4 GB quad optocoupler</value>
+      <footprint>Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="TLP293_4_GB" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8dc29172-ce97-41fe-b6e8-375a19c73edf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U13">
+      <value>TLP293-4 GB quad optocoupler</value>
+      <footprint>Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="TLP293_4_GB" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dd8366c-50da-4b44-9a9d-b0242994c167</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U14">
+      <value>TLP293-4 GB quad optocoupler</value>
+      <footprint>Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</footprint>
+      <fields>
+        <field name="Footprint">Package_SO:SOIC-16_4.55x10.3mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ArmField" part="TLP293_4_GB" description=""/>
+      <property name="Sheetname" value="Arm_Field_Input_RevA"/>
+      <property name="Sheetfile" value="Arm_Field_Input_RevA.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f60fd3ca-840b-4708-8ad4-5182e77571b4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ArmField" part="1N4148W">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1N4148W</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="C_0603">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="JST_VH_2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_VH_2</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="JST_VH_4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_VH_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="JST_XH_4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">JST_XH_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="PIN1" type="passive"/>
+        <pin num="2" name="PIN2" type="passive"/>
+        <pin num="3" name="PIN3" type="passive"/>
+        <pin num="4" name="PIN4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="MCP23017_E_SO">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">MCP23017_E_SO</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GPB0" type="bidirectional"/>
+        <pin num="2" name="GPB1" type="bidirectional"/>
+        <pin num="3" name="GPB2" type="bidirectional"/>
+        <pin num="4" name="GPB3" type="bidirectional"/>
+        <pin num="5" name="GPB4" type="bidirectional"/>
+        <pin num="6" name="GPB5" type="bidirectional"/>
+        <pin num="7" name="GPB6" type="bidirectional"/>
+        <pin num="8" name="GPB7" type="output"/>
+        <pin num="9" name="VDD" type="power_in"/>
+        <pin num="10" name="VSS" type="power_in"/>
+        <pin num="11" name="NC" type="no_connect"/>
+        <pin num="12" name="SCL" type="input"/>
+        <pin num="13" name="SDA" type="bidirectional"/>
+        <pin num="14" name="NC" type="no_connect"/>
+        <pin num="15" name="A0" type="input"/>
+        <pin num="16" name="A1" type="input"/>
+        <pin num="17" name="A2" type="input"/>
+        <pin num="18" name="RESET" type="input"/>
+        <pin num="19" name="INTB" type="output"/>
+        <pin num="20" name="INTA" type="output"/>
+        <pin num="21" name="GPA0" type="bidirectional"/>
+        <pin num="22" name="GPA1" type="bidirectional"/>
+        <pin num="23" name="GPA2" type="bidirectional"/>
+        <pin num="24" name="GPA3" type="bidirectional"/>
+        <pin num="25" name="GPA4" type="bidirectional"/>
+        <pin num="26" name="GPA5" type="bidirectional"/>
+        <pin num="27" name="GPA6" type="bidirectional"/>
+        <pin num="28" name="GPA7" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="R_0603">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_0603</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="R_1206">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R_1206</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="SMBJ28CA">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">SMBJ28CA</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ArmField" part="TLP293_4_GB">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">TLP293_4_GB</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="K1" type="passive"/>
+        <pin num="3" name="A2" type="passive"/>
+        <pin num="4" name="K2" type="passive"/>
+        <pin num="5" name="A3" type="passive"/>
+        <pin num="6" name="K3" type="passive"/>
+        <pin num="7" name="A4" type="passive"/>
+        <pin num="8" name="K4" type="passive"/>
+        <pin num="9" name="E4" type="passive"/>
+        <pin num="10" name="C4" type="passive"/>
+        <pin num="11" name="E3" type="passive"/>
+        <pin num="12" name="C3" type="passive"/>
+        <pin num="13" name="E2" type="passive"/>
+        <pin num="14" name="C2" type="passive"/>
+        <pin num="15" name="E1" type="passive"/>
+        <pin num="16" name="C1" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ArmField">
+      <uri>${KIPRJMOD}/ArmField.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/FIELD_0V" class="Default">
+      <node ref="D1" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D10" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D100" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D11" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D14" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D15" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D16" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D17" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D18" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D19" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D4" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D5" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D6" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D7" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D8" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="D9" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J301" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="U10" pin="2" pinfunction="K1_2" pintype="passive"/>
+      <node ref="U10" pin="4" pinfunction="K2_4" pintype="passive"/>
+      <node ref="U10" pin="6" pinfunction="K3_6" pintype="passive"/>
+      <node ref="U10" pin="8" pinfunction="K4_8" pintype="passive"/>
+      <node ref="U11" pin="2" pinfunction="K1_2" pintype="passive"/>
+      <node ref="U11" pin="4" pinfunction="K2_4" pintype="passive"/>
+      <node ref="U11" pin="6" pinfunction="K3_6" pintype="passive"/>
+      <node ref="U11" pin="8" pinfunction="K4_8" pintype="passive"/>
+      <node ref="U12" pin="2" pinfunction="K1_2" pintype="passive"/>
+      <node ref="U12" pin="4" pinfunction="K2_4" pintype="passive"/>
+      <node ref="U12" pin="6" pinfunction="K3_6" pintype="passive"/>
+      <node ref="U12" pin="8" pinfunction="K4_8" pintype="passive"/>
+      <node ref="U13" pin="2" pinfunction="K1_2" pintype="passive"/>
+      <node ref="U13" pin="4" pinfunction="K2_4" pintype="passive"/>
+      <node ref="U13" pin="6" pinfunction="K3_6" pintype="passive"/>
+      <node ref="U13" pin="8" pinfunction="K4_8" pintype="passive"/>
+      <node ref="U14" pin="2" pinfunction="K1_2" pintype="passive"/>
+      <node ref="U14" pin="4" pinfunction="K2_4" pintype="passive"/>
+      <node ref="U14" pin="6" pinfunction="K3_6" pintype="passive"/>
+      <node ref="U14" pin="8" pinfunction="K4_8" pintype="passive"/>
+    </net>
+    <net code="2" name="/FIELD_24V_PROTECTED" class="Default">
+      <node ref="D100" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J103" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J104" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J105" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J106" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="J301" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R119" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="/FIELD_AXIS1_HOME" class="Default">
+      <node ref="J101" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R101" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="4" name="/FIELD_AXIS1_MAX" class="Default">
+      <node ref="J101" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R103" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/FIELD_AXIS1_MIN" class="Default">
+      <node ref="J101" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R102" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/FIELD_AXIS2_HOME" class="Default">
+      <node ref="J102" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R104" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="7" name="/FIELD_AXIS2_MAX" class="Default">
+      <node ref="J102" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R106" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/FIELD_AXIS2_MIN" class="Default">
+      <node ref="J102" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R105" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="9" name="/FIELD_AXIS3_HOME" class="Default">
+      <node ref="J103" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R107" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="10" name="/FIELD_AXIS3_MAX" class="Default">
+      <node ref="J103" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R109" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/FIELD_AXIS3_MIN" class="Default">
+      <node ref="J103" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R108" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="12" name="/FIELD_AXIS4_HOME" class="Default">
+      <node ref="J104" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R110" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="13" name="/FIELD_AXIS4_MAX" class="Default">
+      <node ref="J104" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R112" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="14" name="/FIELD_AXIS4_MIN" class="Default">
+      <node ref="J104" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R111" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="15" name="/FIELD_AXIS5_HOME" class="Default">
+      <node ref="J105" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R113" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="16" name="/FIELD_AXIS5_MAX" class="Default">
+      <node ref="J105" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R115" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="/FIELD_AXIS5_MIN" class="Default">
+      <node ref="J105" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R114" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="18" name="/FIELD_AXIS6_HOME" class="Default">
+      <node ref="J106" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="R116" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="19" name="/FIELD_AXIS6_MAX" class="Default">
+      <node ref="J106" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R118" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="20" name="/FIELD_AXIS6_MIN" class="Default">
+      <node ref="J106" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R117" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="/FIELD_SCL" class="Default">
+      <node ref="J302" pin="4" pinfunction="PIN4_4" pintype="passive"/>
+      <node ref="R412" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="SCL_12" pintype="input"/>
+      <node ref="U2" pin="12" pinfunction="SCL_12" pintype="input"/>
+    </net>
+    <net code="22" name="/FIELD_SDA" class="Default">
+      <node ref="J302" pin="3" pinfunction="PIN3_3" pintype="passive"/>
+      <node ref="R411" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="SDA_13" pintype="bidirectional"/>
+      <node ref="U2" pin="13" pinfunction="SDA_13" pintype="bidirectional"/>
+    </net>
+    <net code="23" name="/LED_AXIS1_HOME" class="Default">
+      <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R201" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U10" pin="1" pinfunction="A1_1" pintype="passive"/>
+    </net>
+    <net code="24" name="/LED_AXIS1_MAX" class="Default">
+      <node ref="D3" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R203" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U10" pin="5" pinfunction="A3_5" pintype="passive"/>
+    </net>
+    <net code="25" name="/LED_AXIS1_MIN" class="Default">
+      <node ref="D2" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R202" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U10" pin="3" pinfunction="A2_3" pintype="passive"/>
+    </net>
+    <net code="26" name="/LED_AXIS2_HOME" class="Default">
+      <node ref="D4" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R204" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U10" pin="7" pinfunction="A4_7" pintype="passive"/>
+    </net>
+    <net code="27" name="/LED_AXIS2_MAX" class="Default">
+      <node ref="D6" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R206" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="3" pinfunction="A2_3" pintype="passive"/>
+    </net>
+    <net code="28" name="/LED_AXIS2_MIN" class="Default">
+      <node ref="D5" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R205" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="1" pinfunction="A1_1" pintype="passive"/>
+    </net>
+    <net code="29" name="/LED_AXIS3_HOME" class="Default">
+      <node ref="D7" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R207" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="5" pinfunction="A3_5" pintype="passive"/>
+    </net>
+    <net code="30" name="/LED_AXIS3_MAX" class="Default">
+      <node ref="D9" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R209" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="1" pinfunction="A1_1" pintype="passive"/>
+    </net>
+    <net code="31" name="/LED_AXIS3_MIN" class="Default">
+      <node ref="D8" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R208" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U11" pin="7" pinfunction="A4_7" pintype="passive"/>
+    </net>
+    <net code="32" name="/LED_AXIS4_HOME" class="Default">
+      <node ref="D10" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R210" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="3" pinfunction="A2_3" pintype="passive"/>
+    </net>
+    <net code="33" name="/LED_AXIS4_MAX" class="Default">
+      <node ref="D12" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R212" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="7" pinfunction="A4_7" pintype="passive"/>
+    </net>
+    <net code="34" name="/LED_AXIS4_MIN" class="Default">
+      <node ref="D11" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R211" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="5" pinfunction="A3_5" pintype="passive"/>
+    </net>
+    <net code="35" name="/LED_AXIS5_HOME" class="Default">
+      <node ref="D13" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R213" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="1" pinfunction="A1_1" pintype="passive"/>
+    </net>
+    <net code="36" name="/LED_AXIS5_MAX" class="Default">
+      <node ref="D15" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R215" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="5" pinfunction="A3_5" pintype="passive"/>
+    </net>
+    <net code="37" name="/LED_AXIS5_MIN" class="Default">
+      <node ref="D14" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R214" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="3" pinfunction="A2_3" pintype="passive"/>
+    </net>
+    <net code="38" name="/LED_AXIS6_HOME" class="Default">
+      <node ref="D16" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R216" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="7" pinfunction="A4_7" pintype="passive"/>
+    </net>
+    <net code="39" name="/LED_AXIS6_MAX" class="Default">
+      <node ref="D18" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R218" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="3" pinfunction="A2_3" pintype="passive"/>
+    </net>
+    <net code="40" name="/LED_AXIS6_MIN" class="Default">
+      <node ref="D17" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R217" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="1" pinfunction="A1_1" pintype="passive"/>
+    </net>
+    <net code="41" name="/LED_FIELD_RAIL_PRESENT_RAW" class="Default">
+      <node ref="D19" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="R219" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="5" pinfunction="A3_5" pintype="passive"/>
+    </net>
+    <net code="42" name="/LOGIC_3V3" class="Default">
+      <node ref="C101" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C102" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J302" pin="1" pinfunction="PIN1_1" pintype="passive"/>
+      <node ref="R301" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R302" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R303" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R304" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R305" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R306" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R307" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R308" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R309" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R310" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R311" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R312" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R313" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R314" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R315" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R316" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R317" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R318" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R319" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R401" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R402" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R411" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R412" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="VDD_9" pintype="power_in"/>
+      <node ref="U2" pin="15" pinfunction="A0_15" pintype="input"/>
+      <node ref="U2" pin="9" pinfunction="VDD_9" pintype="power_in"/>
+    </net>
+    <net code="43" name="/LOGIC_AXIS1_HOME" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R301" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="GPA0_21" pintype="bidirectional"/>
+      <node ref="U10" pin="16" pinfunction="C1_16" pintype="passive"/>
+    </net>
+    <net code="44" name="/LOGIC_AXIS1_MAX" class="Default">
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R303" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="GPA2_23" pintype="bidirectional"/>
+      <node ref="U10" pin="12" pinfunction="C3_12" pintype="passive"/>
+    </net>
+    <net code="45" name="/LOGIC_AXIS1_MIN" class="Default">
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R302" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="GPA1_22" pintype="bidirectional"/>
+      <node ref="U10" pin="14" pinfunction="C2_14" pintype="passive"/>
+    </net>
+    <net code="46" name="/LOGIC_AXIS2_HOME" class="Default">
+      <node ref="C4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R304" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="GPA3_24" pintype="bidirectional"/>
+      <node ref="U10" pin="10" pinfunction="C4_10" pintype="passive"/>
+    </net>
+    <net code="47" name="/LOGIC_AXIS2_MAX" class="Default">
+      <node ref="C6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R306" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="GPA5_26" pintype="bidirectional"/>
+      <node ref="U11" pin="14" pinfunction="C2_14" pintype="passive"/>
+    </net>
+    <net code="48" name="/LOGIC_AXIS2_MIN" class="Default">
+      <node ref="C5" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R305" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="25" pinfunction="GPA4_25" pintype="bidirectional"/>
+      <node ref="U11" pin="16" pinfunction="C1_16" pintype="passive"/>
+    </net>
+    <net code="49" name="/LOGIC_AXIS3_HOME" class="Default">
+      <node ref="C7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R307" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="GPB0_1" pintype="bidirectional"/>
+      <node ref="U11" pin="12" pinfunction="C3_12" pintype="passive"/>
+    </net>
+    <net code="50" name="/LOGIC_AXIS3_MAX" class="Default">
+      <node ref="C9" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R309" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="GPB2_3" pintype="bidirectional"/>
+      <node ref="U12" pin="16" pinfunction="C1_16" pintype="passive"/>
+    </net>
+    <net code="51" name="/LOGIC_AXIS3_MIN" class="Default">
+      <node ref="C8" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R308" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GPB1_2" pintype="bidirectional"/>
+      <node ref="U11" pin="10" pinfunction="C4_10" pintype="passive"/>
+    </net>
+    <net code="52" name="/LOGIC_AXIS4_HOME" class="Default">
+      <node ref="C10" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R310" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="14" pinfunction="C2_14" pintype="passive"/>
+      <node ref="U2" pin="21" pinfunction="GPA0_21" pintype="bidirectional"/>
+    </net>
+    <net code="53" name="/LOGIC_AXIS4_MAX" class="Default">
+      <node ref="C12" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R312" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="10" pinfunction="C4_10" pintype="passive"/>
+      <node ref="U2" pin="23" pinfunction="GPA2_23" pintype="bidirectional"/>
+    </net>
+    <net code="54" name="/LOGIC_AXIS4_MIN" class="Default">
+      <node ref="C11" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R311" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U12" pin="12" pinfunction="C3_12" pintype="passive"/>
+      <node ref="U2" pin="22" pinfunction="GPA1_22" pintype="bidirectional"/>
+    </net>
+    <net code="55" name="/LOGIC_AXIS5_HOME" class="Default">
+      <node ref="C13" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R313" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="16" pinfunction="C1_16" pintype="passive"/>
+      <node ref="U2" pin="24" pinfunction="GPA3_24" pintype="bidirectional"/>
+    </net>
+    <net code="56" name="/LOGIC_AXIS5_MAX" class="Default">
+      <node ref="C15" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R315" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="12" pinfunction="C3_12" pintype="passive"/>
+      <node ref="U2" pin="26" pinfunction="GPA5_26" pintype="bidirectional"/>
+    </net>
+    <net code="57" name="/LOGIC_AXIS5_MIN" class="Default">
+      <node ref="C14" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R314" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="14" pinfunction="C2_14" pintype="passive"/>
+      <node ref="U2" pin="25" pinfunction="GPA4_25" pintype="bidirectional"/>
+    </net>
+    <net code="58" name="/LOGIC_AXIS6_HOME" class="Default">
+      <node ref="C16" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R316" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U13" pin="10" pinfunction="C4_10" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="GPB0_1" pintype="bidirectional"/>
+    </net>
+    <net code="59" name="/LOGIC_AXIS6_MAX" class="Default">
+      <node ref="C18" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R318" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="14" pinfunction="C2_14" pintype="passive"/>
+      <node ref="U2" pin="3" pinfunction="GPB2_3" pintype="bidirectional"/>
+    </net>
+    <net code="60" name="/LOGIC_AXIS6_MIN" class="Default">
+      <node ref="C17" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R317" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="16" pinfunction="C1_16" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="GPB1_2" pintype="bidirectional"/>
+    </net>
+    <net code="61" name="/LOGIC_FIELD_RAIL_PRESENT_RAW" class="Default">
+      <node ref="C19" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R319" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U14" pin="12" pinfunction="C3_12" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="GPB3_4" pintype="bidirectional"/>
+    </net>
+    <net code="62" name="/LOGIC_GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C10" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C11" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C12" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C13" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C14" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C15" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C16" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C17" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C18" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C19" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C5" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C8" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C9" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J302" pin="2" pinfunction="PIN2_2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="VSS_10" pintype="power_in"/>
+      <node ref="U1" pin="15" pinfunction="A0_15" pintype="input"/>
+      <node ref="U1" pin="16" pinfunction="A1_16" pintype="input"/>
+      <node ref="U1" pin="17" pinfunction="A2_17" pintype="input"/>
+      <node ref="U10" pin="11" pinfunction="E3_11" pintype="passive"/>
+      <node ref="U10" pin="13" pinfunction="E2_13" pintype="passive"/>
+      <node ref="U10" pin="15" pinfunction="E1_15" pintype="passive"/>
+      <node ref="U10" pin="9" pinfunction="E4_9" pintype="passive"/>
+      <node ref="U11" pin="11" pinfunction="E3_11" pintype="passive"/>
+      <node ref="U11" pin="13" pinfunction="E2_13" pintype="passive"/>
+      <node ref="U11" pin="15" pinfunction="E1_15" pintype="passive"/>
+      <node ref="U11" pin="9" pinfunction="E4_9" pintype="passive"/>
+      <node ref="U12" pin="11" pinfunction="E3_11" pintype="passive"/>
+      <node ref="U12" pin="13" pinfunction="E2_13" pintype="passive"/>
+      <node ref="U12" pin="15" pinfunction="E1_15" pintype="passive"/>
+      <node ref="U12" pin="9" pinfunction="E4_9" pintype="passive"/>
+      <node ref="U13" pin="11" pinfunction="E3_11" pintype="passive"/>
+      <node ref="U13" pin="13" pinfunction="E2_13" pintype="passive"/>
+      <node ref="U13" pin="15" pinfunction="E1_15" pintype="passive"/>
+      <node ref="U13" pin="9" pinfunction="E4_9" pintype="passive"/>
+      <node ref="U14" pin="11" pinfunction="E3_11" pintype="passive"/>
+      <node ref="U14" pin="13" pinfunction="E2_13" pintype="passive"/>
+      <node ref="U14" pin="15" pinfunction="E1_15" pintype="passive"/>
+      <node ref="U14" pin="9" pinfunction="E4_9" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="VSS_10" pintype="power_in"/>
+      <node ref="U2" pin="16" pinfunction="A1_16" pintype="input"/>
+      <node ref="U2" pin="17" pinfunction="A2_17" pintype="input"/>
+    </net>
+    <net code="63" name="/MID_AXIS1_HOME" class="Default">
+      <node ref="R101" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R201" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="64" name="/MID_AXIS1_MAX" class="Default">
+      <node ref="R103" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R203" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="65" name="/MID_AXIS1_MIN" class="Default">
+      <node ref="R102" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R202" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="66" name="/MID_AXIS2_HOME" class="Default">
+      <node ref="R104" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R204" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="67" name="/MID_AXIS2_MAX" class="Default">
+      <node ref="R106" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R206" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="68" name="/MID_AXIS2_MIN" class="Default">
+      <node ref="R105" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R205" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="69" name="/MID_AXIS3_HOME" class="Default">
+      <node ref="R107" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R207" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="70" name="/MID_AXIS3_MAX" class="Default">
+      <node ref="R109" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R209" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="71" name="/MID_AXIS3_MIN" class="Default">
+      <node ref="R108" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R208" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="72" name="/MID_AXIS4_HOME" class="Default">
+      <node ref="R110" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R210" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="73" name="/MID_AXIS4_MAX" class="Default">
+      <node ref="R112" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R212" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="74" name="/MID_AXIS4_MIN" class="Default">
+      <node ref="R111" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R211" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="75" name="/MID_AXIS5_HOME" class="Default">
+      <node ref="R113" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R213" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="76" name="/MID_AXIS5_MAX" class="Default">
+      <node ref="R115" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R215" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="77" name="/MID_AXIS5_MIN" class="Default">
+      <node ref="R114" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R214" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="78" name="/MID_AXIS6_HOME" class="Default">
+      <node ref="R116" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R216" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="79" name="/MID_AXIS6_MAX" class="Default">
+      <node ref="R118" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R218" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="80" name="/MID_AXIS6_MIN" class="Default">
+      <node ref="R117" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R217" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="81" name="/MID_FIELD_RAIL_PRESENT_RAW" class="Default">
+      <node ref="R119" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R219" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="82" name="/RESET_1" class="Default">
+      <node ref="R401" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="RESET_18" pintype="input"/>
+    </net>
+    <net code="83" name="/RESET_2" class="Default">
+      <node ref="R402" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="18" pinfunction="RESET_18" pintype="input"/>
+    </net>
+    <net code="84" name="unconnected-(U1-GPA6-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="GPA6_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U1-GPA7-Pad28)" class="Default">
+      <node ref="U1" pin="28" pinfunction="GPA7_28" pintype="output+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U1-GPB3-Pad4)" class="Default">
+      <node ref="U1" pin="4" pinfunction="GPB3_4" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U1-GPB4-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="GPB4_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U1-GPB5-Pad6)" class="Default">
+      <node ref="U1" pin="6" pinfunction="GPB5_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U1-GPB6-Pad7)" class="Default">
+      <node ref="U1" pin="7" pinfunction="GPB6_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U1-GPB7-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="GPB7_8" pintype="output+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U1-INTA-Pad20)" class="Default">
+      <node ref="U1" pin="20" pinfunction="INTA_20" pintype="output+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U1-INTB-Pad19)" class="Default">
+      <node ref="U1" pin="19" pinfunction="INTB_19" pintype="output+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U1-NC-Pad11)" class="Default">
+      <node ref="U1" pin="11" pinfunction="NC_11" pintype="no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U1-NC-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="NC_14" pintype="no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U2-GPA6-Pad27)" class="Default">
+      <node ref="U2" pin="27" pinfunction="GPA6_27" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U2-GPA7-Pad28)" class="Default">
+      <node ref="U2" pin="28" pinfunction="GPA7_28" pintype="output+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U2-GPB4-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="GPB4_5" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U2-GPB5-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="GPB5_6" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U2-GPB6-Pad7)" class="Default">
+      <node ref="U2" pin="7" pinfunction="GPB6_7" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U2-GPB7-Pad8)" class="Default">
+      <node ref="U2" pin="8" pinfunction="GPB7_8" pintype="output+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U2-INTA-Pad20)" class="Default">
+      <node ref="U2" pin="20" pinfunction="INTA_20" pintype="output+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U2-INTB-Pad19)" class="Default">
+      <node ref="U2" pin="19" pinfunction="INTB_19" pintype="output+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U2-NC-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="NC_11" pintype="no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U2-NC-Pad14)" class="Default">
+      <node ref="U2" pin="14" pinfunction="NC_14" pintype="no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U14-A4-Pad7)" class="Default">
+      <node ref="U14" pin="7" pinfunction="A4_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U14-C4-Pad10)" class="Default">
+      <node ref="U14" pin="10" pinfunction="C4_10" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>
