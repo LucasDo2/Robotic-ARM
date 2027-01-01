@@ -4,6 +4,7 @@
 
 - **2026-09-07 — original development record:** 2 hours (project-owner retrospective estimate requested on 31 December 2026; not a contemporaneous time record).
 - **2026-12-31 — B1 inspection and AI-assisted integration:** not counted as Lucas's personal hours. This entry documents actual engineering activity; personal session duration was not independently recorded.
+- **2027-01-01 — AI-assisted CAD, PCB, firmware, analysis and documentation:** personal session duration was not independently recorded and no owner hours are added.
 - **Retrospective personal subtotal in this GitHub journal:** 2 hours. This does not replace or total the separate existing Forge journal.
 
 ## 2026-09-07 · Public design record
