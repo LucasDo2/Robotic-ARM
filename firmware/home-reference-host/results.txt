@@ -1,0 +1,26 @@
+test_age_gap_and_clock (test_field_inputs.FieldTests.test_age_gap_and_clock) ... ok
+test_all_returns_and_unused (test_field_inputs.FieldTests.test_all_returns_and_unused) ... ok
+test_cache_and_order (test_field_inputs.FieldTests.test_cache_and_order) ... ok
+test_config (test_field_inputs.FieldTests.test_config) ... ok
+test_each_expander (test_field_inputs.FieldTests.test_each_expander) ... ok
+test_home_chatter (test_field_inputs.FieldTests.test_home_chatter) ... ok
+test_startup_and_recovery (test_field_inputs.FieldTests.test_startup_and_recovery) ... ok
+test_wrap (test_field_inputs.FieldTests.test_wrap) ... ok
+test_all_axes_and_phases (test_qualification.Qualification.test_all_axes_and_phases) ... ok
+test_datum_every_latch_sample (test_qualification.Qualification.test_datum_every_latch_sample) ... ok
+test_direct_mapping_and_validity_only_bypass (test_qualification.Qualification.test_direct_mapping_and_validity_only_bypass) ... ok
+test_limits_override_final_datum (test_qualification.Qualification.test_limits_override_final_datum) ... ok
+test_reset_and_readback (test_qualification.Qualification.test_reset_and_readback) ... ok
+test_same_nc_history_no_cause_bit (test_qualification.Qualification.test_same_nc_history_no_cause_bit) ... ok
+test_silence_manual_baseline_and_timeout (test_qualification.Qualification.test_silence_manual_baseline_and_timeout) ... ok
+test_transport_and_rail (test_qualification.Qualification.test_transport_and_rail) ... ok
+test_wrong_state_axis_and_chatter (test_qualification.Qualification.test_wrong_state_axis_and_chatter) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.045s
+
+OK
+Independent exhaustive decode: all 262144 possible 18-switch patterns passed
+Independent recovery sequence base 0x0 passed
+Independent recovery sequence base 0x11 passed
+Independent recovery sequence base 0xfffffffc passed
