@@ -60,7 +60,10 @@ void state() {
     CHECK(!l.current(49) && !l.current(51));
     CHECK(feed(l,response,100)==Result::expired);
     CHECK(attempt(l,101,0x89abcdf0u)==Result::stale);
-    CHECK(attempt(l,102,0)==Result::stale);
+    // Half-range modular order: one backward and exactly half-range are stale; zero is a forward wrap.
+    CHECK(attempt(l,102,0x89abcdefu)==Result::stale);
+    CHECK(attempt(l,102,0x09abcdf0u)==Result::stale);
+    CHECK(attempt(l,102,0)==Result::fresh);
     CHECK(attempt(l,103,0,reset)==Result::restarted);
     CHECK(attempt(l,104,0)==Result::stale);
     CHECK(attempt(l,105,1)==Result::fresh);

@@ -7,7 +7,7 @@
 - node.cpp contains the bare-metal ATtiny1604 adapter. core.inc contains the acquisition and link state machines.
 - build.ps1 compiles and links the silent configuration and six opt-in variants, reports size and removes its temporary ELF. The local Arduino AVR GCC 7.3.0 package has device specs, header, startup and library for attiny1604. build.log shows 1656 bytes of text silent or 1776 enabled, 50 bytes BSS, zero initialized data. Stack use unmeasured.
 - test.ps1 inserts the same core.inc into mock.cs and compiles it in memory with PowerShell 7 Add-Type. The array declarations differ by language. The C# mock runs the shared logic with virtual pins, timer and byte events. It does not emulate AVR instructions, integer promotions, peripheral side effects or wall time.
-- crosscheck.py uses the neighboring ../host_protocol/reference.py as an independent decoder. Each wire fixture starts with its own receiver and specified watermark. mock.log and host.log record four decoded cases and seven passing reference tests. The C++ host tests were read for expectations and golden vectors, not executed. The host protocol candidate adds clock rollback handling without changing the wire layout.
+- crosscheck.py uses the neighboring ../host_protocol/reference.py as an independent decoder. Each wire fixture starts with its own receiver and specified watermark. mock.log and host.log record four decoded cases; host_protocol/reference.log records the independent Python tests. The original C++ host tests were read for expectations and golden vectors, not executed on this Windows target. A later independent Linux build corrected one test expectation and passed the C++ suite; see ../host_protocol/CLOUD_TEST_EVIDENCE.md. The host protocol candidate adds clock rollback handling without changing the wire layout.
 
 Run in this directory with PowerShell 7. Use separate processes for the build and mock scripts so their temporary directory changes are local.
 
@@ -54,5 +54,7 @@ MD/ML/MH are STATUS bits 5/4/3. Only MD alone with a 12-bit raw value sets valid
 
 No flash, energized test, CAD change or hardware release. Open checks include power ramps and dips, reset defaults, stuck bus recovery, UART errors, final stop and direction turnaround at both endpoints, false starts on THVD1400 handover, cabinet window and cable measurements. No angular accuracy, physical timing or safety claim.
 
-Independent project-staged rerun: all seven AVR compile/link configurations, mock groups, and four independent frame cross-checks passed. All seven host reference tests passed. No C++17 host compiler was available in checked Windows locations, so C++17 host execution remains pending. These checks are compile and simulated protocol tests only; no flashing, connected hardware operation, actuator firmware or physical safety qualification.
+Independent project-staged rerun: all seven AVR compile/link configurations, mock groups, and four independent frame cross-checks passed. The initial seven host reference groups passed; all eight now pass after adding an independent counter-wrap case. No C++17 host compiler was available in the checked Windows locations. C++17 host tests later passed on an independent Linux host after correcting one test expectation. These checks are compile and simulated protocol tests only; no flashing, connected hardware operation, actuator firmware or physical safety qualification.
+
+
 

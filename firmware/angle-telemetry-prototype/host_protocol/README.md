@@ -1,6 +1,6 @@
 # Joint telemetry host tests
 
-Python 3.12 passed all seven independent reference tests locally. No C++17 compiler was found in the checked locations. **The C++ header and tests have not been compiled or run.** The Python model uses struct and binascii.crc_hqx and never imports the implementation.
+Python 3.12 passed the original seven independent reference tests locally. A separate Linux host with GCC 14.2.0 compiled and ran the C++ suite. The first run exposed an incorrect modular-counter assertion in the test, not a demonstrated implementation defect. After correcting that expectation and adding explicit backward/half-range and forward-wrap tests, all C++ tests passed normal, optimized and sanitizer builds, and all eight Python groups passed. See CLOUD_TEST_EVIDENCE.md. The Python model uses struct and binascii.crc_hqx and never imports the implementation.
 
 Run from this directory with Python 3 and a C++17 host compiler with exceptions enabled.
 
@@ -58,7 +58,7 @@ The timeout measures host time since receipt. A delayed first delivery of an uns
 
 ## Coverage
 
-The seven executed Python groups cover
+The eight executed Python groups cover
 
 - Golden frames, decoded fields and standard CRC check.
 - Null input, lengths 0 through 14 and 16 for both frames, and all 7650 nonzero single-byte XOR mutations including CRC bytes.
@@ -68,6 +68,10 @@ The seven executed Python groups cover
 - Response and sample ages 49 and 50 ms, polling without fresh data, backward poll and receive clocks.
 - Wrong joint, wrong sequence, poll as reply, truncation, corrupt CRC, unsolicited second candidate and recovery.
 
-The unrun C++ suite exercises these areas against the header and additionally checks superseded polls, reads before the last event, signed angular wrap and half-turn, invalid constructor IDs, all six cabinet links, sensor poll filtering, startup, repeated polls, missing and out-of-range readings, absent magnet, weak, strong and combined faults, zero and maximum angle, restart after acquisition and recovery.
+The independently compiled and executed C++ suite exercises these areas against the header and additionally checks superseded polls, reads before the last event, signed angular wrap and half-turn, invalid constructor IDs, all six cabinet links, sensor poll filtering, startup, repeated polls, missing and out-of-range readings, absent magnet, weak, strong and combined faults, zero and maximum angle, restart after acquisition and recovery.
 
 Wrap is injected through reply fields. No full 2^32 sensor loop, physical timing, transport, hardware or target build was tested.
+
+The new high-watermark test independently checks 0x89ABCDF0 to 0 is a forward modular jump (0x76543210), backward-by-one and exactly half range are stale, and 0 to 0xFFFFFFFF is stale. Header unchanged. The frame still cannot prove sensor acquisition time or prevent all history/replay ambiguities.
+
+

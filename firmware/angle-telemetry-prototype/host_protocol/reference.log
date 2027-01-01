@@ -1,12 +1,13 @@
 test_corruption (__main__.Tests.test_corruption) ... ok
 test_deadlines (__main__.Tests.test_deadlines) ... ok
 test_flags (__main__.Tests.test_flags) ... ok
+test_high_watermark_wrap (__main__.Tests.test_high_watermark_wrap) ... ok
 test_rejections (__main__.Tests.test_rejections) ... ok
 test_resealed (__main__.Tests.test_resealed) ... ok
 test_vectors (__main__.Tests.test_vectors) ... ok
 test_wrap_reset (__main__.Tests.test_wrap_reset) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.017s
+Ran 8 tests in 0.016s
 
 OK

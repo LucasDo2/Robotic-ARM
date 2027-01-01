@@ -51,7 +51,7 @@ The [updated diagnostic prototype component and mating-hardware BOM](electronics
 
 ## Diagnostic firmware prototype
 
-The [editable diagnostic angle node](firmware/angle-telemetry-prototype/attiny1604/) and [portable host protocol candidate](firmware/angle-telemetry-prototype/host_protocol/) are development sources, not actuator firmware. All seven exact-device AVR configurations compile/link; mock and independent Python protocol tests pass. Transmission is disabled by default. The C++17 host test suite and hardware timing/behavior remain unverified. See [engineering log section 16](docs/ENGINEERING_LOG.md#16-calibrated-diagnostic-telemetry-candidate-and-exact-mechanical-fit-screen-2026-12-31-ai-assisted-digital-development) for test scope and open mechanical clearance work.
+The [editable diagnostic angle node](firmware/angle-telemetry-prototype/attiny1604/) and [portable host protocol candidate](firmware/angle-telemetry-prototype/host_protocol/) are development sources, not actuator firmware. All seven exact-device AVR configurations compile/link; mock and independent Python protocol tests pass. Transmission is disabled by default. An independent C++17 host test suite passed after correcting a modular-counter test expectation, with eight Python groups and normal/optimized/address-and-undefined-behavior sanitizer builds. [Test evidence](firmware/angle-telemetry-prototype/host_protocol/CLOUD_TEST_EVIDENCE.md). Hardware timing and behavior remain unverified. See [engineering log section 16](docs/ENGINEERING_LOG.md#16-calibrated-diagnostic-telemetry-candidate-and-exact-mechanical-fit-screen-2026-12-31-ai-assisted-digital-development) for test scope and open mechanical clearance work.
 
 ## Validation status
 

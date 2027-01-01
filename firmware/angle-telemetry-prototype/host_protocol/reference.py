@@ -127,6 +127,16 @@ class Tests(unittest.TestCase):
             if t == 1:
                 self.assertEqual(r.seq, 0)
 
+    def test_high_watermark_wrap(self):
+        r = Receiver()
+        self.assertEqual(r.step(0, 0x89abcdef), "baseline")
+        self.assertEqual(r.step(1, 0x89abcdf0), "fresh")
+        self.assertEqual(r.step(2, 0x89abcdf0), "stale")
+        self.assertEqual(r.step(3, 0x89abcdef), "stale")
+        self.assertEqual(r.step(4, 0x09abcdf0), "stale")
+        self.assertEqual(r.step(5, 0), "fresh")
+        self.assertEqual(r.step(6, 0xffffffff), "stale")
+
     def test_flags(self):
         for f in range(256):
             r = Receiver()
