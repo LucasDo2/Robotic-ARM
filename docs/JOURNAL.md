@@ -71,3 +71,10 @@ Created a full neutral arm assembly and candidate routed harness, tested geometr
 ## 31 December 2026 — AI-assisted coupling fit improvement
 
 Redesigned the low-cost motor placement spacers and mating D-shaft/rounded-hex coupling interfaces while preserving the original arm and re-clocking three existing spacer parts. The final wrist candidate reimported 13/13 valid solids and had zero exact static retained-source and candidate overlaps. [Editable evidence and method](../CAD/integration/6DOF_CostDown_Couplings_Trials19_20_21.zip). This is not full-motion or physical testing. Owner time: not added (AI-assisted).
+
+
+## 1 January 2027 — AI-assisted wrist transfer recovery and fit investigation
+
+![Measured source bearing stack and proposed nominal axial correction, digital schematic](images/Wrist_Bearing_Stack_Diagnostic.svg)
+
+The two wrist gears originally appeared as open shells after translation. Inspection identified 80 source offset surfaces omitted by the local importer, and a source-derived compatible spline conversion recovered the 865-face closed solid. Independent geometry comparison preserved all 785 previously imported faces and all source edge and vertex geometry; individual trim tolerances did change and are documented. The newly recovered gear now permits actual solid-vs-solid bearing interference checks. The figure is an axial schematic of measured bearing intervals and a proposed correction, not a manufactured assembly. J2–J4 cap sensor mount and J3 stationary collar candidates also passed static digital fit screens. See [engineering log section 18](ENGINEERING_LOG.md#18-source-wrist-gear-transfer-diagnosis-and-stationary-angle-sensor-development-2027-01-01-ai-assisted-digital-development) for formulas, values, limits and next steps. Owner time: not added (AI-assisted entry).
