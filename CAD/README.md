@@ -26,3 +26,8 @@ The original design remains preserved. The intended delivery sequence is locally
 - [Detailed digital checks and limitations](../docs/ENGINEERING_LOG.md)
 
 The historical Trial80 raw local development STEP was 119,878,466 bytes, which exceeds the normal Git file limit of 100 MiB. This is not the final Onshape export. Measure the verified official export/archive before publication. If its actual file size is too large for normal Git, a tagged downloadable GitHub Release asset (each file under 2 GiB) with an in-repository manifest is the intended portable option ([GitHub file limits](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github), [release asset limits](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)). Native KiCad, firmware, and documentation remain stored in Git. Publication and clean download/reimport must be verified before the updated CAD links are filled in.
+
+
+### 1 January 2027 local neutral checkpoint (development evidence, not the final download)
+
+Trial109 is the independently reopened 977-occurrence local neutral mechanical/feedback CAD checkpoint, with 463 repeated exact new/replaced comparisons clear, valid named solids and twelve corrected disc two-way native Boolean witnesses. Its STEP is 123,525,657 bytes, SHA-256 `f621987321e8b636878b707a3ffe8834947690fc2f855de916c42a0897af48e2`. [Actual CAD preview](../docs/images/Arm_Integrated_Neutral_Trial109.jpg) and [engineering log](../docs/ENGINEERING_LOG.md). This is documented locally only; the verified updated Onshape-version export remains the intended portable CAD deliverable. Original source and historical archives remain unchanged. No final download or physical qualification is implied.

@@ -2,13 +2,13 @@
 
 A modular six-degree-of-freedom robotic arm designed by [Lucas Do](https://github.com/LucasDo2) around reusable cycloidal reduction stages, FRC-style mechanical hardware, and a spring-loaded compliant roller gripper.
 
-**Status: editable engineering prototype.** The original mechanical design is preserved. The December 2026 integration adds digitally checked actuator packaging, revised mounting and coupling geometry, low-voltage electrical distribution, wiring documentation, and a mock-only ESP32-S3 firmware prototype. No physical load, powered motion, brake, or safety qualification is claimed.
+**Status: editable engineering prototype.** The original mechanical design is preserved. The December 2026 and January 2027 integrations add digitally checked actuator packaging, revised reducer and mount geometry, low-voltage electrical distribution, wiring documentation, and host-only functional input validation alongside a mock-only ESP32-S3 firmware prototype. No physical load, powered motion, brake, or safety qualification is claimed.
 
 [Original B1 Onshape CAD (historical; access may be restricted)](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255) | [Original project journal](https://forge.hackclub.com/projects/1393) | [Engineering log](docs/ENGINEERING_LOG.md)
 
-![Actual integrated Robotic ARM prototype CAD rendering with translucent stationary electronics enclosure](docs/images/Integrated_Trial08_cover.png)
+![Actual 977-component neutral mechanical CAD checkpoint](docs/images/Arm_Integrated_Neutral_Trial109.jpg)
 
-*Actual Trial08 CAD render, not a physical build. The translucent enclosure is a visualization of the stationary electronics packaging; cable routing and full motion validation remain in development.*
+*Actual independently reopened Trial109 neutral CAD rendering, not a physical build. All 977 named solids reimported valid and 463 new/replaced interference comparisons repeated clear. [Earlier actual stationary electronics enclosure visualization](docs/images/Integrated_Trial08_cover.png) remains available; full motion, cable routing, positive retention and material/strength verification remain open. Final official Onshape export is still pending.*
 
 ## Mechanical architecture
 
