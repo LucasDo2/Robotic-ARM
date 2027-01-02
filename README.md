@@ -6,16 +6,16 @@ A modular six-degree-of-freedom robotic arm designed by [Lucas Do](https://githu
 
 [Original B1 Onshape CAD (historical; access may be restricted)](https://cad.onshape.com/documents/60e6859718664aa3485f638b/w/4dbe956d3237baf7438a4cc8/e/01f9e1ce06f69b4adf0fb255) · [Original Forge project journal](https://forge.hackclub.com/projects/1393) · [Illustrated development journal](docs/JOURNAL.md) · [Engineering rationale and verification](docs/ENGINEERING_LOG.md)
 
-![Actual offline neutral CAD checkpoint, Trial120](docs/images/Arm_Integrated_Neutral_Trial120.jpg)
+![Actual offline neutral CAD checkpoint, Trial148](docs/images/Arm_Integrated_Neutral_Trial148.jpg)
 
-*Actual rendering from the independently reopened 1,028-occurrence Trial120 assembly, not a photograph. More recent offline mechanical checks are documented in the [CAD index](CAD/README.md) and [engineering log](docs/ENGINEERING_LOG.md).*
+*Actual rendering from the independently reopened 1,042-occurrence Trial148 assembly, not a photograph. The current offline review model includes the conditional keyed wrist thrust liners and preserves the earlier J5 anchor features. [CAD evidence](CAD/README.md) and [engineering log](docs/ENGINEERING_LOG.md).*
 
 ## Mechanical architecture
 
 - **Base:** original 15T/30T HTD belt stage and modular cycloidal reduction (original design about 20:1).
 - **Shoulder:** modular reduction (original design about 100:1), NEMA23 with separate driver candidate, registered spacer and D-shaft coupling. Actual load/holding qualification remains open.
 - **Elbow:** original about 80:1 reduction, independent stationary sensor and detachable fork-retention development.
-- **Wrist:** independent bevel transmissions with recovered/matched gears and verified local drive-dog candidates; independent thrust support is still under development.
+- **Wrist:** independent bevel transmissions with recovered/matched gears and verified local drive-dog candidates; the keyed thrust liner/keeper candidates pass nominal digital integration; actual thrust loading, axial retention and full motion remain unqualified.
 - **Gripper:** spring-loaded compliant rollers and a separate N20 gearmotor.
 
 The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys and belts, and lightweighted primarily printable mechanical components. See the [original design README](https://github.com/LucasDo2/Robotic-ARM/blob/e288ea37b76c6ee00beff38c2f138d4d35da333a/README.md) for the author's initial narrative.
@@ -25,7 +25,7 @@ The original design uses REV MaxSpline and hex hardware, bearings, HTD pulleys a
 | Area | Editable files and verification |
 |---|---|
 | Original mechanical CAD | [CAD source index](CAD/README.md) · [B1 visible STEP archive](CAD/baseline/Robotic_ARM_B1_Original_Visible.step.zip) · [historical Trial15 neutral STEP archive](CAD/integration/Robotic_ARM_B1_Integrated_Prototype_Trial15.step.zip). STEP is editable geometry, not the original parametric feature tree. |
-| Updated mechanical CAD | Latest offline milestones and exact comparison evidence in [CAD index](CAD/README.md). Official updated Onshape model and export intentionally deferred by owner; do not represent the earlier archives as latest CAD. |
+| Updated mechanical CAD | Latest offline review checkpoint Trial148 (1,042 valid named solids) and separate 735-solid cabinet are prepared for owner-only review; exact evidence in [CAD index](CAD/README.md). Official updated Onshape model and export intentionally deferred by owner; do not represent the earlier archives as latest CAD. |
 | Mechanical materials | [Original inventory](hardware/BOM_original_inventory.csv) · [Procurement candidates and cut list](hardware/BOM_Procurement_Candidates.csv) · [Fastener audit](hardware/FASTENER_AUDIT.md) |
 | Budget | [Current partial purchasing reconciliation](electronics/Arm_budget.md) · [Historical line-item ledger](electronics/Arm_reconciliation.csv) · [Connector revision delta](electronics/CONNECTOR_KEYING_REVISION.md#candidate-mating-materials-and-price-snapshot). |
 | Electrical design | [Candidate BOM](electronics/BOM_candidates.csv) · [Current wiring index](electronics/ACTIVE_WIRING_INDEX.md) · [Native 200-position coverage table](electronics/Native_Connector_Endpoint_Coverage.csv) · [Rationale](electronics/Rationale.md) |

@@ -214,3 +214,10 @@ The 1,028-occurrence CAD view above is rendered directly from the independently 
 
 
 **Follow-up — detachable elbow fork and low wrist stop (AI-assisted):** Separate fork cartridges withdraw in sampled +Y motion to 15 mm, and six keyed fastener candidates clear nominal fit, driver-access and screw-omitted withdrawal checks. Four combined lower-wrist shoulder sectors in the new pulley clone show a sampled relative axial stop at +0.075 mm while the original pulley support remains unqualified. The integrated offline Trial141 independently reopens as 1,040 valid solids. Repeated checks preserve two pre-existing belt-envelope overlaps, with explicit zero new added-material overlap; this is not full motion or belt-engagement qualification. [Engineering evidence](ENGINEERING_LOG.md). Owner time not added. The original Onshape assembly is unchanged by explicit owner direction.
+
+
+### 1 January 2027 — offline digital review checkpoint (AI-assisted, no owner time added)
+
+The AI-assisted engineering pass integrated the independent wrist thrust-retention candidate into the full original-derived assembly, after the local keyed-liner checks and a full-assembly check revealed that replacing the older housing would accidentally refill two previously added J5 screw reliefs. The final approach retained those features and fused only the new support stock. The independently reopened model contains 1,042 valid named solids, with 74 new/changed clearance comparisons clear and the previous 84 repeated (two unchanged inherited belt-envelope overlaps; no new overlap). The separate cabinet retains 735 validated geometric occurrences. The image shows actual CAD, not a physical build. The electronics, firmware, budget and physical-release limitations are in the [handoff checklist](DIGITAL_HANDOFF_CHECKLIST.md); the original Onshape assembly is untouched and its final incorporation/export is deferred at owner direction. No physical, owner hands-on or powered test hours are attributed to this work.
+
+![Actual offline neutral development CAD, Trial148](images/Arm_Integrated_Neutral_Trial148.jpg)
